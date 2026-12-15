@@ -1,0 +1,5269 @@
+{
+  "workman": {
+    "Bool.not": {
+      "sig": "(value: Bool) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-bool/not",
+      "lib": "basis"
+    },
+    "Order.compareInt": {
+      "sig": "(left: Int32, right: Int32) -> Order",
+      "doc": "https://workman.petplay.fi/#/api/basis-order/compareInt",
+      "lib": "basis"
+    },
+    "Order.compareReal": {
+      "sig": "(left: Real64, right: Real64) -> Result<Order, Error>",
+      "doc": "https://workman.petplay.fi/#/api/basis-order/compareReal",
+      "lib": "basis"
+    },
+    "Order.reverse": {
+      "sig": "($wm_match_0: Order) -> Order",
+      "doc": "https://workman.petplay.fi/#/api/basis-order/reverse",
+      "lib": "basis"
+    },
+    "General.before": {
+      "sig": "(value: T, _: Void) -> T",
+      "doc": "https://workman.petplay.fi/#/api/general/before",
+      "lib": "std"
+    },
+    "General.ignore": {
+      "sig": "(_: T) -> Void",
+      "doc": "https://workman.petplay.fi/#/api/general/ignore",
+      "lib": "std"
+    },
+    "General.o": {
+      "sig": "(f: T -> U, g: V -> T) -> V -> U",
+      "doc": "https://workman.petplay.fi/#/api/general/o",
+      "lib": "std"
+    },
+    "Option.andThen": {
+      "sig": "(value: Option<T>, f: T -> Option<U>) -> Option<U>",
+      "doc": "https://workman.petplay.fi/#/api/option/andThen",
+      "lib": "std"
+    },
+    "Option.collectList": {
+      "sig": "(items: List<Option<T>>) -> Option<List<T>>",
+      "doc": "https://workman.petplay.fi/#/api/option/collectList",
+      "lib": "std"
+    },
+    "Option.compose": {
+      "sig": "(f: T -> U, g: V -> Option<T>) -> V -> Option<U>",
+      "doc": "https://workman.petplay.fi/#/api/option/compose",
+      "lib": "std"
+    },
+    "Option.composePartial": {
+      "sig": "(f: T -> Option<U>, g: V -> Option<T>) -> V -> Option<U>",
+      "doc": "https://workman.petplay.fi/#/api/option/composePartial",
+      "lib": "std"
+    },
+    "Option.filter": {
+      "sig": "(value: Option<T>, predicate: T -> Bool) -> Option<T>",
+      "doc": "https://workman.petplay.fi/#/api/option/filter",
+      "lib": "std"
+    },
+    "Option.forEach": {
+      "sig": "(option: Option<T>, f: T -> Void) -> Void",
+      "doc": "https://workman.petplay.fi/#/api/option/forEach",
+      "lib": "std"
+    },
+    "Option.getOr": {
+      "sig": "(value: Option<T>, fallback: T) -> T",
+      "doc": "https://workman.petplay.fi/#/api/option/getOr",
+      "lib": "std"
+    },
+    "Option.isNone": {
+      "sig": "($wm_match_1: Option<T>) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/option/isNone",
+      "lib": "std"
+    },
+    "Option.isSome": {
+      "sig": "($wm_match_0: Option<T>) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/option/isSome",
+      "lib": "std"
+    },
+    "Option.join": {
+      "sig": "(option: Option<Option<T>>) -> Option<T>",
+      "doc": "https://workman.petplay.fi/#/api/option/join",
+      "lib": "std"
+    },
+    "Option.map": {
+      "sig": "(value: Option<T>, f: T -> U) -> Option<U>",
+      "doc": "https://workman.petplay.fi/#/api/option/map",
+      "lib": "std"
+    },
+    "Option.map2": {
+      "sig": "(a: Option<T>, b: Option<U>, f: (T, U) -> V) -> Option<V>",
+      "doc": "https://workman.petplay.fi/#/api/option/map2",
+      "lib": "std"
+    },
+    "Option.toResult": {
+      "sig": "(value: Option<T>, error: U) -> Result<T, U>",
+      "doc": "https://workman.petplay.fi/#/api/option/toResult",
+      "lib": "std"
+    },
+    "Option.traverse": {
+      "sig": "(items: List<T>, f: T -> Option<U>) -> Option<List<U>>",
+      "doc": "https://workman.petplay.fi/#/api/option/traverse",
+      "lib": "std"
+    },
+    "Result.andThen": {
+      "sig": "(value: Result<T, U>, f: T -> Result<V, U>) -> Result<V, U>",
+      "doc": "https://workman.petplay.fi/#/api/result/andThen",
+      "lib": "std"
+    },
+    "Result.carrier": {
+      "sig": "Carrier<a -> Result<b, e>, Result<a, e> -> Result<b, e>, f -> g, (c -> Result<d, f>) -> Result<c, g> -> Result<d, g>, h, Result<h, i>, Result<j, k>, j -> l, Result<l, k>, Result<m, n>, Result<o, n>, (m, o) -> p, Result<p, n>, Result<q, r>, q -> Result<s, r>, Result<s, r>, Result<t, u>, u -> v, Result<t, v>, (state, state -> Result<Step<state, output>, loopError>) -> Result<output, loopError>>",
+      "doc": "https://workman.petplay.fi/#/api/result/carrier",
+      "lib": "std"
+    },
+    "Result.collectList": {
+      "sig": "(items: List<Result<T, U>>) -> Result<List<T>, U>",
+      "doc": "https://workman.petplay.fi/#/api/result/collectList",
+      "lib": "std"
+    },
+    "Result.debug": {
+      "sig": "(result: Result<T!, U>) -> T!",
+      "doc": "https://workman.petplay.fi/#/api/result/debug",
+      "lib": "std"
+    },
+    "Result.fail": {
+      "sig": "(error: T) -> Result<U, T>",
+      "doc": "https://workman.petplay.fi/#/api/result/fail",
+      "lib": "std"
+    },
+    "Result.filter": {
+      "sig": "(value: Result<T, U>, predicate: T -> Bool, error: U) -> Result<T, U>",
+      "doc": "https://workman.petplay.fi/#/api/result/filter",
+      "lib": "std"
+    },
+    "Result.getOr": {
+      "sig": "(value: Result<T, U>, fallback: T) -> T",
+      "doc": "https://workman.petplay.fi/#/api/result/getOr",
+      "lib": "std"
+    },
+    "Result.isErr": {
+      "sig": "($wm_match_1: Result<T, U>) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/result/isErr",
+      "lib": "std"
+    },
+    "Result.isOk": {
+      "sig": "($wm_match_0: Result<T, U>) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/result/isOk",
+      "lib": "std"
+    },
+    "Result.loop": {
+      "sig": "(state: T, advance: T -> Result<Step<T, U>, V>) -> Result<U, V>",
+      "doc": "https://workman.petplay.fi/#/api/result/loop",
+      "lib": "std"
+    },
+    "Result.map": {
+      "sig": "(value: Result<T, U>, f: T -> V) -> Result<V, U>",
+      "doc": "https://workman.petplay.fi/#/api/result/map",
+      "lib": "std"
+    },
+    "Result.map2": {
+      "sig": "(left: Result<T, U>, right: Result<V, U>, f: (T, V) -> W) -> Result<W, U>",
+      "doc": "https://workman.petplay.fi/#/api/result/map2",
+      "lib": "std"
+    },
+    "Result.map3": {
+      "sig": "(a: Result<T, U>, b: Result<V, U>, c: Result<W, U>, f: (T, V, W) -> X) -> Result<X, U>",
+      "doc": "https://workman.petplay.fi/#/api/result/map3",
+      "lib": "std"
+    },
+    "Result.map4": {
+      "sig": "(a: Result<T, U>, b: Result<V, U>, c: Result<W, U>, d: Result<X, U>, f: (T, V, W, X) -> Y) -> Result<Y, U>",
+      "doc": "https://workman.petplay.fi/#/api/result/map4",
+      "lib": "std"
+    },
+    "Result.mapErr": {
+      "sig": "(value: Result<T, U>, f: U -> V) -> Result<T, V>",
+      "doc": "https://workman.petplay.fi/#/api/result/mapErr",
+      "lib": "std"
+    },
+    "Result.succeed": {
+      "sig": "(value: T) -> Result<T, U>",
+      "doc": "https://workman.petplay.fi/#/api/result/succeed",
+      "lib": "std"
+    },
+    "Result.toOption": {
+      "sig": "($wm_match_2: Result<T, U>) -> Option<T>",
+      "doc": "https://workman.petplay.fi/#/api/result/toOption",
+      "lib": "std"
+    },
+    "Result.traverse": {
+      "sig": "(arg1: List<T>, arg2: T -> Result<U, V>) -> Result<List<U>, V>",
+      "doc": "https://workman.petplay.fi/#/api/result/traverse",
+      "lib": "std"
+    },
+    "Result.via": {
+      "sig": "(transform: T -> Result<U, V>) -> Result<T, V> -> Result<U, V>",
+      "doc": "https://workman.petplay.fi/#/api/result/via",
+      "lib": "std"
+    },
+    "Result.viaErr": {
+      "sig": "(inject: T -> U) -> (V -> Result<W, T>) -> Result<V, U> -> Result<W, U>",
+      "doc": "https://workman.petplay.fi/#/api/result/viaErr",
+      "lib": "std"
+    },
+    "Heap.empty": {
+      "sig": "(compare: (T, T) -> Order) -> Heap<T>",
+      "desc": "Creates an empty min-heap ordered by `compare`.",
+      "doc": "https://workman.petplay.fi/#/api/heap/empty",
+      "lib": "std"
+    },
+    "Heap.fromList": {
+      "sig": "(compare: (T, T) -> Order, items: List<T>) -> Heap<T>",
+      "desc": "Builds a heap from a list of elements using `compare`.",
+      "doc": "https://workman.petplay.fi/#/api/heap/fromList",
+      "lib": "std"
+    },
+    "Heap.isEmpty": {
+      "sig": "(heap: Heap<T>) -> Bool",
+      "desc": "Returns `true` if `heap` contains no elements.",
+      "doc": "https://workman.petplay.fi/#/api/heap/isEmpty",
+      "lib": "std"
+    },
+    "Heap.merge": {
+      "sig": "(left: Heap<T>, right: Heap<T>) -> Heap<T>",
+      "desc": "Merges two heaps in O(1) time using `left`'s comparator.",
+      "doc": "https://workman.petplay.fi/#/api/heap/merge",
+      "lib": "std"
+    },
+    "Heap.peek": {
+      "sig": "(heap: Heap<T>) -> Option<T>",
+      "desc": "Returns the minimum element without removing it, or `None` if `heap` is empty.",
+      "doc": "https://workman.petplay.fi/#/api/heap/peek",
+      "lib": "std"
+    },
+    "Heap.pop": {
+      "sig": "(heap: Heap<T>) -> Option<(T, Heap<T>)>",
+      "desc": "Removes and returns the minimum element of `heap`, or `None` if empty.",
+      "doc": "https://workman.petplay.fi/#/api/heap/pop",
+      "lib": "std"
+    },
+    "Heap.push": {
+      "sig": "(heap: Heap<T>, value: T) -> Heap<T>",
+      "desc": "Inserts `value` into `heap` in O(1) time.",
+      "doc": "https://workman.petplay.fi/#/api/heap/push",
+      "lib": "std"
+    },
+    "Heap.singleton": {
+      "sig": "(compare: (T, T) -> Order, value: T) -> Heap<T>",
+      "desc": "Creates a min-heap containing a single element.",
+      "doc": "https://workman.petplay.fi/#/api/heap/singleton",
+      "lib": "std"
+    },
+    "Heap.size": {
+      "sig": "(heap: Heap<T>) -> Int64",
+      "desc": "Returns the number of elements in `heap` as an `Int64`.",
+      "doc": "https://workman.petplay.fi/#/api/heap/size",
+      "lib": "std"
+    },
+    "Heap.toList": {
+      "sig": "(heap: Heap<T>) -> List<T>",
+      "desc": "Drains `heap` into a list in ascending priority order.",
+      "doc": "https://workman.petplay.fi/#/api/heap/toList",
+      "lib": "std"
+    },
+    "JsArray.all": {
+      "sig": "(items: Js.Array<Result<T, U>>) -> Result<Js.Array<T>, U>",
+      "doc": "https://workman.petplay.fi/#/api/js-array/all",
+      "lib": "std"
+    },
+    "List.all": {
+      "sig": "(xs: List<T>, predicate: T -> Bool) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/list/all",
+      "lib": "std"
+    },
+    "List.annotate": {
+      "sig": "(items: List<T>, domain: Carrier<U, V, W, X, List<Y>, Z, Z, List<A> -> List<A>, B, C, Z, (D, List<(T, D)>) -> List<(T, D)>, E, Z, List<Y> -> E, Z, T13, T14, T15, T16>, check: T -> C) -> B",
+      "doc": "https://workman.petplay.fi/#/api/list/annotate",
+      "lib": "std"
+    },
+    "List.append": {
+      "sig": "(xs: List<T>, ys: List<T>) -> List<T>",
+      "doc": "https://workman.petplay.fi/#/api/list/append",
+      "lib": "std"
+    },
+    "List.at": {
+      "sig": "(items: List<T>, index: Int64) -> Result<T, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list/at",
+      "lib": "std"
+    },
+    "List.at32": {
+      "sig": "(xs: List<T>, index: Int32) -> Result<T, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list/at32",
+      "lib": "std"
+    },
+    "List.chunks": {
+      "sig": "(items: List<T>, size: Int64) -> Result<List<List<T>>, Error>",
+      "desc": "Splits `items` into contiguous chunks of at most `size` elements.",
+      "doc": "https://workman.petplay.fi/#/api/list/chunks",
+      "lib": "std"
+    },
+    "List.collect": {
+      "sig": "(T, U) -> V where T.items: List<W>, T.initial: X, T.domain: Carrier<Y, Z, A, B, Step<C, D>, E, T13, T14 -> Step<(List<W>, T15, T16), T17>, E, T18, T19, T20, T21, T22, T23, T24, T25, T26, T27, ((List<W>, X, T28), (List<W>, X, T28) -> E) -> V>, T.check: (W, X) -> T13, T.advance: (X, T14) -> T15, U.initial: T28, U.finish: T28 -> D, U.step: (W, T14, T28) -> Step<T16, T17>",
+      "doc": "https://workman.petplay.fi/#/api/list/collect",
+      "lib": "std"
+    },
+    "List.collectWith": {
+      "sig": "(empty: T, combine: (U, T) -> T, items: List<U>) -> T",
+      "doc": "https://workman.petplay.fi/#/api/list/collectWith",
+      "lib": "std"
+    },
+    "List.compareWith": {
+      "sig": "(left: List<T>, right: List<U>, compare: (T, U) -> Order) -> Order",
+      "doc": "https://workman.petplay.fi/#/api/list/compareWith",
+      "lib": "std"
+    },
+    "List.concat": {
+      "sig": "(lists: List<List<T>>) -> List<T>",
+      "doc": "https://workman.petplay.fi/#/api/list/concat",
+      "lib": "std"
+    },
+    "List.concatMap": {
+      "sig": "(items: List<T>, emit: T -> List<U>) -> List<U>",
+      "doc": "https://workman.petplay.fi/#/api/list/concatMap",
+      "lib": "std"
+    },
+    "List.count": {
+      "sig": "(items: List<T>, predicate: T -> Bool) -> Int64",
+      "desc": "Counts how many elements of `items` satisfy `predicate`.",
+      "doc": "https://workman.petplay.fi/#/api/list/count",
+      "lib": "std"
+    },
+    "List.dedupBy": {
+      "sig": "(items: List<T>, equal: (T, T) -> Bool) -> List<T>",
+      "desc": "Removes consecutive duplicate elements according to `equal`.",
+      "doc": "https://workman.petplay.fi/#/api/list/dedupBy",
+      "lib": "std"
+    },
+    "List.drop": {
+      "sig": "(items: List<T>, count: Int64) -> Result<List<T>, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list/drop",
+      "lib": "std"
+    },
+    "List.drop32": {
+      "sig": "(xs: List<T>, count: Int32) -> Result<List<T>, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list/drop32",
+      "lib": "std"
+    },
+    "List.dropWhile": {
+      "sig": "(xs: List<T>, predicate: T -> Bool) -> List<T>",
+      "doc": "https://workman.petplay.fi/#/api/list/dropWhile",
+      "lib": "std"
+    },
+    "List.enumerate": {
+      "sig": "(items: List<T>) -> List<(Int64, T)>",
+      "desc": "Pairs each element of `items` with its 0-based `Int64` index.",
+      "doc": "https://workman.petplay.fi/#/api/list/enumerate",
+      "lib": "std"
+    },
+    "List.exists": {
+      "sig": "(xs: List<T>, predicate: T -> Bool) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/list/exists",
+      "lib": "std"
+    },
+    "List.filter": {
+      "sig": "(xs: List<T>, predicate: T -> Bool) -> List<T>",
+      "doc": "https://workman.petplay.fi/#/api/list/filter",
+      "lib": "std"
+    },
+    "List.filterMap": {
+      "sig": "(xs: List<T>, f: T -> Option<U>) -> List<U>",
+      "doc": "https://workman.petplay.fi/#/api/list/filterMap",
+      "lib": "std"
+    },
+    "List.find": {
+      "sig": "(xs: List<T>, predicate: T -> Bool) -> Option<T>",
+      "doc": "https://workman.petplay.fi/#/api/list/find",
+      "lib": "std"
+    },
+    "List.findIndex": {
+      "sig": "(items: List<T>, predicate: T -> Bool) -> Option<Int64>",
+      "desc": "Returns the 0-based `Int64` index of the first element satisfying `predicate`, or `None`.",
+      "doc": "https://workman.petplay.fi/#/api/list/findIndex",
+      "lib": "std"
+    },
+    "List.findMap": {
+      "sig": "(items: List<T>, f: T -> Option<U>) -> Option<U>",
+      "doc": "https://workman.petplay.fi/#/api/list/findMap",
+      "lib": "std"
+    },
+    "List.foldLeft": {
+      "sig": "(xs: List<T>, initial: U, f: (T, U) -> U) -> U",
+      "doc": "https://workman.petplay.fi/#/api/list/foldLeft",
+      "lib": "std"
+    },
+    "List.foldLefti": {
+      "sig": "(items: List<T>, initial: U, f: (Int64, T, U) -> U) -> U",
+      "desc": "Folds `items` from left to right with each element's 0-based `Int64` index.",
+      "doc": "https://workman.petplay.fi/#/api/list/foldLefti",
+      "lib": "std"
+    },
+    "List.foldRight": {
+      "sig": "(xs: List<T>, initial: U, f: (T, U) -> U) -> U",
+      "doc": "https://workman.petplay.fi/#/api/list/foldRight",
+      "lib": "std"
+    },
+    "List.forEach": {
+      "sig": "(xs: List<T>, f: T -> Void) -> Void",
+      "doc": "https://workman.petplay.fi/#/api/list/forEach",
+      "lib": "std"
+    },
+    "List.generate": {
+      "sig": "(items: List<T>, domain: U, check: T -> V) -> Generator<T, W, Void, V, U>",
+      "doc": "https://workman.petplay.fi/#/api/list/generate",
+      "lib": "std"
+    },
+    "List.generateState": {
+      "sig": "(items: List<T>, domain: U, initial: V, check: (T, V) -> W) -> Generator<T, V, V, W, U>",
+      "doc": "https://workman.petplay.fi/#/api/list/generateState",
+      "lib": "std"
+    },
+    "List.Generator": {
+      "sig": "(arg1: List<item>, arg2: state, arg3: (item, state) -> checked, arg4: (state, answer) -> state, arg5: domain) -> Generator<item, answer, state, checked, domain>",
+      "doc": "https://workman.petplay.fi/#/api/list/Generator",
+      "lib": "std"
+    },
+    "List.getItem": {
+      "sig": "(items: List<T>) -> Option<(T, List<T>)>",
+      "doc": "https://workman.petplay.fi/#/api/list/getItem",
+      "lib": "std"
+    },
+    "List.head": {
+      "sig": "($wm_match_1: List<T>) -> Result<T, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list/head",
+      "lib": "std"
+    },
+    "List.intersperse": {
+      "sig": "(items: List<T>, separator: T) -> List<T>",
+      "desc": "Inserts `separator` between adjacent elements of `items`.",
+      "doc": "https://workman.petplay.fi/#/api/list/intersperse",
+      "lib": "std"
+    },
+    "List.isEmpty": {
+      "sig": "($wm_match_0: List<T>) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/list/isEmpty",
+      "lib": "std"
+    },
+    "List.last": {
+      "sig": "($wm_match_3: List<T>) -> Result<T, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list/last",
+      "lib": "std"
+    },
+    "List.length": {
+      "sig": "(items: List<T>) -> Int64",
+      "doc": "https://workman.petplay.fi/#/api/list/length",
+      "lib": "std"
+    },
+    "List.length32": {
+      "sig": "(xs: List<T>) -> Int32",
+      "doc": "https://workman.petplay.fi/#/api/list/length32",
+      "lib": "std"
+    },
+    "List.lengthWith": {
+      "sig": "(xs: List<T>, zero: U, next: U -> U) -> U",
+      "doc": "https://workman.petplay.fi/#/api/list/lengthWith",
+      "lib": "std"
+    },
+    "List.map": {
+      "sig": "(xs: List<T>, f: T -> U) -> List<U>",
+      "doc": "https://workman.petplay.fi/#/api/list/map",
+      "lib": "std"
+    },
+    "List.mapi": {
+      "sig": "(items: List<T>, f: (Int64, T) -> U) -> List<U>",
+      "desc": "Maps `items` with each element's 0-based `Int64` index.",
+      "doc": "https://workman.petplay.fi/#/api/list/mapi",
+      "lib": "std"
+    },
+    "List.maxBy": {
+      "sig": "(items: List<T>, compare: (T, T) -> Order) -> Option<T>",
+      "desc": "Returns the first maximum element according to `compare`, or `None` for an empty list.",
+      "doc": "https://workman.petplay.fi/#/api/list/maxBy",
+      "lib": "std"
+    },
+    "List.minBy": {
+      "sig": "(items: List<T>, compare: (T, T) -> Order) -> Option<T>",
+      "desc": "Returns the first minimum element according to `compare`, or `None` for an empty list.",
+      "doc": "https://workman.petplay.fi/#/api/list/minBy",
+      "lib": "std"
+    },
+    "List.partition": {
+      "sig": "(xs: List<T>, predicate: T -> Bool) -> (List<T>, List<T>)",
+      "doc": "https://workman.petplay.fi/#/api/list/partition",
+      "lib": "std"
+    },
+    "List.productWith": {
+      "sig": "(xs: List<T>, math: Arithmetic<T>) -> T",
+      "doc": "https://workman.petplay.fi/#/api/list/productWith",
+      "lib": "std"
+    },
+    "List.repeat": {
+      "sig": "(value: T, count: Int64) -> Result<List<T>, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list/repeat",
+      "lib": "std"
+    },
+    "List.repeat32": {
+      "sig": "(value: T, count: Int32) -> Result<List<T>, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list/repeat32",
+      "lib": "std"
+    },
+    "List.repeatWith": {
+      "sig": "(value: T, count: U, done: U -> Bool, previous: U -> U) -> List<T>",
+      "doc": "https://workman.petplay.fi/#/api/list/repeatWith",
+      "lib": "std"
+    },
+    "List.reverse": {
+      "sig": "(xs: List<T>) -> List<T>",
+      "doc": "https://workman.petplay.fi/#/api/list/reverse",
+      "lib": "std"
+    },
+    "List.reverseAppend": {
+      "sig": "(xs: List<T>, ys: List<T>) -> List<T>",
+      "doc": "https://workman.petplay.fi/#/api/list/reverseAppend",
+      "lib": "std"
+    },
+    "List.scanLeft": {
+      "sig": "(items: List<T>, initial: U, f: (T, U) -> U) -> List<U>",
+      "desc": "Produces all intermediate accumulator values of a left fold, starting with `initial`.",
+      "doc": "https://workman.petplay.fi/#/api/list/scanLeft",
+      "lib": "std"
+    },
+    "List.sortBy": {
+      "sig": "(items: List<T>, compare: (T, T) -> Order) -> List<T>",
+      "desc": "Sorts a list in ascending order using a stable, bottom-up merge sort.",
+      "doc": "https://workman.petplay.fi/#/api/list/sortBy",
+      "lib": "std"
+    },
+    "List.span": {
+      "sig": "(items: List<T>, predicate: T -> Bool) -> (List<T>, List<T>)",
+      "desc": "Splits `items` into the longest prefix satisfying `predicate` and the remaining suffix.",
+      "doc": "https://workman.petplay.fi/#/api/list/span",
+      "lib": "std"
+    },
+    "List.splitAt": {
+      "sig": "(items: List<T>, index: Int64) -> Result<(List<T>, List<T>), Error>",
+      "doc": "https://workman.petplay.fi/#/api/list/splitAt",
+      "lib": "std"
+    },
+    "List.splitAt32": {
+      "sig": "(xs: List<T>, index: Int32) -> Result<(List<T>, List<T>), Error>",
+      "doc": "https://workman.petplay.fi/#/api/list/splitAt32",
+      "lib": "std"
+    },
+    "List.splitAtWith": {
+      "sig": "(xs: List<T>, index: U, done: U -> Bool, previous: U -> U) -> Result<(List<T>, List<T>), Error>",
+      "doc": "https://workman.petplay.fi/#/api/list/splitAtWith",
+      "lib": "std"
+    },
+    "List.sumWith": {
+      "sig": "(xs: List<T>, math: Arithmetic<T>) -> T",
+      "doc": "https://workman.petplay.fi/#/api/list/sumWith",
+      "lib": "std"
+    },
+    "List.tabulate": {
+      "sig": "(count: Int64, generate: Int64 -> T) -> Result<List<T>, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list/tabulate",
+      "lib": "std"
+    },
+    "List.tabulate32": {
+      "sig": "(count: Int32, f: Int32 -> T) -> Result<List<T>, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list/tabulate32",
+      "lib": "std"
+    },
+    "List.tabulateWith": {
+      "sig": "(zero: T, next: T -> T, done: T -> Bool, f: T -> U) -> List<U>",
+      "doc": "https://workman.petplay.fi/#/api/list/tabulateWith",
+      "lib": "std"
+    },
+    "List.tail": {
+      "sig": "($wm_match_2: List<T>) -> Result<List<T>, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list/tail",
+      "lib": "std"
+    },
+    "List.take": {
+      "sig": "(items: List<T>, count: Int64) -> Result<List<T>, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list/take",
+      "lib": "std"
+    },
+    "List.take32": {
+      "sig": "(xs: List<T>, count: Int32) -> Result<List<T>, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list/take32",
+      "lib": "std"
+    },
+    "List.takeWhile": {
+      "sig": "(items: List<T>, predicate: T -> Bool) -> List<T>",
+      "desc": "Takes the longest prefix of `items` whose elements satisfy `predicate`.",
+      "doc": "https://workman.petplay.fi/#/api/list/takeWhile",
+      "lib": "std"
+    },
+    "List.toString": {
+      "sig": "(items: List<T>) -> String",
+      "doc": "https://workman.petplay.fi/#/api/list/toString",
+      "lib": "std"
+    },
+    "List.toStringRender": {
+      "sig": "(items: List<T>, render: T -> U) -> String",
+      "doc": "https://workman.petplay.fi/#/api/list/toStringRender",
+      "lib": "std"
+    },
+    "List.transpose": {
+      "sig": "(rows: List<List<T>>) -> List<List<T>>",
+      "desc": "Transposes rows and columns of a 2D list. Skips empty rows if rows have different lengths.",
+      "doc": "https://workman.petplay.fi/#/api/list/transpose",
+      "lib": "std"
+    },
+    "List.traverse": {
+      "sig": "(xs: List<T>, f: T -> Result<U, V>) -> Result<List<U>, V>",
+      "doc": "https://workman.petplay.fi/#/api/list/traverse",
+      "lib": "std"
+    },
+    "List.unfold": {
+      "sig": "(initial: T, step: T -> Option<(U, T)>) -> List<U>",
+      "doc": "https://workman.petplay.fi/#/api/list/unfold",
+      "lib": "std"
+    },
+    "List.validCount32": {
+      "sig": "(count: Int32) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/list/validCount32",
+      "lib": "std"
+    },
+    "List.windows": {
+      "sig": "(items: List<T>, size: Int64) -> Result<List<List<T>>, Error>",
+      "desc": "Produces all contiguous sliding windows of length `size` over `items`.",
+      "doc": "https://workman.petplay.fi/#/api/list/windows",
+      "lib": "std"
+    },
+    "List.zipWith": {
+      "sig": "(left: List<T>, right: List<U>, combine: (T, U) -> V) -> List<V>",
+      "desc": "Combines corresponding elements of two lists with `combine`, stopping at the shorter list.",
+      "doc": "https://workman.petplay.fi/#/api/list/zipWith",
+      "lib": "std"
+    },
+    "ListPair.all": {
+      "sig": "(left: List<T>, right: List<U>, predicate: (T, U) -> Bool) -> Result<Bool, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list-pair/all",
+      "lib": "std"
+    },
+    "ListPair.exists": {
+      "sig": "(left: List<T>, right: List<U>, predicate: (T, U) -> Bool) -> Result<Bool, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list-pair/exists",
+      "lib": "std"
+    },
+    "ListPair.foldLeft": {
+      "sig": "(left: List<T>, right: List<U>, initial: V, f: (T, U, V) -> V) -> Result<V, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list-pair/foldLeft",
+      "lib": "std"
+    },
+    "ListPair.foldRight": {
+      "sig": "(left: List<T>, right: List<U>, initial: V, f: (T, U, V) -> V) -> Result<V, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list-pair/foldRight",
+      "lib": "std"
+    },
+    "ListPair.forEach": {
+      "sig": "(left: List<T>, right: List<U>, f: (T, U) -> Void) -> Result<Void, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list-pair/forEach",
+      "lib": "std"
+    },
+    "ListPair.map": {
+      "sig": "(left: List<T>, right: List<U>, f: (T, U) -> V) -> Result<List<V>, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list-pair/map",
+      "lib": "std"
+    },
+    "ListPair.traverse": {
+      "sig": "(left: List<T>, right: List<U>, f: (T, U) -> Result<V, W>) -> Result<List<V>, TraversalError<W>>",
+      "doc": "https://workman.petplay.fi/#/api/list-pair/traverse",
+      "lib": "std"
+    },
+    "ListPair.unzip": {
+      "sig": "(pairs: List<(T, U)>) -> (List<T>, List<U>)",
+      "doc": "https://workman.petplay.fi/#/api/list-pair/unzip",
+      "lib": "std"
+    },
+    "ListPair.zip": {
+      "sig": "(left: List<T>, right: List<U>) -> Result<List<(T, U)>, Error>",
+      "doc": "https://workman.petplay.fi/#/api/list-pair/zip",
+      "lib": "std"
+    },
+    "Map.debugHeight": {
+      "sig": "(map: Map<T, U>) -> Int32",
+      "doc": "https://workman.petplay.fi/#/api/map/debugHeight",
+      "lib": "std"
+    },
+    "Map.empty": {
+      "sig": "(compare: (T, T) -> Order) -> Map<T, U>",
+      "doc": "https://workman.petplay.fi/#/api/map/empty",
+      "lib": "std"
+    },
+    "Map.filter": {
+      "sig": "(map: Map<T, U>, predicate: (T, U) -> Bool) -> Map<T, U>",
+      "desc": "Retains only entries of `map` satisfying `predicate(key, value)`.",
+      "doc": "https://workman.petplay.fi/#/api/map/filter",
+      "lib": "std"
+    },
+    "Map.foldLeft": {
+      "sig": "(map: Map<T, U>, initial: V, combine: (T, U, V) -> V) -> V",
+      "doc": "https://workman.petplay.fi/#/api/map/foldLeft",
+      "lib": "std"
+    },
+    "Map.foldRight": {
+      "sig": "(map: Map<T, U>, initial: V, combine: (T, U, V) -> V) -> V",
+      "doc": "https://workman.petplay.fi/#/api/map/foldRight",
+      "lib": "std"
+    },
+    "Map.fromList": {
+      "sig": "(compare: (T, T) -> Order, items: List<(T, U)>) -> Map<T, U>",
+      "doc": "https://workman.petplay.fi/#/api/map/fromList",
+      "lib": "std"
+    },
+    "Map.get": {
+      "sig": "(map: Map<T, U>, key: T) -> Option<U>",
+      "doc": "https://workman.petplay.fi/#/api/map/get",
+      "lib": "std"
+    },
+    "Map.has": {
+      "sig": "(map: Map<T, U>, key: T) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/map/has",
+      "lib": "std"
+    },
+    "Map.isEmpty": {
+      "sig": "(map: Map<T, U>) -> Bool",
+      "desc": "Returns `true` if `map` contains no entries.",
+      "doc": "https://workman.petplay.fi/#/api/map/isEmpty",
+      "lib": "std"
+    },
+    "Map.keys": {
+      "sig": "(map: Map<T, U>) -> List<T>",
+      "desc": "Returns all keys of `map` in ascending key order.",
+      "doc": "https://workman.petplay.fi/#/api/map/keys",
+      "lib": "std"
+    },
+    "Map.map": {
+      "sig": "(map: Map<T, U>, transform: U -> V) -> Map<T, V>",
+      "desc": "Transforms every value in `map` using `transform`, preserving keys and structure.",
+      "doc": "https://workman.petplay.fi/#/api/map/map",
+      "lib": "std"
+    },
+    "Map.mapWithKey": {
+      "sig": "(map: Map<T, U>, transform: (T, U) -> V) -> Map<T, V>",
+      "desc": "Transforms every entry in `map` using `transform(key, value)`, preserving keys and structure.",
+      "doc": "https://workman.petplay.fi/#/api/map/mapWithKey",
+      "lib": "std"
+    },
+    "Map.maxEntry": {
+      "sig": "(map: Map<T, U>) -> Option<(T, U)>",
+      "desc": "Returns the entry with the largest key, or `None` if `map` is empty.",
+      "doc": "https://workman.petplay.fi/#/api/map/maxEntry",
+      "lib": "std"
+    },
+    "Map.minEntry": {
+      "sig": "(map: Map<T, U>) -> Option<(T, U)>",
+      "desc": "Returns the entry with the smallest key, or `None` if `map` is empty.",
+      "doc": "https://workman.petplay.fi/#/api/map/minEntry",
+      "lib": "std"
+    },
+    "Map.numberCompare": {
+      "sig": "(left: Real64, right: Real64) -> Order",
+      "doc": "https://workman.petplay.fi/#/api/map/numberCompare",
+      "lib": "std"
+    },
+    "Map.remove": {
+      "sig": "(map: Map<T!, U!>, key: T!) -> Map<T!, U!>!",
+      "doc": "https://workman.petplay.fi/#/api/map/remove",
+      "lib": "std"
+    },
+    "Map.set": {
+      "sig": "(map: Map<T, U>, key: T, value: U) -> Map<T, U>",
+      "doc": "https://workman.petplay.fi/#/api/map/set",
+      "lib": "std"
+    },
+    "Map.singleton": {
+      "sig": "(compare: (T, T) -> Order, key: T, value: U) -> Map<T, U>",
+      "doc": "https://workman.petplay.fi/#/api/map/singleton",
+      "lib": "std"
+    },
+    "Map.size": {
+      "sig": "(map: Map<T, U>) -> Int64",
+      "desc": "Returns the number of entries in `map` as an `Int64`.",
+      "doc": "https://workman.petplay.fi/#/api/map/size",
+      "lib": "std"
+    },
+    "Map.toList": {
+      "sig": "(map: Map<T, U>) -> List<(T, U)>",
+      "doc": "https://workman.petplay.fi/#/api/map/toList",
+      "lib": "std"
+    },
+    "Map.union": {
+      "sig": "(left: Map<T, U>, right: Map<T, U>) -> Map<T, U>",
+      "desc": "Merges two maps, preferring entries from `right` when keys collide.",
+      "doc": "https://workman.petplay.fi/#/api/map/union",
+      "lib": "std"
+    },
+    "Map.unionWith": {
+      "sig": "(left: Map<T!, U!>!, right: Map<T!, U!>, combine: (U, U) -> U!) -> Map<T!, U!>!",
+      "desc": "Merges two maps, combining values with `combine(leftValue, rightValue)` when keys collide.",
+      "doc": "https://workman.petplay.fi/#/api/map/unionWith",
+      "lib": "std"
+    },
+    "Map.update": {
+      "sig": "(map: Map<T!, U!>, key: T!, transform: Option<U> -> Option<U!>) -> Map<T!, U!>!",
+      "doc": "https://workman.petplay.fi/#/api/map/update",
+      "lib": "std"
+    },
+    "Map.values": {
+      "sig": "(map: Map<T, U>) -> List<U>",
+      "desc": "Returns all values of `map` in ascending key order.",
+      "doc": "https://workman.petplay.fi/#/api/map/values",
+      "lib": "std"
+    },
+    "Queue.empty": {
+      "sig": "Queue<T>",
+      "desc": "The empty queue.",
+      "doc": "https://workman.petplay.fi/#/api/queue/empty",
+      "lib": "std"
+    },
+    "Queue.fromList": {
+      "sig": "(items: List<T>) -> Queue<T>",
+      "desc": "Builds a queue from a list, preserving element order (head of list is front of queue).",
+      "doc": "https://workman.petplay.fi/#/api/queue/fromList",
+      "lib": "std"
+    },
+    "Queue.isEmpty": {
+      "sig": "(queue: Queue<T>) -> Bool",
+      "desc": "Returns `true` if `queue` contains no elements.",
+      "doc": "https://workman.petplay.fi/#/api/queue/isEmpty",
+      "lib": "std"
+    },
+    "Queue.length": {
+      "sig": "(queue: Queue<T>) -> Int64",
+      "desc": "Returns the number of elements in `queue` as an `Int64`.",
+      "doc": "https://workman.petplay.fi/#/api/queue/length",
+      "lib": "std"
+    },
+    "Queue.peek": {
+      "sig": "(queue: Queue<T>) -> Option<T>",
+      "desc": "Returns the front element of `queue` without removing it, or `None` if empty.",
+      "doc": "https://workman.petplay.fi/#/api/queue/peek",
+      "lib": "std"
+    },
+    "Queue.pop": {
+      "sig": "(queue: Queue<T>) -> Option<(T, Queue<T>)>",
+      "desc": "Dequeues the front element of `queue` in amortized O(1) time.",
+      "doc": "https://workman.petplay.fi/#/api/queue/pop",
+      "lib": "std"
+    },
+    "Queue.push": {
+      "sig": "(queue: Queue<T>, value: T) -> Queue<T>",
+      "desc": "Enqueues `value` at the back of `queue` in O(1) time.",
+      "doc": "https://workman.petplay.fi/#/api/queue/push",
+      "lib": "std"
+    },
+    "Queue.toList": {
+      "sig": "(queue: Queue<T>) -> List<T>",
+      "desc": "Converts `queue` to a list in FIFO order (front to back).",
+      "doc": "https://workman.petplay.fi/#/api/queue/toList",
+      "lib": "std"
+    },
+    "Set.add": {
+      "sig": "(set: Set<T>, value: T) -> Set<T>",
+      "desc": "Returns a new set with `value` inserted.",
+      "doc": "https://workman.petplay.fi/#/api/set/add",
+      "lib": "std"
+    },
+    "Set.diff": {
+      "sig": "(left: Set<T>, right: Set<T>) -> Set<T>",
+      "desc": "Returns the set difference `left \\ right` (elements in `left` not in `right`).",
+      "doc": "https://workman.petplay.fi/#/api/set/diff",
+      "lib": "std"
+    },
+    "Set.empty": {
+      "sig": "(compare: (T, T) -> Order) -> Set<T>",
+      "desc": "Creates an empty set ordered by `compare`.",
+      "doc": "https://workman.petplay.fi/#/api/set/empty",
+      "lib": "std"
+    },
+    "Set.filter": {
+      "sig": "(set: Set<T>, predicate: T -> Bool) -> Set<T>",
+      "desc": "Retains only elements of `set` satisfying `predicate`.",
+      "doc": "https://workman.petplay.fi/#/api/set/filter",
+      "lib": "std"
+    },
+    "Set.foldLeft": {
+      "sig": "(set: Set<T>, initial: U, combine: (T, U) -> U) -> U",
+      "desc": "Folds elements of `set` in ascending order. Callback takes `(element, accumulator)`.",
+      "doc": "https://workman.petplay.fi/#/api/set/foldLeft",
+      "lib": "std"
+    },
+    "Set.foldRight": {
+      "sig": "(set: Set<T>, initial: U, combine: (T, U) -> U) -> U",
+      "desc": "Folds elements of `set` in descending order. Callback takes `(element, accumulator)`.",
+      "doc": "https://workman.petplay.fi/#/api/set/foldRight",
+      "lib": "std"
+    },
+    "Set.fromList": {
+      "sig": "(compare: (T, T) -> Order, items: List<T>) -> Set<T>",
+      "desc": "Builds a set from a list of elements using `compare`.",
+      "doc": "https://workman.petplay.fi/#/api/set/fromList",
+      "lib": "std"
+    },
+    "Set.has": {
+      "sig": "(set: Set<T>, value: T) -> Bool",
+      "desc": "Returns `true` if `value` is a member of `set`.",
+      "doc": "https://workman.petplay.fi/#/api/set/has",
+      "lib": "std"
+    },
+    "Set.intersect": {
+      "sig": "(left: Set<T>, right: Set<T>) -> Set<T>",
+      "desc": "Returns the intersection of `left` and `right`.",
+      "doc": "https://workman.petplay.fi/#/api/set/intersect",
+      "lib": "std"
+    },
+    "Set.isEmpty": {
+      "sig": "(set: Set<T>) -> Bool",
+      "desc": "Returns `true` if `set` contains no elements.",
+      "doc": "https://workman.petplay.fi/#/api/set/isEmpty",
+      "lib": "std"
+    },
+    "Set.isSubset": {
+      "sig": "(left: Set<T>, right: Set<T>) -> Bool",
+      "desc": "Returns `true` if every element of `left` is also in `right`.",
+      "doc": "https://workman.petplay.fi/#/api/set/isSubset",
+      "lib": "std"
+    },
+    "Set.max": {
+      "sig": "(set: Set<T>) -> Option<T>",
+      "desc": "Returns the largest element in `set`, or `None` if empty.",
+      "doc": "https://workman.petplay.fi/#/api/set/max",
+      "lib": "std"
+    },
+    "Set.min": {
+      "sig": "(set: Set<T>) -> Option<T>",
+      "desc": "Returns the smallest element in `set`, or `None` if empty.",
+      "doc": "https://workman.petplay.fi/#/api/set/min",
+      "lib": "std"
+    },
+    "Set.remove": {
+      "sig": "(set: Set<T!>, value: T!) -> Set<T!>!",
+      "desc": "Returns a new set with `value` removed (if present).",
+      "doc": "https://workman.petplay.fi/#/api/set/remove",
+      "lib": "std"
+    },
+    "Set.singleton": {
+      "sig": "(compare: (T, T) -> Order, value: T) -> Set<T>",
+      "desc": "Creates a set containing a single element.",
+      "doc": "https://workman.petplay.fi/#/api/set/singleton",
+      "lib": "std"
+    },
+    "Set.size": {
+      "sig": "(set: Set<T>) -> Int64",
+      "desc": "Returns the number of elements in `set` as an `Int64`.",
+      "doc": "https://workman.petplay.fi/#/api/set/size",
+      "lib": "std"
+    },
+    "Set.toList": {
+      "sig": "(set: Set<T>) -> List<T>",
+      "desc": "Returns all elements of `set` in ascending order.",
+      "doc": "https://workman.petplay.fi/#/api/set/toList",
+      "lib": "std"
+    },
+    "Set.union": {
+      "sig": "(left: Set<T>, right: Set<T>) -> Set<T>",
+      "desc": "Returns the union of `left` and `right`.",
+      "doc": "https://workman.petplay.fi/#/api/set/union",
+      "lib": "std"
+    },
+    "Vector.all": {
+      "sig": "(vector: Vector.Vector<T!>, predicate: T -> Bool) -> Bool!",
+      "doc": "https://workman.petplay.fi/#/api/vector/all",
+      "lib": "std"
+    },
+    "Vector.at": {
+      "sig": "(vector: Vector.Vector<T!>, index: Real64) -> Result<T!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/vector/at",
+      "lib": "std"
+    },
+    "Vector.compareWith": {
+      "sig": "(left: Vector.Vector<T>, right: Vector.Vector<U>, compare: (T, U) -> Order!) -> Order!",
+      "doc": "https://workman.petplay.fi/#/api/vector/compareWith",
+      "lib": "std"
+    },
+    "Vector.concat": {
+      "sig": "(vectors: List<Vector.Vector<T>>) -> Vector.Vector<T>!",
+      "doc": "https://workman.petplay.fi/#/api/vector/concat",
+      "lib": "std"
+    },
+    "Vector.exists": {
+      "sig": "(vector: Vector.Vector<T!>, predicate: T -> Bool) -> Bool!",
+      "doc": "https://workman.petplay.fi/#/api/vector/exists",
+      "lib": "std"
+    },
+    "Vector.find": {
+      "sig": "(vector: Vector.Vector<T!>, predicate: T -> Bool) -> Option<T!>!",
+      "doc": "https://workman.petplay.fi/#/api/vector/find",
+      "lib": "std"
+    },
+    "Vector.findi": {
+      "sig": "(vector: Vector.Vector<T>, predicate: (Real64, T) -> Bool) -> Option<(Real64!, T!)>!",
+      "doc": "https://workman.petplay.fi/#/api/vector/findi",
+      "lib": "std"
+    },
+    "Vector.foldLeft": {
+      "sig": "(vector: Vector.Vector<T!>, initial: U!, f: (T, U) -> U!) -> U!",
+      "doc": "https://workman.petplay.fi/#/api/vector/foldLeft",
+      "lib": "std"
+    },
+    "Vector.foldLefti": {
+      "sig": "(vector: Vector.Vector<T>, initial: U!, f: (Real64, T, U) -> U!) -> U!",
+      "doc": "https://workman.petplay.fi/#/api/vector/foldLefti",
+      "lib": "std"
+    },
+    "Vector.foldRight": {
+      "sig": "(vector: Vector.Vector<T!>, initial: U!, f: (T, U) -> U!) -> U!",
+      "doc": "https://workman.petplay.fi/#/api/vector/foldRight",
+      "lib": "std"
+    },
+    "Vector.foldRighti": {
+      "sig": "(vector: Vector.Vector<T>, initial: U!, f: (Real64, T, U) -> U!) -> U!",
+      "doc": "https://workman.petplay.fi/#/api/vector/foldRighti",
+      "lib": "std"
+    },
+    "Vector.forEach": {
+      "sig": "(vector: Vector.Vector<T!>, f: T -> U) -> Void!",
+      "doc": "https://workman.petplay.fi/#/api/vector/forEach",
+      "lib": "std"
+    },
+    "Vector.forEachi": {
+      "sig": "(vector: Vector.Vector<T>, f: (Real64, T) -> U) -> Void!",
+      "doc": "https://workman.petplay.fi/#/api/vector/forEachi",
+      "lib": "std"
+    },
+    "Vector.fromList": {
+      "sig": "(items: List<T>) -> Vector.Vector<T>!",
+      "doc": "https://workman.petplay.fi/#/api/vector/fromList",
+      "lib": "std"
+    },
+    "Vector.length": {
+      "sig": "(vector: Vector.Vector<T>) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/vector/length",
+      "lib": "std"
+    },
+    "Vector.map": {
+      "sig": "(vector: Vector.Vector<T>, f: T -> U) -> Vector.Vector<U>!",
+      "doc": "https://workman.petplay.fi/#/api/vector/map",
+      "lib": "std"
+    },
+    "Vector.mapi": {
+      "sig": "(vector: Vector.Vector<T>, f: (Real64, T) -> U) -> Vector.Vector<U>!",
+      "doc": "https://workman.petplay.fi/#/api/vector/mapi",
+      "lib": "std"
+    },
+    "Vector.maxLen": {
+      "sig": "Real64",
+      "doc": "https://workman.petplay.fi/#/api/vector/maxLen",
+      "lib": "std"
+    },
+    "Vector.tabulate": {
+      "sig": "(count: Real64, generate: Real64 -> T) -> Vector.Vector<T>!",
+      "doc": "https://workman.petplay.fi/#/api/vector/tabulate",
+      "lib": "std"
+    },
+    "Vector.toList": {
+      "sig": "(vector: Vector.Vector<T!>) -> List<T!>!",
+      "desc": "Converts a vector into a list of its elements in index order.",
+      "doc": "https://workman.petplay.fi/#/api/vector/toList",
+      "lib": "std"
+    },
+    "Vector.update": {
+      "sig": "(vector: Vector.Vector<T>, index: Real64, value: T) -> Result<Vector.Vector<T>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/vector/update",
+      "lib": "std"
+    },
+    "VectorSlice.all": {
+      "sig": "(slice: VectorSlice.Slice<T!>, predicate: T -> Bool) -> Bool!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/all",
+      "lib": "std"
+    },
+    "VectorSlice.at": {
+      "sig": "(slice: VectorSlice.Slice<T!>, index: Real64) -> Result<T!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/at",
+      "lib": "std"
+    },
+    "VectorSlice.base": {
+      "sig": "(slice: VectorSlice.Slice<T>) -> (Vector.Vector<T>, Real64, Real64)!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/base",
+      "lib": "std"
+    },
+    "VectorSlice.compareWith": {
+      "sig": "(left: VectorSlice.Slice<T>, right: VectorSlice.Slice<U>, compare: (T, U) -> Order!) -> Order!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/compareWith",
+      "lib": "std"
+    },
+    "VectorSlice.concat": {
+      "sig": "(slices: List<VectorSlice.Slice<T>>) -> Vector.Vector<T>!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/concat",
+      "lib": "std"
+    },
+    "VectorSlice.exists": {
+      "sig": "(slice: VectorSlice.Slice<T!>, predicate: T -> Bool) -> Bool!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/exists",
+      "lib": "std"
+    },
+    "VectorSlice.find": {
+      "sig": "(slice: VectorSlice.Slice<T!>, predicate: T -> Bool) -> Option<T!>!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/find",
+      "lib": "std"
+    },
+    "VectorSlice.findi": {
+      "sig": "(slice: VectorSlice.Slice<T>, predicate: (Real64, T) -> Bool) -> Option<(Real64!, T!)>!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/findi",
+      "lib": "std"
+    },
+    "VectorSlice.foldLeft": {
+      "sig": "(slice: VectorSlice.Slice<T!>, initial: U!, f: (T, U) -> U!) -> U!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/foldLeft",
+      "lib": "std"
+    },
+    "VectorSlice.foldLefti": {
+      "sig": "(slice: VectorSlice.Slice<T>, initial: U!, f: (Real64, T, U) -> U!) -> U!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/foldLefti",
+      "lib": "std"
+    },
+    "VectorSlice.foldRight": {
+      "sig": "(slice: VectorSlice.Slice<T!>, initial: U!, f: (T, U) -> U!) -> U!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/foldRight",
+      "lib": "std"
+    },
+    "VectorSlice.foldRighti": {
+      "sig": "(slice: VectorSlice.Slice<T>, initial: U!, f: (Real64, T, U) -> U!) -> U!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/foldRighti",
+      "lib": "std"
+    },
+    "VectorSlice.forEach": {
+      "sig": "(slice: VectorSlice.Slice<T!>, f: T -> Void!) -> Void!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/forEach",
+      "lib": "std"
+    },
+    "VectorSlice.forEachi": {
+      "sig": "(slice: VectorSlice.Slice<T!>, f: (Real64, T) -> Void!) -> Void!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/forEachi",
+      "lib": "std"
+    },
+    "VectorSlice.full": {
+      "sig": "(vector: Vector.Vector<T>) -> VectorSlice.Slice<T>!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/full",
+      "lib": "std"
+    },
+    "VectorSlice.getItem": {
+      "sig": "(slice: VectorSlice.Slice<T>) -> Option<(T!, VectorSlice.Slice<T>!)>!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/getItem",
+      "lib": "std"
+    },
+    "VectorSlice.isEmpty": {
+      "sig": "(slice: VectorSlice.Slice<T>) -> Bool!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/isEmpty",
+      "lib": "std"
+    },
+    "VectorSlice.length": {
+      "sig": "(slice: VectorSlice.Slice<T>) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/length",
+      "lib": "std"
+    },
+    "VectorSlice.map": {
+      "sig": "(slice: VectorSlice.Slice<T!>, f: T -> U) -> Vector.Vector<U>!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/map",
+      "lib": "std"
+    },
+    "VectorSlice.mapi": {
+      "sig": "(slice: VectorSlice.Slice<T>, f: (Real64, T) -> U) -> Vector.Vector<U>!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/mapi",
+      "lib": "std"
+    },
+    "VectorSlice.slice": {
+      "sig": "(vector: Vector.Vector<T>, start: Real64, count: Option<Real64>) -> Result<VectorSlice.Slice<T>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/slice",
+      "lib": "std"
+    },
+    "VectorSlice.subslice": {
+      "sig": "(parent: VectorSlice.Slice<T>, start: Real64, count: Option<Real64>) -> Result<VectorSlice.Slice<T>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/subslice",
+      "lib": "std"
+    },
+    "VectorSlice.vector": {
+      "sig": "(slice: VectorSlice.Slice<T>) -> Vector.Vector<T>!",
+      "doc": "https://workman.petplay.fi/#/api/vector-slice/vector",
+      "lib": "std"
+    },
+    "Word8Vector.at": {
+      "sig": "(vector: Word8Vector.Vector, index: Real64) -> Result<Word8!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/word8-vector/at",
+      "lib": "std"
+    },
+    "Word8Vector.concat": {
+      "sig": "(vectors: List<Word8Vector.Vector>) -> Word8Vector.Vector!",
+      "doc": "https://workman.petplay.fi/#/api/word8-vector/concat",
+      "lib": "std"
+    },
+    "Word8Vector.empty": {
+      "sig": "Word8Vector.Vector!",
+      "doc": "https://workman.petplay.fi/#/api/word8-vector/empty",
+      "lib": "std"
+    },
+    "Word8Vector.fromList": {
+      "sig": "(bytes: List<Word8>) -> Word8Vector.Vector!",
+      "doc": "https://workman.petplay.fi/#/api/word8-vector/fromList",
+      "lib": "std"
+    },
+    "Word8Vector.length": {
+      "sig": "(vector: Word8Vector.Vector) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/word8-vector/length",
+      "lib": "std"
+    },
+    "Word8Vector.mapi": {
+      "sig": "(vector: Word8Vector.Vector, transform: (Real64, Word8) -> Word8) -> Word8Vector.Vector!",
+      "doc": "https://workman.petplay.fi/#/api/word8-vector/mapi",
+      "lib": "std"
+    },
+    "Word8Vector.tabulate": {
+      "sig": "(count: Real64, generate: Real64 -> Word8) -> Word8Vector.Vector!",
+      "doc": "https://workman.petplay.fi/#/api/word8-vector/tabulate",
+      "lib": "std"
+    },
+    "Word8Vector.toList": {
+      "sig": "(vector: Word8Vector.Vector) -> List<Word8!>!",
+      "doc": "https://workman.petplay.fi/#/api/word8-vector/toList",
+      "lib": "std"
+    },
+    "Word8Vector.unfoldN": {
+      "sig": "(count: Real64, initial: T, step: T -> (Word8, T)) -> (Word8Vector.Vector, T)!",
+      "doc": "https://workman.petplay.fi/#/api/word8-vector/unfoldN",
+      "lib": "std"
+    },
+    "Word8Vector.update": {
+      "sig": "(vector: Word8Vector.Vector, index: Real64, value: Word8) -> Result<Word8Vector.Vector!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/word8-vector/update",
+      "lib": "std"
+    },
+    "Word8VectorSlice.at": {
+      "sig": "(bytes: Word8VectorSlice.Slice, index: Real64) -> Result<Word8!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/word8-vector-slice/at",
+      "lib": "std"
+    },
+    "Word8VectorSlice.base": {
+      "sig": "(arg1: Word8VectorSlice.Slice) -> (Word8Vector.Vector, Real64, Real64)!",
+      "doc": "https://workman.petplay.fi/#/api/word8-vector-slice/base",
+      "lib": "std"
+    },
+    "Word8VectorSlice.concat": {
+      "sig": "(slices: List<Word8VectorSlice.Slice>) -> Word8Vector.Vector!",
+      "doc": "https://workman.petplay.fi/#/api/word8-vector-slice/concat",
+      "lib": "std"
+    },
+    "Word8VectorSlice.full": {
+      "sig": "(arg1: Word8Vector.Vector) -> Word8VectorSlice.Slice!",
+      "doc": "https://workman.petplay.fi/#/api/word8-vector-slice/full",
+      "lib": "std"
+    },
+    "Word8VectorSlice.isEmpty": {
+      "sig": "(bytes: Word8VectorSlice.Slice) -> Bool!",
+      "doc": "https://workman.petplay.fi/#/api/word8-vector-slice/isEmpty",
+      "lib": "std"
+    },
+    "Word8VectorSlice.length": {
+      "sig": "(arg1: Word8VectorSlice.Slice) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/word8-vector-slice/length",
+      "lib": "std"
+    },
+    "Word8VectorSlice.slice": {
+      "sig": "(vector: Word8Vector.Vector, start: Real64, length: Option<Real64>) -> Result<Word8VectorSlice.Slice!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/word8-vector-slice/slice",
+      "lib": "std"
+    },
+    "Word8VectorSlice.subslice": {
+      "sig": "(bytes: Word8VectorSlice.Slice, start: Real64, length: Option<Real64>) -> Result<Word8VectorSlice.Slice!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/word8-vector-slice/subslice",
+      "lib": "std"
+    },
+    "Word8VectorSlice.vector": {
+      "sig": "(arg1: Word8VectorSlice.Slice) -> Word8Vector.Vector!",
+      "doc": "https://workman.petplay.fi/#/api/word8-vector-slice/vector",
+      "lib": "std"
+    },
+    "Bytes.at": {
+      "sig": "(bytes: List<T>, index: Int32) -> Result<T, Error>",
+      "doc": "https://workman.petplay.fi/#/api/basis-bytes/at",
+      "lib": "basis"
+    },
+    "Bytes.compare": {
+      "sig": "(left: List<Char>, right: List<Char>) -> Result<Order, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-bytes/compare",
+      "lib": "basis"
+    },
+    "Bytes.compareWith": {
+      "sig": "(left: List<Char>, right: List<Char>, nonByte: Int32 -> T) -> Result<Order, T>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-bytes/compareWith",
+      "lib": "basis"
+    },
+    "Bytes.fields": {
+      "sig": "(bytes: List<T>, delimiter: T -> Bool) -> List<List<T>>",
+      "doc": "https://workman.petplay.fi/#/api/basis-bytes/fields",
+      "lib": "basis"
+    },
+    "Bytes.isPrefix": {
+      "sig": "($wm_match_4: (List<T>, List<T>)) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-bytes/isPrefix",
+      "lib": "basis"
+    },
+    "Bytes.isSubstring": {
+      "sig": "(bytes: List<T>, needle: List<T>) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-bytes/isSubstring",
+      "lib": "basis"
+    },
+    "Bytes.isSuffix": {
+      "sig": "(bytes: List<T>, suffix: List<T>) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-bytes/isSuffix",
+      "lib": "basis"
+    },
+    "Bytes.length": {
+      "sig": "(bytes: List<T>) -> Int32",
+      "doc": "https://workman.petplay.fi/#/api/basis-bytes/length",
+      "lib": "basis"
+    },
+    "Bytes.next": {
+      "sig": "($wm_match_7: Reader) -> Option<(Char, Reader)>",
+      "doc": "https://workman.petplay.fi/#/api/basis-bytes/next",
+      "lib": "basis"
+    },
+    "Bytes.peek": {
+      "sig": "($wm_match_6: Reader) -> Option<Char>",
+      "doc": "https://workman.petplay.fi/#/api/basis-bytes/peek",
+      "lib": "basis"
+    },
+    "Bytes.position": {
+      "sig": "($wm_match_5: Reader) -> Int32",
+      "doc": "https://workman.petplay.fi/#/api/basis-bytes/position",
+      "lib": "basis"
+    },
+    "Bytes.reader": {
+      "sig": "(bytes: List<Char>) -> Result<Reader, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-bytes/reader",
+      "lib": "basis"
+    },
+    "Bytes.slice": {
+      "sig": "(bytes: List<T>, start: Int32, count: Int32) -> Result<List<T>, Error>",
+      "doc": "https://workman.petplay.fi/#/api/basis-bytes/slice",
+      "lib": "basis"
+    },
+    "Bytes.splitAt": {
+      "sig": "(bytes: List<T>, index: Int32) -> Result<(List<T>, List<T>), Error>",
+      "doc": "https://workman.petplay.fi/#/api/basis-bytes/splitAt",
+      "lib": "basis"
+    },
+    "Bytes.trim": {
+      "sig": "(bytes: List<T>, predicate: T -> Bool) -> List<T>",
+      "doc": "https://workman.petplay.fi/#/api/basis-bytes/trim",
+      "lib": "basis"
+    },
+    "Bytes.validate": {
+      "sig": "(bytes: List<Char>) -> Result<List<Char>, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-bytes/validate",
+      "lib": "basis"
+    },
+    "Char.byteChars": {
+      "sig": "List<Char>",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/byteChars",
+      "lib": "basis"
+    },
+    "Char.compareAscii": {
+      "sig": "(left: Char, right: Char) -> Result<Order, Error>",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/compareAscii",
+      "lib": "basis"
+    },
+    "Char.contains": {
+      "sig": "(chars: List<Char>, c: Char) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/contains",
+      "lib": "basis"
+    },
+    "Char.convert": {
+      "sig": "(c: T, sourceChars: List<T>, targetChars: List<T>) -> T",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/convert",
+      "lib": "basis"
+    },
+    "Char.fromCode": {
+      "sig": "(code: Int32) -> Result<Char!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/fromCode",
+      "lib": "basis"
+    },
+    "Char.isAlpha": {
+      "sig": "(c: Char) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isAlpha",
+      "lib": "basis"
+    },
+    "Char.isAlphaNum": {
+      "sig": "(c: Char) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isAlphaNum",
+      "lib": "basis"
+    },
+    "Char.isAscii": {
+      "sig": "(c: Char) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isAscii",
+      "lib": "basis"
+    },
+    "Char.isAsciiChars": {
+      "sig": "List<Char>",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isAsciiChars",
+      "lib": "basis"
+    },
+    "Char.isCntrl": {
+      "sig": "(c: Char) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isCntrl",
+      "lib": "basis"
+    },
+    "Char.isCntrlChars": {
+      "sig": "List<Char>",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isCntrlChars",
+      "lib": "basis"
+    },
+    "Char.isDigit": {
+      "sig": "(c: Char) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isDigit",
+      "lib": "basis"
+    },
+    "Char.isDigitChars": {
+      "sig": "List<Char>",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isDigitChars",
+      "lib": "basis"
+    },
+    "Char.isGraph": {
+      "sig": "(c: Char) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isGraph",
+      "lib": "basis"
+    },
+    "Char.isGraphChars": {
+      "sig": "List<Char>",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isGraphChars",
+      "lib": "basis"
+    },
+    "Char.isHexDigit": {
+      "sig": "(c: Char) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isHexDigit",
+      "lib": "basis"
+    },
+    "Char.isLower": {
+      "sig": "(c: Char) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isLower",
+      "lib": "basis"
+    },
+    "Char.isLowerChars": {
+      "sig": "List<Char>",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isLowerChars",
+      "lib": "basis"
+    },
+    "Char.isPrint": {
+      "sig": "(c: Char) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isPrint",
+      "lib": "basis"
+    },
+    "Char.isPrintChars": {
+      "sig": "List<Char>",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isPrintChars",
+      "lib": "basis"
+    },
+    "Char.isPunct": {
+      "sig": "(c: Char) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isPunct",
+      "lib": "basis"
+    },
+    "Char.isSpace": {
+      "sig": "(c: Char) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isSpace",
+      "lib": "basis"
+    },
+    "Char.isSpaceChars": {
+      "sig": "List<Char>",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isSpaceChars",
+      "lib": "basis"
+    },
+    "Char.isUpper": {
+      "sig": "(c: Char) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isUpper",
+      "lib": "basis"
+    },
+    "Char.isUpperChars": {
+      "sig": "List<Char>",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/isUpperChars",
+      "lib": "basis"
+    },
+    "Char.lower": {
+      "sig": "List<Char>",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/lower",
+      "lib": "basis"
+    },
+    "Char.member": {
+      "sig": "(c: Char, chars: List<Char>) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/member",
+      "lib": "basis"
+    },
+    "Char.toCode": {
+      "sig": "(c: Char) -> Result<Int32!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/toCode",
+      "lib": "basis"
+    },
+    "Char.toLower": {
+      "sig": "(c: Char) -> Char",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/toLower",
+      "lib": "basis"
+    },
+    "Char.toUpper": {
+      "sig": "(c: Char) -> Char",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/toUpper",
+      "lib": "basis"
+    },
+    "Char.upper": {
+      "sig": "List<Char>",
+      "doc": "https://workman.petplay.fi/#/api/basis-char/upper",
+      "lib": "basis"
+    },
+    "Source.at": {
+      "sig": "(tree: Source, index: Int32) -> Result<Char, Error>",
+      "doc": "https://workman.petplay.fi/#/api/basis-source/at",
+      "lib": "basis"
+    },
+    "Source.boundary": {
+      "sig": "(tree: Source, index: Int32) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-source/boundary",
+      "lib": "basis"
+    },
+    "Source.build": {
+      "sig": "(bytes: List<Char>) -> Source",
+      "doc": "https://workman.petplay.fi/#/api/basis-source/build",
+      "lib": "basis"
+    },
+    "Source.fromBytes": {
+      "sig": "(bytes: List<Char>) -> Result<Source, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-source/fromBytes",
+      "lib": "basis"
+    },
+    "Source.fromNative": {
+      "sig": "(value: String) -> Result<Source, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-source/fromNative",
+      "lib": "basis"
+    },
+    "Source.join": {
+      "sig": "(left: Source, right: Source) -> Source",
+      "doc": "https://workman.petplay.fi/#/api/basis-source/join",
+      "lib": "basis"
+    },
+    "Source.length": {
+      "sig": "($wm_match_0: Source) -> Int32",
+      "doc": "https://workman.petplay.fi/#/api/basis-source/length",
+      "lib": "basis"
+    },
+    "Source.slice": {
+      "sig": "(tree: Source, start: Int32, count: Int32) -> Result<List<Char>, Error>",
+      "doc": "https://workman.petplay.fi/#/api/basis-source/slice",
+      "lib": "basis"
+    },
+    "Unicode.encodeCodes": {
+      "sig": "(codes: List<Int32>, index: Int32) -> Result<List<Char!>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-unicode/encodeCodes",
+      "lib": "basis"
+    },
+    "Unicode.isScalar": {
+      "sig": "(value: Int32) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-unicode/isScalar",
+      "lib": "basis"
+    },
+    "Unicode.scalarError": {
+      "sig": "(value: Int32) -> Reason",
+      "doc": "https://workman.petplay.fi/#/api/basis-unicode/scalarError",
+      "lib": "basis"
+    },
+    "Unicode.split": {
+      "sig": "(value: Int32, base: Int32) -> (Int32, Int32)",
+      "doc": "https://workman.petplay.fi/#/api/basis-unicode/split",
+      "lib": "basis"
+    },
+    "Utf16.decode": {
+      "sig": "(bytes: List<Char>!, order: Endian) -> Result<List<Int32!>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-utf16/decode",
+      "lib": "basis"
+    },
+    "Utf16.decodeOne": {
+      "sig": "(bytes: List<Char>, order: Endian, offset: Int32) -> Result<(Int32!, List<Char>, Int32), Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-utf16/decodeOne",
+      "lib": "basis"
+    },
+    "Utf16.encode": {
+      "sig": "(scalars: List<Int32>, order: Endian) -> Result<List<Char!>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-utf16/encode",
+      "lib": "basis"
+    },
+    "Utf16.encodeOne": {
+      "sig": "(code: Int32, order: Endian, index: Int32) -> Result<List<Char!>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-utf16/encodeOne",
+      "lib": "basis"
+    },
+    "Utf16.readUnit": {
+      "sig": "(bytes: List<Char>, order: Endian, offset: Int32) -> Result<(Int32!, List<Char>), Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-utf16/readUnit",
+      "lib": "basis"
+    },
+    "Utf16.unitCodes": {
+      "sig": "(unitCode: Int32, order: Endian) -> List<Int32>",
+      "doc": "https://workman.petplay.fi/#/api/basis-utf16/unitCodes",
+      "lib": "basis"
+    },
+    "Utf8.decode": {
+      "sig": "(bytes: List<Char>!) -> Result<List<Int32!>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-utf8/decode",
+      "lib": "basis"
+    },
+    "Utf8.decodeOne": {
+      "sig": "(bytes: List<Char>, offset: Int32) -> Result<(Int32!, List<Char>, Int32), Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-utf8/decodeOne",
+      "lib": "basis"
+    },
+    "Utf8.encode": {
+      "sig": "(scalars: List<Int32>) -> Result<List<Char!>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-utf8/encode",
+      "lib": "basis"
+    },
+    "Utf8.encodeOne": {
+      "sig": "(code: Int32, index: Int32) -> Result<List<Char!>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-utf8/encodeOne",
+      "lib": "basis"
+    },
+    "Byte.bytesToString": {
+      "sig": "(arg1: Word8Vector.Vector) -> String!",
+      "doc": "https://workman.petplay.fi/#/api/byte/bytesToString",
+      "lib": "std"
+    },
+    "Byte.stringToBytes": {
+      "sig": "(arg1: String) -> Word8Vector.Vector!",
+      "doc": "https://workman.petplay.fi/#/api/byte/stringToBytes",
+      "lib": "std"
+    },
+    "String.compare": {
+      "sig": "(left: String, right: String) -> Result<Order, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string/compare",
+      "lib": "std"
+    },
+    "String.concat": {
+      "sig": "(pieces: List<String>) -> String",
+      "doc": "https://workman.petplay.fi/#/api/string/concat",
+      "lib": "std"
+    },
+    "String.concatWith": {
+      "sig": "(pieces: List<String>, separator: String) -> String",
+      "doc": "https://workman.petplay.fi/#/api/string/concatWith",
+      "lib": "std"
+    },
+    "String.extract": {
+      "sig": "(value: String, start: Int64, count: Option<Int64>) -> Result<String!, Slice_error>!",
+      "doc": "https://workman.petplay.fi/#/api/string/extract",
+      "lib": "std"
+    },
+    "String.extract32": {
+      "sig": "(value: String, start: Int32, count: Option<Int32>) -> Result<String!, Slice_error>!",
+      "doc": "https://workman.petplay.fi/#/api/string/extract32",
+      "lib": "std"
+    },
+    "String.fields": {
+      "sig": "(value: String, delimiter: Char -> Bool) -> Result<List<String!>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string/fields",
+      "lib": "std"
+    },
+    "String.fromChar": {
+      "sig": "(c: Char) -> String!",
+      "doc": "https://workman.petplay.fi/#/api/string/fromChar",
+      "lib": "std"
+    },
+    "String.fromNative": {
+      "sig": "(value: String) -> Result<List<Char!>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string/fromNative",
+      "lib": "std"
+    },
+    "String.isPrefix": {
+      "sig": "(value: String, prefix: String) -> Result<Bool, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string/isPrefix",
+      "lib": "std"
+    },
+    "String.isSubsequence": {
+      "sig": "(text: String, pattern: String) -> Result<Bool!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string/isSubsequence",
+      "lib": "std"
+    },
+    "String.isSubstring": {
+      "sig": "(value: String, needle: String) -> Result<Bool, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string/isSubstring",
+      "lib": "std"
+    },
+    "String.isSuffix": {
+      "sig": "(value: String, suffix: String) -> Result<Bool!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string/isSuffix",
+      "lib": "std"
+    },
+    "String.lines": {
+      "sig": "(value: String) -> Result<List<String!>!, Error>!",
+      "desc": "Splits `value` into lines on `\\n` (stripping a preceding `\\r` if present).",
+      "doc": "https://workman.petplay.fi/#/api/string/lines",
+      "lib": "std"
+    },
+    "String.map": {
+      "sig": "(value: String, transform: Char -> Char) -> Result<String!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string/map",
+      "lib": "std"
+    },
+    "String.replace": {
+      "sig": "(value: String, needle: String, replacement: String) -> Result<String!, Error>!",
+      "desc": "Replaces all non-overlapping occurrences of `needle` in `value` with `replacement`.",
+      "doc": "https://workman.petplay.fi/#/api/string/replace",
+      "lib": "std"
+    },
+    "String.size": {
+      "sig": "(value: String) -> Result<Int64, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string/size",
+      "lib": "std"
+    },
+    "String.size32": {
+      "sig": "(value: String) -> Result<Int32, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string/size32",
+      "lib": "std"
+    },
+    "String.split": {
+      "sig": "(value: String, separator: String) -> Result<List<String!>!, Error>!",
+      "desc": "Splits `value` on every non-overlapping occurrence of `separator`.",
+      "doc": "https://workman.petplay.fi/#/api/string/split",
+      "lib": "std"
+    },
+    "String.str": {
+      "sig": "(c: Char) -> Result<String!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string/str",
+      "lib": "std"
+    },
+    "String.stripPrefix": {
+      "sig": "(value: String, prefix: String) -> Result<Option<String!>, Error>!",
+      "desc": "Removes `prefix` from the start of `value`, returning `Some(rest)` if it matched or `None`.",
+      "doc": "https://workman.petplay.fi/#/api/string/stripPrefix",
+      "lib": "std"
+    },
+    "String.stripSuffix": {
+      "sig": "(value: String, suffix: String) -> Result<Option<String!>, Error>!",
+      "desc": "Removes `suffix` from the end of `value`, returning `Some(rest)` if it matched or `None`.",
+      "doc": "https://workman.petplay.fi/#/api/string/stripSuffix",
+      "lib": "std"
+    },
+    "String.substring": {
+      "sig": "(value: String, start: Int64, count: Int64) -> Result<String!, Slice_error>!",
+      "doc": "https://workman.petplay.fi/#/api/string/substring",
+      "lib": "std"
+    },
+    "String.substring32": {
+      "sig": "(value: String, start: Int32, count: Int32) -> Result<String!, Slice_error>!",
+      "doc": "https://workman.petplay.fi/#/api/string/substring32",
+      "lib": "std"
+    },
+    "String.tokens": {
+      "sig": "(value: String, delimiter: Char -> Bool) -> Result<List<String!>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string/tokens",
+      "lib": "std"
+    },
+    "String.toList": {
+      "sig": "(value: String) -> List<String!>!",
+      "doc": "https://workman.petplay.fi/#/api/string/toList",
+      "lib": "std"
+    },
+    "String.toNative": {
+      "sig": "(bytes: List<Char>) -> Result<String!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string/toNative",
+      "lib": "std"
+    },
+    "String.translate": {
+      "sig": "(value: String, transform: Char -> String) -> Result<String!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string/translate",
+      "lib": "std"
+    },
+    "String.trim": {
+      "sig": "(value: String, predicate: Char -> Bool) -> Result<String!, Error>!",
+      "desc": "Removes leading and trailing byte characters satisfying `predicate`.",
+      "doc": "https://workman.petplay.fi/#/api/string/trim",
+      "lib": "std"
+    },
+    "String.trimEnd": {
+      "sig": "(value: String, predicate: Char -> Bool) -> Result<String!, Error>!",
+      "desc": "Removes trailing byte characters satisfying `predicate`.",
+      "doc": "https://workman.petplay.fi/#/api/string/trimEnd",
+      "lib": "std"
+    },
+    "String.trimSpace": {
+      "sig": "(value: String) -> Result<String!, Error>!",
+      "desc": "Removes leading and trailing ASCII whitespace.",
+      "doc": "https://workman.petplay.fi/#/api/string/trimSpace",
+      "lib": "std"
+    },
+    "String.trimStart": {
+      "sig": "(value: String, predicate: Char -> Bool) -> Result<String!, Error>!",
+      "desc": "Removes leading byte characters satisfying `predicate`.",
+      "doc": "https://workman.petplay.fi/#/api/string/trimStart",
+      "lib": "std"
+    },
+    "StringCvt.pad32": {
+      "sig": "(value: String, width: Int32, piece: String, length: Int32, left: Bool) -> String",
+      "doc": "https://workman.petplay.fi/#/api/string-cvt/pad32",
+      "lib": "std"
+    },
+    "StringCvt.padLeft": {
+      "sig": "(value: String, width: Int64, c: Char) -> Result<String!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string-cvt/padLeft",
+      "lib": "std"
+    },
+    "StringCvt.padLeft32": {
+      "sig": "(value: String, width: Int32, c: Char) -> Result<String, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string-cvt/padLeft32",
+      "lib": "std"
+    },
+    "StringCvt.padRight": {
+      "sig": "(value: String, width: Int64, c: Char) -> Result<String!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string-cvt/padRight",
+      "lib": "std"
+    },
+    "StringCvt.padRight32": {
+      "sig": "(value: String, width: Int32, c: Char) -> Result<String, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string-cvt/padRight32",
+      "lib": "std"
+    },
+    "StringCvt.padTextLeft": {
+      "sig": "(value: String, width: Int64, scalar: Int32) -> Result<String!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string-cvt/padTextLeft",
+      "lib": "std"
+    },
+    "StringCvt.padTextLeft32": {
+      "sig": "(value: String, width: Int32, scalar: Int32) -> Result<String, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string-cvt/padTextLeft32",
+      "lib": "std"
+    },
+    "StringCvt.padTextRight": {
+      "sig": "(value: String, width: Int64, scalar: Int32) -> Result<String!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string-cvt/padTextRight",
+      "lib": "std"
+    },
+    "StringCvt.padTextRight32": {
+      "sig": "(value: String, width: Int32, scalar: Int32) -> Result<String, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/string-cvt/padTextRight32",
+      "lib": "std"
+    },
+    "StringCvt.repeat32": {
+      "sig": "(piece: String, count: Int32) -> String",
+      "doc": "https://workman.petplay.fi/#/api/string-cvt/repeat32",
+      "lib": "std"
+    },
+    "Text.compare": {
+      "sig": "(left: String, right: String) -> Result<Order, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/compare",
+      "lib": "std"
+    },
+    "Text.explode": {
+      "sig": "(value: String) -> Result<List<Int32!>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/explode",
+      "lib": "std"
+    },
+    "Text.extract": {
+      "sig": "(value: String, start: Int64, count: Option<Int64>) -> Result<String!, Slice_error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/extract",
+      "lib": "std"
+    },
+    "Text.extract32": {
+      "sig": "(value: String, start: Int32, count: Option<Int32>) -> Result<String!, Slice_error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/extract32",
+      "lib": "std"
+    },
+    "Text.fields": {
+      "sig": "(value: String, delimiter: Int32 -> Bool) -> Result<List<String!>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/fields",
+      "lib": "std"
+    },
+    "Text.fromUtf8": {
+      "sig": "(bytes: List<Char>!) -> Result<String!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/fromUtf8",
+      "lib": "std"
+    },
+    "Text.implode": {
+      "sig": "(scalars: List<Int32>) -> Result<String!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/implode",
+      "lib": "std"
+    },
+    "Text.isPrefix": {
+      "sig": "(value: String, prefix: String) -> Result<Bool, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/isPrefix",
+      "lib": "std"
+    },
+    "Text.isSubstring": {
+      "sig": "(value: String, needle: String) -> Result<Bool, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/isSubstring",
+      "lib": "std"
+    },
+    "Text.isSuffix": {
+      "sig": "(value: String, suffix: String) -> Result<Bool!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/isSuffix",
+      "lib": "std"
+    },
+    "Text.lines": {
+      "sig": "(value: String) -> Result<List<String!>!, Error>!",
+      "desc": "Splits `value` into lines on `\\n` (stripping a preceding `\\r` if present).",
+      "doc": "https://workman.petplay.fi/#/api/text/lines",
+      "lib": "std"
+    },
+    "Text.map": {
+      "sig": "(value: String, transform: Int32 -> Int32) -> Result<String!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/map",
+      "lib": "std"
+    },
+    "Text.replace": {
+      "sig": "(value: String, needle: String, replacement: String) -> Result<String!, Error>!",
+      "desc": "Replaces all non-overlapping occurrences of `needle` in `value` with `replacement`.",
+      "doc": "https://workman.petplay.fi/#/api/text/replace",
+      "lib": "std"
+    },
+    "Text.size": {
+      "sig": "(value: String) -> Result<Int64, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/size",
+      "lib": "std"
+    },
+    "Text.size32": {
+      "sig": "(value: String) -> Result<Int32, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/size32",
+      "lib": "std"
+    },
+    "Text.split": {
+      "sig": "(value: String, separator: String) -> Result<List<String!>!, Error>!",
+      "desc": "Splits `value` on every non-overlapping occurrence of `separator`.",
+      "doc": "https://workman.petplay.fi/#/api/text/split",
+      "lib": "std"
+    },
+    "Text.str": {
+      "sig": "(scalar: Int32) -> Result<String!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/str",
+      "lib": "std"
+    },
+    "Text.stripPrefix": {
+      "sig": "(value: String, prefix: String) -> Result<Option<String!>, Error>!",
+      "desc": "Removes `prefix` from the start of `value`, returning `Some(rest)` if it matched or `None`.",
+      "doc": "https://workman.petplay.fi/#/api/text/stripPrefix",
+      "lib": "std"
+    },
+    "Text.stripSuffix": {
+      "sig": "(value: String, suffix: String) -> Result<Option<String!>, Error>!",
+      "desc": "Removes `suffix` from the end of `value`, returning `Some(rest)` if it matched or `None`.",
+      "doc": "https://workman.petplay.fi/#/api/text/stripSuffix",
+      "lib": "std"
+    },
+    "Text.substring": {
+      "sig": "(value: String, start: Int64, count: Int64) -> Result<String!, Slice_error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/substring",
+      "lib": "std"
+    },
+    "Text.substring32": {
+      "sig": "(value: String, start: Int32, count: Int32) -> Result<String!, Slice_error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/substring32",
+      "lib": "std"
+    },
+    "Text.tokens": {
+      "sig": "(value: String, delimiter: Int32 -> Bool) -> Result<List<String!>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/tokens",
+      "lib": "std"
+    },
+    "Text.toUtf8": {
+      "sig": "(value: String) -> Result<List<Char!>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/toUtf8",
+      "lib": "std"
+    },
+    "Text.translate": {
+      "sig": "(value: String, transform: Int32 -> String) -> Result<String!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/translate",
+      "lib": "std"
+    },
+    "Text.trim": {
+      "sig": "(value: String, predicate: Int32 -> Bool) -> Result<String!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/text/trim",
+      "lib": "std"
+    },
+    "Text.trimEnd": {
+      "sig": "(value: String, predicate: Int32 -> Bool) -> Result<String!, Error>!",
+      "desc": "Removes trailing Unicode scalars satisfying `predicate`.",
+      "doc": "https://workman.petplay.fi/#/api/text/trimEnd",
+      "lib": "std"
+    },
+    "Text.trimSpace": {
+      "sig": "(value: String) -> Result<String!, Error>!",
+      "desc": "Removes leading and trailing ASCII whitespace (`\" \"`, `\\t`, `\\n`, `\\r`, `\\v`, `\\f`).",
+      "doc": "https://workman.petplay.fi/#/api/text/trimSpace",
+      "lib": "std"
+    },
+    "Text.trimStart": {
+      "sig": "(value: String, predicate: Int32 -> Bool) -> Result<String!, Error>!",
+      "desc": "Removes leading Unicode scalars satisfying `predicate`.",
+      "doc": "https://workman.petplay.fi/#/api/text/trimStart",
+      "lib": "std"
+    },
+    "Natural.divide": {
+      "sig": "(value: Int32, base: Int32) -> Result<(Int32, Int32), Error>",
+      "doc": "https://workman.petplay.fi/#/api/basis-natural/divide",
+      "lib": "basis"
+    },
+    "Natural.isValid": {
+      "sig": "(arg1: Int32) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-natural/isValid",
+      "lib": "basis"
+    },
+    "Natural.split": {
+      "sig": "(value: Int32, base: Int32) -> (Int32, Int32)",
+      "doc": "https://workman.petplay.fi/#/api/basis-natural/split",
+      "lib": "basis"
+    },
+    "Natural.toString": {
+      "sig": "(value: Int32) -> Result<String, Error>",
+      "doc": "https://workman.petplay.fi/#/api/basis-natural/toString",
+      "lib": "basis"
+    },
+    "Numeric.Arithmetic": {
+      "sig": "(arg1: a, arg2: a, arg3: (a, a) -> a, arg4: (a, a) -> a) -> Arithmetic<a>",
+      "doc": "https://workman.petplay.fi/#/api/basis-numeric/Arithmetic",
+      "lib": "basis"
+    },
+    "Int32.abs": {
+      "sig": "(value: Int32) -> Int32",
+      "desc": "Returns the absolute value of `value`.",
+      "doc": "https://workman.petplay.fi/#/api/int32/abs",
+      "lib": "std"
+    },
+    "Int32.carrier": {
+      "sig": "Arithmetic<Int32>",
+      "doc": "https://workman.petplay.fi/#/api/int32/carrier",
+      "lib": "std"
+    },
+    "Int32.checkedAdd": {
+      "sig": "(a: Int32, b: Int32) -> Result<Int32, Error>",
+      "doc": "https://workman.petplay.fi/#/api/int32/checkedAdd",
+      "lib": "std"
+    },
+    "Int32.checkedMul": {
+      "sig": "(a: Int32, b: Int32) -> Result<Int32, Error>",
+      "doc": "https://workman.petplay.fi/#/api/int32/checkedMul",
+      "lib": "std"
+    },
+    "Int32.checkedSub": {
+      "sig": "(a: Int32, b: Int32) -> Result<Int32, Error>",
+      "doc": "https://workman.petplay.fi/#/api/int32/checkedSub",
+      "lib": "std"
+    },
+    "Int32.clamp": {
+      "sig": "(value: Int32, low: Int32, high: Int32) -> Int32",
+      "desc": "Clamps `value` to the inclusive range `[low, high]`.",
+      "doc": "https://workman.petplay.fi/#/api/int32/clamp",
+      "lib": "std"
+    },
+    "Int32.compare": {
+      "sig": "(left: Int32, right: Int32) -> Order",
+      "desc": "Compares two 32-bit integers, returning an `Order` (`Less`, `Equal`, or `Greater`).",
+      "doc": "https://workman.petplay.fi/#/api/int32/compare",
+      "lib": "std"
+    },
+    "Int32.complete": {
+      "sig": "(result: Result<(T, List<U>), Error>) -> Result<T, Error>",
+      "doc": "https://workman.petplay.fi/#/api/int32/complete",
+      "lib": "std"
+    },
+    "Int32.digits": {
+      "sig": "(bytes: List<Char>, negative: Bool) -> Result<(Int32!, List<Char>), Error>!",
+      "doc": "https://workman.petplay.fi/#/api/int32/digits",
+      "lib": "std"
+    },
+    "Int32.foldRange": {
+      "sig": "(first: Int32, last: Int32, initial: T, f: (Int32, T) -> T) -> T",
+      "doc": "https://workman.petplay.fi/#/api/int32/foldRange",
+      "lib": "std"
+    },
+    "Int32.fromReal64": {
+      "sig": "(value: Real64) -> Result<Int32!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/int32/fromReal64",
+      "lib": "std"
+    },
+    "Int32.fromString": {
+      "sig": "(value: String) -> Result<Int32!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/int32/fromString",
+      "lib": "std"
+    },
+    "Int32.gcd": {
+      "sig": "(a: Int32, b: Int32) -> Int32",
+      "desc": "Computes the non-negative greatest common divisor of `a` and `b`.",
+      "doc": "https://workman.petplay.fi/#/api/int32/gcd",
+      "lib": "std"
+    },
+    "Int32.lcm": {
+      "sig": "(a: Int32, b: Int32) -> Int32",
+      "desc": "Computes the non-negative least common multiple of `a` and `b`.",
+      "doc": "https://workman.petplay.fi/#/api/int32/lcm",
+      "lib": "std"
+    },
+    "Int32.math": {
+      "sig": "Arithmetic<Int32>",
+      "doc": "https://workman.petplay.fi/#/api/int32/math",
+      "lib": "std"
+    },
+    "Int32.max": {
+      "sig": "(left: Int32, right: Int32) -> Int32",
+      "desc": "Returns the larger of two integers.",
+      "doc": "https://workman.petplay.fi/#/api/int32/max",
+      "lib": "std"
+    },
+    "Int32.maximum": {
+      "sig": "Int32",
+      "doc": "https://workman.petplay.fi/#/api/int32/maximum",
+      "lib": "std"
+    },
+    "Int32.min": {
+      "sig": "(left: Int32, right: Int32) -> Int32",
+      "desc": "Returns the smaller of two integers.",
+      "doc": "https://workman.petplay.fi/#/api/int32/min",
+      "lib": "std"
+    },
+    "Int32.minimum": {
+      "sig": "Int32",
+      "doc": "https://workman.petplay.fi/#/api/int32/minimum",
+      "lib": "std"
+    },
+    "Int32.parseDecimal": {
+      "sig": "(value: String) -> Result<Int32!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/int32/parseDecimal",
+      "lib": "std"
+    },
+    "Int32.parseNatural": {
+      "sig": "(value: String) -> Result<Int32!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/int32/parseNatural",
+      "lib": "std"
+    },
+    "Int32.pow": {
+      "sig": "(base: Int32, exponent: Int32) -> Int32!",
+      "desc": "Raises `base` to a non-negative integer `exponent` using binary exponentiation.",
+      "doc": "https://workman.petplay.fi/#/api/int32/pow",
+      "lib": "std"
+    },
+    "Int32.range": {
+      "sig": "(first: Int32, last: Int32) -> List<Int32>",
+      "doc": "https://workman.petplay.fi/#/api/int32/range",
+      "lib": "std"
+    },
+    "Int32.rem": {
+      "sig": "(dividend: Int32, divisor: Int32) -> Int32",
+      "doc": "https://workman.petplay.fi/#/api/int32/rem",
+      "lib": "std"
+    },
+    "Int32.sign": {
+      "sig": "(value: Int32) -> Int32",
+      "desc": "Returns the sign of `value`: `-1` if negative, `0` if zero, `1` if positive.",
+      "doc": "https://workman.petplay.fi/#/api/int32/sign",
+      "lib": "std"
+    },
+    "Int32.signed": {
+      "sig": "(bytes: List<Char>) -> Result<(Int32!, List<Char>), Error>!",
+      "doc": "https://workman.petplay.fi/#/api/int32/signed",
+      "lib": "std"
+    },
+    "Int32.toReal64": {
+      "sig": "(value: Int32) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/int32/toReal64",
+      "lib": "std"
+    },
+    "Int32.toString": {
+      "sig": "(value: Int32) -> String",
+      "doc": "https://workman.petplay.fi/#/api/int32/toString",
+      "lib": "std"
+    },
+    "Int64.abs": {
+      "sig": "(value: Int64) -> Int64",
+      "desc": "Returns the absolute value of `value`.",
+      "doc": "https://workman.petplay.fi/#/api/int64/abs",
+      "lib": "std"
+    },
+    "Int64.carrier": {
+      "sig": "Arithmetic<Int64>",
+      "doc": "https://workman.petplay.fi/#/api/int64/carrier",
+      "lib": "std"
+    },
+    "Int64.checkedAdd": {
+      "sig": "(a: Int64, b: Int64) -> Result<Int64, Error>",
+      "doc": "https://workman.petplay.fi/#/api/int64/checkedAdd",
+      "lib": "std"
+    },
+    "Int64.checkedMul": {
+      "sig": "(a: Int64, b: Int64) -> Result<Int64, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/int64/checkedMul",
+      "lib": "std"
+    },
+    "Int64.checkedSub": {
+      "sig": "(a: Int64, b: Int64) -> Result<Int64, Error>",
+      "doc": "https://workman.petplay.fi/#/api/int64/checkedSub",
+      "lib": "std"
+    },
+    "Int64.clamp": {
+      "sig": "(value: Int64, low: Int64, high: Int64) -> Int64",
+      "desc": "Clamps `value` to the inclusive range `[low, high]`.",
+      "doc": "https://workman.petplay.fi/#/api/int64/clamp",
+      "lib": "std"
+    },
+    "Int64.compare": {
+      "sig": "(left: Int64, right: Int64) -> Order",
+      "desc": "Compares two 64-bit integers, returning an `Order` (`Less`, `Equal`, or `Greater`).",
+      "doc": "https://workman.petplay.fi/#/api/int64/compare",
+      "lib": "std"
+    },
+    "Int64.div": {
+      "sig": "(arg1: Int64, arg2: Int64) -> Int64!",
+      "desc": "Flooring division and modulo; arithmetic errors retain the language's panic behavior.",
+      "doc": "https://workman.petplay.fi/#/api/int64/div",
+      "lib": "std"
+    },
+    "Int64.foldRange": {
+      "sig": "(first: Int64, last: Int64, initial: T, f: (Int64, T) -> T) -> T",
+      "desc": "Fold an inclusive range without allocating its list; callback takes (value, accumulator).",
+      "doc": "https://workman.petplay.fi/#/api/int64/foldRange",
+      "lib": "std"
+    },
+    "Int64.fromInt32": {
+      "sig": "(value: Int32) -> Int64!",
+      "desc": "Every Int32 has an exact Int64 representation.",
+      "doc": "https://workman.petplay.fi/#/api/int64/fromInt32",
+      "lib": "std"
+    },
+    "Int64.fromReal64": {
+      "sig": "(value: Real64) -> Result<Int64!, Error>!",
+      "desc": "Exact conversion; fractional and nonfinite inputs are invalid integers.",
+      "doc": "https://workman.petplay.fi/#/api/int64/fromReal64",
+      "lib": "std"
+    },
+    "Int64.fromString": {
+      "sig": "(value: String) -> Result<Int64, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/int64/fromString",
+      "lib": "std"
+    },
+    "Int64.gcd": {
+      "sig": "(a: Int64, b: Int64) -> Int64!",
+      "desc": "Computes the non-negative greatest common divisor of `a` and `b`.",
+      "doc": "https://workman.petplay.fi/#/api/int64/gcd",
+      "lib": "std"
+    },
+    "Int64.lcm": {
+      "sig": "(a: Int64, b: Int64) -> Int64!",
+      "desc": "Computes the non-negative least common multiple of `a` and `b`.",
+      "doc": "https://workman.petplay.fi/#/api/int64/lcm",
+      "lib": "std"
+    },
+    "Int64.math": {
+      "sig": "Arithmetic<Int64>",
+      "desc": "Default arithmetic dictionary; bare Int64 in value position selects carrier.",
+      "doc": "https://workman.petplay.fi/#/api/int64/math",
+      "lib": "std"
+    },
+    "Int64.max": {
+      "sig": "(left: Int64, right: Int64) -> Int64",
+      "desc": "Returns the larger of two 64-bit integers.",
+      "doc": "https://workman.petplay.fi/#/api/int64/max",
+      "lib": "std"
+    },
+    "Int64.maximum": {
+      "sig": "Int64",
+      "doc": "https://workman.petplay.fi/#/api/int64/maximum",
+      "lib": "std"
+    },
+    "Int64.min": {
+      "sig": "(left: Int64, right: Int64) -> Int64",
+      "desc": "Returns the smaller of two 64-bit integers.",
+      "doc": "https://workman.petplay.fi/#/api/int64/min",
+      "lib": "std"
+    },
+    "Int64.minimum": {
+      "sig": "Int64",
+      "doc": "https://workman.petplay.fi/#/api/int64/minimum",
+      "lib": "std"
+    },
+    "Int64.mod": {
+      "sig": "(arg1: Int64, arg2: Int64) -> Int64!",
+      "doc": "https://workman.petplay.fi/#/api/int64/mod",
+      "lib": "std"
+    },
+    "Int64.parseDecimal": {
+      "sig": "(value: String) -> Result<Int64, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/int64/parseDecimal",
+      "lib": "std"
+    },
+    "Int64.parseNatural": {
+      "sig": "(value: String) -> Result<Int64, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/int64/parseNatural",
+      "lib": "std"
+    },
+    "Int64.pow": {
+      "sig": "(base: Int64, exponent: Int64) -> Int64!",
+      "desc": "Raises `base` to a non-negative integer `exponent` using binary exponentiation.",
+      "doc": "https://workman.petplay.fi/#/api/int64/pow",
+      "lib": "std"
+    },
+    "Int64.range": {
+      "sig": "(first: Int64, last: Int64) -> List<Int64>",
+      "desc": "Inclusive ascending range; reversed bounds produce an empty list.",
+      "doc": "https://workman.petplay.fi/#/api/int64/range",
+      "lib": "std"
+    },
+    "Int64.rem": {
+      "sig": "(dividend: Int64, divisor: Int64) -> Int64!",
+      "doc": "https://workman.petplay.fi/#/api/int64/rem",
+      "lib": "std"
+    },
+    "Int64.sign": {
+      "sig": "(value: Int64) -> Int64",
+      "desc": "Returns the sign of `value`: `-1` if negative, `0` if zero, `1` if positive.",
+      "doc": "https://workman.petplay.fi/#/api/int64/sign",
+      "lib": "std"
+    },
+    "Int64.toInt32": {
+      "sig": "(value: Int64) -> Result<Int32!, Error>!",
+      "desc": "Narrow without losing information.",
+      "doc": "https://workman.petplay.fi/#/api/int64/toInt32",
+      "lib": "std"
+    },
+    "Int64.toReal64": {
+      "sig": "(value: Int64) -> Result<Real64!, Error>!",
+      "desc": "A real is returned only when it represents the integer exactly.",
+      "doc": "https://workman.petplay.fi/#/api/int64/toReal64",
+      "lib": "std"
+    },
+    "Int64.toString": {
+      "sig": "(arg1: Int64) -> String!",
+      "doc": "https://workman.petplay.fi/#/api/int64/toString",
+      "lib": "std"
+    },
+    "Math.acos": {
+      "sig": "(arg1: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/math/acos",
+      "lib": "std"
+    },
+    "Math.asin": {
+      "sig": "(arg1: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/math/asin",
+      "lib": "std"
+    },
+    "Math.atan": {
+      "sig": "(arg1: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/math/atan",
+      "lib": "std"
+    },
+    "Math.atan2": {
+      "sig": "(arg1: Real64, arg2: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/math/atan2",
+      "lib": "std"
+    },
+    "Math.cos": {
+      "sig": "(arg1: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/math/cos",
+      "lib": "std"
+    },
+    "Math.cosh": {
+      "sig": "(arg1: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/math/cosh",
+      "lib": "std"
+    },
+    "Math.e": {
+      "sig": "Real64!",
+      "doc": "https://workman.petplay.fi/#/api/math/e",
+      "lib": "std"
+    },
+    "Math.exp": {
+      "sig": "(arg1: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/math/exp",
+      "lib": "std"
+    },
+    "Math.ln": {
+      "sig": "(arg1: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/math/ln",
+      "lib": "std"
+    },
+    "Math.log10": {
+      "sig": "(arg1: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/math/log10",
+      "lib": "std"
+    },
+    "Math.pi": {
+      "sig": "Real64!",
+      "doc": "https://workman.petplay.fi/#/api/math/pi",
+      "lib": "std"
+    },
+    "Math.pow": {
+      "sig": "(arg1: Real64, arg2: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/math/pow",
+      "lib": "std"
+    },
+    "Math.sin": {
+      "sig": "(arg1: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/math/sin",
+      "lib": "std"
+    },
+    "Math.sinh": {
+      "sig": "(arg1: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/math/sinh",
+      "lib": "std"
+    },
+    "Math.sqrt": {
+      "sig": "(arg1: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/math/sqrt",
+      "lib": "std"
+    },
+    "Math.tan": {
+      "sig": "(arg1: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/math/tan",
+      "lib": "std"
+    },
+    "Math.tanh": {
+      "sig": "(arg1: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/math/tanh",
+      "lib": "std"
+    },
+    "Real32.add": {
+      "sig": "(arg1: Real32, arg2: Real32) -> Real32!",
+      "doc": "https://workman.petplay.fi/#/api/real32/add",
+      "lib": "std"
+    },
+    "Real32.carrier": {
+      "sig": "Arithmetic<Real32>",
+      "doc": "https://workman.petplay.fi/#/api/real32/carrier",
+      "lib": "std"
+    },
+    "Real32.div": {
+      "sig": "(arg1: Real32, arg2: Real32) -> Real32!",
+      "doc": "https://workman.petplay.fi/#/api/real32/div",
+      "lib": "std"
+    },
+    "Real32.fromReal64": {
+      "sig": "(arg1: Real64) -> Real32!",
+      "doc": "https://workman.petplay.fi/#/api/real32/fromReal64",
+      "lib": "std"
+    },
+    "Real32.math": {
+      "sig": "Arithmetic<Real32>",
+      "desc": "Default arithmetic dictionary; bare Real32 in value position selects carrier.",
+      "doc": "https://workman.petplay.fi/#/api/real32/math",
+      "lib": "std"
+    },
+    "Real32.mul": {
+      "sig": "(arg1: Real32, arg2: Real32) -> Real32!",
+      "doc": "https://workman.petplay.fi/#/api/real32/mul",
+      "lib": "std"
+    },
+    "Real32.neg": {
+      "sig": "(arg1: Real32) -> Real32!",
+      "doc": "https://workman.petplay.fi/#/api/real32/neg",
+      "lib": "std"
+    },
+    "Real32.sub": {
+      "sig": "(arg1: Real32, arg2: Real32) -> Real32!",
+      "doc": "https://workman.petplay.fi/#/api/real32/sub",
+      "lib": "std"
+    },
+    "Real32.toReal64": {
+      "sig": "(arg1: Real32) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/real32/toReal64",
+      "lib": "std"
+    },
+    "Real64.abs": {
+      "sig": "(arg1: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/real64/abs",
+      "lib": "std"
+    },
+    "Real64.carrier": {
+      "sig": "Arithmetic<Real64>",
+      "doc": "https://workman.petplay.fi/#/api/real64/carrier",
+      "lib": "std"
+    },
+    "Real64.ceil": {
+      "sig": "(x: Real64) -> Result<Real64!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/real64/ceil",
+      "lib": "std"
+    },
+    "Real64.checkFloat": {
+      "sig": "(x: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/real64/checkFloat",
+      "lib": "std"
+    },
+    "Real64.compare": {
+      "sig": "(x: Real64, y: Real64) -> Result<Order, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/real64/compare",
+      "lib": "std"
+    },
+    "Real64.copySign": {
+      "sig": "(arg1: Real64, arg2: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/real64/copySign",
+      "lib": "std"
+    },
+    "Real64.equal": {
+      "sig": "(left: Real64, right: Real64) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/real64/equal",
+      "lib": "std"
+    },
+    "Real64.floor": {
+      "sig": "(x: Real64) -> Result<Real64!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/real64/floor",
+      "lib": "std"
+    },
+    "Real64.fromManExp": {
+      "sig": "(parts: ManExp) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/real64/fromManExp",
+      "lib": "std"
+    },
+    "Real64.isFinite": {
+      "sig": "(arg1: Real64) -> Bool!",
+      "doc": "https://workman.petplay.fi/#/api/real64/isFinite",
+      "lib": "std"
+    },
+    "Real64.isNan": {
+      "sig": "(arg1: Real64) -> Bool!",
+      "doc": "https://workman.petplay.fi/#/api/real64/isNan",
+      "lib": "std"
+    },
+    "Real64.isNormal": {
+      "sig": "(arg1: Real64) -> Bool!",
+      "doc": "https://workman.petplay.fi/#/api/real64/isNormal",
+      "lib": "std"
+    },
+    "Real64.ManExp": {
+      "sig": "(arg1: Real64, arg2: Real64) -> ManExp",
+      "doc": "https://workman.petplay.fi/#/api/real64/ManExp",
+      "lib": "std"
+    },
+    "Real64.math": {
+      "sig": "Arithmetic<Real64>",
+      "doc": "https://workman.petplay.fi/#/api/real64/math",
+      "lib": "std"
+    },
+    "Real64.max": {
+      "sig": "(x: Real64, y: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/real64/max",
+      "lib": "std"
+    },
+    "Real64.maxFinite": {
+      "sig": "Real64!",
+      "doc": "https://workman.petplay.fi/#/api/real64/maxFinite",
+      "lib": "std"
+    },
+    "Real64.min": {
+      "sig": "(x: Real64, y: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/real64/min",
+      "lib": "std"
+    },
+    "Real64.minNormalPos": {
+      "sig": "Real64!",
+      "doc": "https://workman.petplay.fi/#/api/real64/minNormalPos",
+      "lib": "std"
+    },
+    "Real64.minPos": {
+      "sig": "Real64!",
+      "doc": "https://workman.petplay.fi/#/api/real64/minPos",
+      "lib": "std"
+    },
+    "Real64.negInf": {
+      "sig": "Real64",
+      "doc": "https://workman.petplay.fi/#/api/real64/negInf",
+      "lib": "std"
+    },
+    "Real64.nextAfter": {
+      "sig": "(arg1: Real64, arg2: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/real64/nextAfter",
+      "lib": "std"
+    },
+    "Real64.posInf": {
+      "sig": "Real64",
+      "doc": "https://workman.petplay.fi/#/api/real64/posInf",
+      "lib": "std"
+    },
+    "Real64.precision": {
+      "sig": "Real64",
+      "doc": "https://workman.petplay.fi/#/api/real64/precision",
+      "lib": "std"
+    },
+    "Real64.radix": {
+      "sig": "Real64",
+      "doc": "https://workman.petplay.fi/#/api/real64/radix",
+      "lib": "std"
+    },
+    "Real64.realCeil": {
+      "sig": "(arg1: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/real64/realCeil",
+      "lib": "std"
+    },
+    "Real64.realFloor": {
+      "sig": "(arg1: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/real64/realFloor",
+      "lib": "std"
+    },
+    "Real64.realMod": {
+      "sig": "(x: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/real64/realMod",
+      "lib": "std"
+    },
+    "Real64.realRound": {
+      "sig": "(arg1: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/real64/realRound",
+      "lib": "std"
+    },
+    "Real64.realTrunc": {
+      "sig": "(arg1: Real64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/real64/realTrunc",
+      "lib": "std"
+    },
+    "Real64.rem": {
+      "sig": "(arg1: Real64, arg2: Real64) -> Real64",
+      "doc": "https://workman.petplay.fi/#/api/real64/rem",
+      "lib": "std"
+    },
+    "Real64.round": {
+      "sig": "(x: Real64) -> Result<Real64!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/real64/round",
+      "lib": "std"
+    },
+    "Real64.sameSign": {
+      "sig": "(x: Real64, y: Real64) -> Bool!",
+      "doc": "https://workman.petplay.fi/#/api/real64/sameSign",
+      "lib": "std"
+    },
+    "Real64.sign": {
+      "sig": "(x: Real64) -> Result<Int32, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/real64/sign",
+      "lib": "std"
+    },
+    "Real64.signBit": {
+      "sig": "(arg1: Real64) -> Bool!",
+      "doc": "https://workman.petplay.fi/#/api/real64/signBit",
+      "lib": "std"
+    },
+    "Real64.split": {
+      "sig": "(x: Real64) -> Split!",
+      "doc": "https://workman.petplay.fi/#/api/real64/split",
+      "lib": "std"
+    },
+    "Real64.Split": {
+      "sig": "(arg1: Real64, arg2: Real64) -> Split",
+      "doc": "https://workman.petplay.fi/#/api/real64/Split",
+      "lib": "std"
+    },
+    "Real64.toManExp": {
+      "sig": "(x: Real64) -> ManExp!",
+      "doc": "https://workman.petplay.fi/#/api/real64/toManExp",
+      "lib": "std"
+    },
+    "Real64.toString": {
+      "sig": "(arg1: Real64) -> String",
+      "doc": "https://workman.petplay.fi/#/api/real64/toString",
+      "lib": "std"
+    },
+    "Real64.trunc": {
+      "sig": "(x: Real64) -> Result<Real64!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/real64/trunc",
+      "lib": "std"
+    },
+    "Real64.unordered": {
+      "sig": "(x: Real64, y: Real64) -> Bool!",
+      "doc": "https://workman.petplay.fi/#/api/real64/unordered",
+      "lib": "std"
+    },
+    "Word16.add": {
+      "sig": "(arg1: Word16, arg2: Word16) -> Word16!",
+      "doc": "https://workman.petplay.fi/#/api/word16/add",
+      "lib": "std"
+    },
+    "Word16.andb": {
+      "sig": "(arg1: Word16, arg2: Word16) -> Word16!",
+      "doc": "https://workman.petplay.fi/#/api/word16/andb",
+      "lib": "std"
+    },
+    "Word16.carrier": {
+      "sig": "Arithmetic<Word16>",
+      "doc": "https://workman.petplay.fi/#/api/word16/carrier",
+      "lib": "std"
+    },
+    "Word16.div": {
+      "sig": "(arg1: Word16, arg2: Word16) -> Word16!",
+      "doc": "https://workman.petplay.fi/#/api/word16/div",
+      "lib": "std"
+    },
+    "Word16.fromReal64": {
+      "sig": "(arg1: Real64) -> Word16!",
+      "doc": "https://workman.petplay.fi/#/api/word16/fromReal64",
+      "lib": "std"
+    },
+    "Word16.math": {
+      "sig": "Arithmetic<Word16>",
+      "desc": "Default arithmetic dictionary; bare Word16 in value position selects carrier.",
+      "doc": "https://workman.petplay.fi/#/api/word16/math",
+      "lib": "std"
+    },
+    "Word16.mod": {
+      "sig": "(arg1: Word16, arg2: Word16) -> Word16!",
+      "doc": "https://workman.petplay.fi/#/api/word16/mod",
+      "lib": "std"
+    },
+    "Word16.mul": {
+      "sig": "(arg1: Word16, arg2: Word16) -> Word16!",
+      "doc": "https://workman.petplay.fi/#/api/word16/mul",
+      "lib": "std"
+    },
+    "Word16.notb": {
+      "sig": "(arg1: Word16) -> Word16!",
+      "doc": "https://workman.petplay.fi/#/api/word16/notb",
+      "lib": "std"
+    },
+    "Word16.orb": {
+      "sig": "(arg1: Word16, arg2: Word16) -> Word16!",
+      "doc": "https://workman.petplay.fi/#/api/word16/orb",
+      "lib": "std"
+    },
+    "Word16.shiftLeft": {
+      "sig": "(arg1: Word16, arg2: Real64) -> Word16!",
+      "doc": "https://workman.petplay.fi/#/api/word16/shiftLeft",
+      "lib": "std"
+    },
+    "Word16.shiftRight": {
+      "sig": "(arg1: Word16, arg2: Real64) -> Word16!",
+      "doc": "https://workman.petplay.fi/#/api/word16/shiftRight",
+      "lib": "std"
+    },
+    "Word16.shiftRightArithmetic": {
+      "sig": "(arg1: Word16, arg2: Real64) -> Word16!",
+      "doc": "https://workman.petplay.fi/#/api/word16/shiftRightArithmetic",
+      "lib": "std"
+    },
+    "Word16.sub": {
+      "sig": "(arg1: Word16, arg2: Word16) -> Word16!",
+      "doc": "https://workman.petplay.fi/#/api/word16/sub",
+      "lib": "std"
+    },
+    "Word16.toReal64": {
+      "sig": "(arg1: Word16) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/word16/toReal64",
+      "lib": "std"
+    },
+    "Word16.wordSize": {
+      "sig": "Real64",
+      "doc": "https://workman.petplay.fi/#/api/word16/wordSize",
+      "lib": "std"
+    },
+    "Word16.xorb": {
+      "sig": "(arg1: Word16, arg2: Word16) -> Word16!",
+      "doc": "https://workman.petplay.fi/#/api/word16/xorb",
+      "lib": "std"
+    },
+    "Word32.add": {
+      "sig": "(arg1: Word32, arg2: Word32) -> Word32!",
+      "doc": "https://workman.petplay.fi/#/api/word32/add",
+      "lib": "std"
+    },
+    "Word32.andb": {
+      "sig": "(arg1: Word32, arg2: Word32) -> Word32!",
+      "doc": "https://workman.petplay.fi/#/api/word32/andb",
+      "lib": "std"
+    },
+    "Word32.carrier": {
+      "sig": "Arithmetic<Word32>",
+      "doc": "https://workman.petplay.fi/#/api/word32/carrier",
+      "lib": "std"
+    },
+    "Word32.div": {
+      "sig": "(arg1: Word32, arg2: Word32) -> Word32!",
+      "doc": "https://workman.petplay.fi/#/api/word32/div",
+      "lib": "std"
+    },
+    "Word32.fromReal64": {
+      "sig": "(arg1: Real64) -> Word32!",
+      "doc": "https://workman.petplay.fi/#/api/word32/fromReal64",
+      "lib": "std"
+    },
+    "Word32.math": {
+      "sig": "Arithmetic<Word32>",
+      "desc": "Default arithmetic dictionary; bare Word32 in value position selects carrier.",
+      "doc": "https://workman.petplay.fi/#/api/word32/math",
+      "lib": "std"
+    },
+    "Word32.mod": {
+      "sig": "(arg1: Word32, arg2: Word32) -> Word32!",
+      "doc": "https://workman.petplay.fi/#/api/word32/mod",
+      "lib": "std"
+    },
+    "Word32.mul": {
+      "sig": "(arg1: Word32, arg2: Word32) -> Word32!",
+      "doc": "https://workman.petplay.fi/#/api/word32/mul",
+      "lib": "std"
+    },
+    "Word32.notb": {
+      "sig": "(arg1: Word32) -> Word32!",
+      "doc": "https://workman.petplay.fi/#/api/word32/notb",
+      "lib": "std"
+    },
+    "Word32.orb": {
+      "sig": "(arg1: Word32, arg2: Word32) -> Word32!",
+      "doc": "https://workman.petplay.fi/#/api/word32/orb",
+      "lib": "std"
+    },
+    "Word32.shiftLeft": {
+      "sig": "(arg1: Word32, arg2: Real64) -> Word32!",
+      "doc": "https://workman.petplay.fi/#/api/word32/shiftLeft",
+      "lib": "std"
+    },
+    "Word32.shiftRight": {
+      "sig": "(arg1: Word32, arg2: Real64) -> Word32!",
+      "doc": "https://workman.petplay.fi/#/api/word32/shiftRight",
+      "lib": "std"
+    },
+    "Word32.shiftRightArithmetic": {
+      "sig": "(arg1: Word32, arg2: Real64) -> Word32!",
+      "doc": "https://workman.petplay.fi/#/api/word32/shiftRightArithmetic",
+      "lib": "std"
+    },
+    "Word32.sub": {
+      "sig": "(arg1: Word32, arg2: Word32) -> Word32!",
+      "doc": "https://workman.petplay.fi/#/api/word32/sub",
+      "lib": "std"
+    },
+    "Word32.toReal64": {
+      "sig": "(arg1: Word32) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/word32/toReal64",
+      "lib": "std"
+    },
+    "Word32.wordSize": {
+      "sig": "Real64",
+      "doc": "https://workman.petplay.fi/#/api/word32/wordSize",
+      "lib": "std"
+    },
+    "Word32.xorb": {
+      "sig": "(arg1: Word32, arg2: Word32) -> Word32!",
+      "doc": "https://workman.petplay.fi/#/api/word32/xorb",
+      "lib": "std"
+    },
+    "Word64.add": {
+      "sig": "(arg1: Word64, arg2: Word64) -> Word64!",
+      "doc": "https://workman.petplay.fi/#/api/word64/add",
+      "lib": "std"
+    },
+    "Word64.andb": {
+      "sig": "(arg1: Word64, arg2: Word64) -> Word64!",
+      "doc": "https://workman.petplay.fi/#/api/word64/andb",
+      "lib": "std"
+    },
+    "Word64.carrier": {
+      "sig": "Arithmetic<Word64>",
+      "doc": "https://workman.petplay.fi/#/api/word64/carrier",
+      "lib": "std"
+    },
+    "Word64.div": {
+      "sig": "(arg1: Word64, arg2: Word64) -> Word64!",
+      "doc": "https://workman.petplay.fi/#/api/word64/div",
+      "lib": "std"
+    },
+    "Word64.fromReal64": {
+      "sig": "(arg1: Real64) -> Word64!",
+      "doc": "https://workman.petplay.fi/#/api/word64/fromReal64",
+      "lib": "std"
+    },
+    "Word64.math": {
+      "sig": "Arithmetic<Word64>",
+      "desc": "Default arithmetic dictionary; bare Word64 in value position selects carrier.",
+      "doc": "https://workman.petplay.fi/#/api/word64/math",
+      "lib": "std"
+    },
+    "Word64.mod": {
+      "sig": "(arg1: Word64, arg2: Word64) -> Word64!",
+      "doc": "https://workman.petplay.fi/#/api/word64/mod",
+      "lib": "std"
+    },
+    "Word64.mul": {
+      "sig": "(arg1: Word64, arg2: Word64) -> Word64!",
+      "doc": "https://workman.petplay.fi/#/api/word64/mul",
+      "lib": "std"
+    },
+    "Word64.notb": {
+      "sig": "(arg1: Word64) -> Word64!",
+      "doc": "https://workman.petplay.fi/#/api/word64/notb",
+      "lib": "std"
+    },
+    "Word64.orb": {
+      "sig": "(arg1: Word64, arg2: Word64) -> Word64!",
+      "doc": "https://workman.petplay.fi/#/api/word64/orb",
+      "lib": "std"
+    },
+    "Word64.shiftLeft": {
+      "sig": "(arg1: Word64, arg2: Real64) -> Word64!",
+      "doc": "https://workman.petplay.fi/#/api/word64/shiftLeft",
+      "lib": "std"
+    },
+    "Word64.shiftRight": {
+      "sig": "(arg1: Word64, arg2: Real64) -> Word64!",
+      "doc": "https://workman.petplay.fi/#/api/word64/shiftRight",
+      "lib": "std"
+    },
+    "Word64.shiftRightArithmetic": {
+      "sig": "(arg1: Word64, arg2: Real64) -> Word64!",
+      "doc": "https://workman.petplay.fi/#/api/word64/shiftRightArithmetic",
+      "lib": "std"
+    },
+    "Word64.sub": {
+      "sig": "(arg1: Word64, arg2: Word64) -> Word64!",
+      "doc": "https://workman.petplay.fi/#/api/word64/sub",
+      "lib": "std"
+    },
+    "Word64.toReal64": {
+      "sig": "(arg1: Word64) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/word64/toReal64",
+      "lib": "std"
+    },
+    "Word64.wordSize": {
+      "sig": "Real64",
+      "doc": "https://workman.petplay.fi/#/api/word64/wordSize",
+      "lib": "std"
+    },
+    "Word64.xorb": {
+      "sig": "(arg1: Word64, arg2: Word64) -> Word64!",
+      "doc": "https://workman.petplay.fi/#/api/word64/xorb",
+      "lib": "std"
+    },
+    "Word8.add": {
+      "sig": "(arg1: Word8, arg2: Word8) -> Word8!",
+      "doc": "https://workman.petplay.fi/#/api/word8/add",
+      "lib": "std"
+    },
+    "Word8.andb": {
+      "sig": "(arg1: Word8, arg2: Word8) -> Word8!",
+      "doc": "https://workman.petplay.fi/#/api/word8/andb",
+      "lib": "std"
+    },
+    "Word8.carrier": {
+      "sig": "Arithmetic<Word8>",
+      "doc": "https://workman.petplay.fi/#/api/word8/carrier",
+      "lib": "std"
+    },
+    "Word8.div": {
+      "sig": "(arg1: Word8, arg2: Word8) -> Word8!",
+      "doc": "https://workman.petplay.fi/#/api/word8/div",
+      "lib": "std"
+    },
+    "Word8.fromReal64": {
+      "sig": "(arg1: Real64) -> Word8!",
+      "doc": "https://workman.petplay.fi/#/api/word8/fromReal64",
+      "lib": "std"
+    },
+    "Word8.math": {
+      "sig": "Arithmetic<Word8>",
+      "desc": "Default arithmetic dictionary; bare Word8 in value position selects carrier.",
+      "doc": "https://workman.petplay.fi/#/api/word8/math",
+      "lib": "std"
+    },
+    "Word8.mod": {
+      "sig": "(arg1: Word8, arg2: Word8) -> Word8!",
+      "doc": "https://workman.petplay.fi/#/api/word8/mod",
+      "lib": "std"
+    },
+    "Word8.mul": {
+      "sig": "(arg1: Word8, arg2: Word8) -> Word8!",
+      "doc": "https://workman.petplay.fi/#/api/word8/mul",
+      "lib": "std"
+    },
+    "Word8.notb": {
+      "sig": "(arg1: Word8) -> Word8!",
+      "doc": "https://workman.petplay.fi/#/api/word8/notb",
+      "lib": "std"
+    },
+    "Word8.orb": {
+      "sig": "(arg1: Word8, arg2: Word8) -> Word8!",
+      "doc": "https://workman.petplay.fi/#/api/word8/orb",
+      "lib": "std"
+    },
+    "Word8.shiftLeft": {
+      "sig": "(arg1: Word8, arg2: Real64) -> Word8!",
+      "doc": "https://workman.petplay.fi/#/api/word8/shiftLeft",
+      "lib": "std"
+    },
+    "Word8.shiftRight": {
+      "sig": "(arg1: Word8, arg2: Real64) -> Word8!",
+      "doc": "https://workman.petplay.fi/#/api/word8/shiftRight",
+      "lib": "std"
+    },
+    "Word8.shiftRightArithmetic": {
+      "sig": "(arg1: Word8, arg2: Real64) -> Word8!",
+      "doc": "https://workman.petplay.fi/#/api/word8/shiftRightArithmetic",
+      "lib": "std"
+    },
+    "Word8.sub": {
+      "sig": "(arg1: Word8, arg2: Word8) -> Word8!",
+      "doc": "https://workman.petplay.fi/#/api/word8/sub",
+      "lib": "std"
+    },
+    "Word8.toReal64": {
+      "sig": "(arg1: Word8) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/word8/toReal64",
+      "lib": "std"
+    },
+    "Word8.wordSize": {
+      "sig": "Real64",
+      "doc": "https://workman.petplay.fi/#/api/word8/wordSize",
+      "lib": "std"
+    },
+    "Word8.xorb": {
+      "sig": "(arg1: Word8, arg2: Word8) -> Word8!",
+      "doc": "https://workman.petplay.fi/#/api/word8/xorb",
+      "lib": "std"
+    },
+    "Binary.asciiZ": {
+      "sig": "(bytes: Word8VectorSlice.Slice, offset: Real64!) -> Result<String!, Error!>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/asciiZ",
+      "lib": "std"
+    },
+    "Binary.bounds": {
+      "sig": "(offset: Real64, width: Real64, available: Real64) -> Result<T, Error>",
+      "doc": "https://workman.petplay.fi/#/api/binary/bounds",
+      "lib": "std"
+    },
+    "Binary.cursor": {
+      "sig": "(bytes: T) -> Cursor<T>",
+      "doc": "https://workman.petplay.fi/#/api/binary/cursor",
+      "lib": "std"
+    },
+    "Binary.Cursor": {
+      "sig": "(arg1: Bytes, arg2: Real64) -> Cursor<Bytes>",
+      "doc": "https://workman.petplay.fi/#/api/binary/Cursor",
+      "lib": "std"
+    },
+    "Binary.cursorAt": {
+      "sig": "(bytes: Word8VectorSlice.Slice, offset: Real64!) -> Result<Cursor<Word8VectorSlice.Slice>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/cursorAt",
+      "lib": "std"
+    },
+    "Binary.f32be": {
+      "sig": "(bytes: Word8VectorSlice.Slice, offset: Real64) -> Result<Real64!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/f32be",
+      "lib": "std"
+    },
+    "Binary.f32le": {
+      "sig": "(bytes: Word8VectorSlice.Slice, offset: Real64) -> Result<Real64!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/f32le",
+      "lib": "std"
+    },
+    "Binary.f64be": {
+      "sig": "(bytes: Word8VectorSlice.Slice, offset: Real64) -> Result<Real64!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/f64be",
+      "lib": "std"
+    },
+    "Binary.f64le": {
+      "sig": "(bytes: Word8VectorSlice.Slice, offset: Real64) -> Result<Real64!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/f64le",
+      "lib": "std"
+    },
+    "Binary.position": {
+      "sig": "(cursor: Cursor<bytes>) -> Real64",
+      "doc": "https://workman.petplay.fi/#/api/binary/position",
+      "lib": "std"
+    },
+    "Binary.readF32be": {
+      "sig": "(cursor: Cursor<Word8VectorSlice.Slice>) -> Result<(Real64!, Cursor<Word8VectorSlice.Slice>), Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/readF32be",
+      "lib": "std"
+    },
+    "Binary.readF32le": {
+      "sig": "(cursor: Cursor<Word8VectorSlice.Slice>) -> Result<(Real64!, Cursor<Word8VectorSlice.Slice>), Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/readF32le",
+      "lib": "std"
+    },
+    "Binary.readF64be": {
+      "sig": "(cursor: Cursor<Word8VectorSlice.Slice>) -> Result<(Real64!, Cursor<Word8VectorSlice.Slice>), Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/readF64be",
+      "lib": "std"
+    },
+    "Binary.readF64le": {
+      "sig": "(cursor: Cursor<Word8VectorSlice.Slice>) -> Result<(Real64!, Cursor<Word8VectorSlice.Slice>), Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/readF64le",
+      "lib": "std"
+    },
+    "Binary.readFirst": {
+      "sig": "(read: (Word8VectorSlice.Slice, Real64) -> Result<T, U>, part: Word8VectorSlice.Slice, offset: Real64, convert: T -> V) -> Result<V, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/readFirst",
+      "lib": "std"
+    },
+    "Binary.readU16be": {
+      "sig": "(cursor: Cursor<Word8VectorSlice.Slice>) -> Result<(Word16!, Cursor<Word8VectorSlice.Slice>), Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/readU16be",
+      "lib": "std"
+    },
+    "Binary.readU16le": {
+      "sig": "(cursor: Cursor<Word8VectorSlice.Slice>) -> Result<(Word16!, Cursor<Word8VectorSlice.Slice>), Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/readU16le",
+      "lib": "std"
+    },
+    "Binary.readU32be": {
+      "sig": "(cursor: Cursor<Word8VectorSlice.Slice>) -> Result<(Word32!, Cursor<Word8VectorSlice.Slice>), Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/readU32be",
+      "lib": "std"
+    },
+    "Binary.readU32le": {
+      "sig": "(cursor: Cursor<Word8VectorSlice.Slice>) -> Result<(Word32!, Cursor<Word8VectorSlice.Slice>), Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/readU32le",
+      "lib": "std"
+    },
+    "Binary.readU64be": {
+      "sig": "(cursor: Cursor<Word8VectorSlice.Slice>) -> Result<(Word64!, Cursor<Word8VectorSlice.Slice>), Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/readU64be",
+      "lib": "std"
+    },
+    "Binary.readU64le": {
+      "sig": "(cursor: Cursor<Word8VectorSlice.Slice>) -> Result<(Word64!, Cursor<Word8VectorSlice.Slice>), Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/readU64le",
+      "lib": "std"
+    },
+    "Binary.readU8": {
+      "sig": "(cursor: Cursor<Word8VectorSlice.Slice>) -> Result<(Word8!, Cursor<Word8VectorSlice.Slice>), Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/readU8",
+      "lib": "std"
+    },
+    "Binary.remaining": {
+      "sig": "(cursor: Cursor<Word8VectorSlice.Slice>) -> Real64!",
+      "doc": "https://workman.petplay.fi/#/api/binary/remaining",
+      "lib": "std"
+    },
+    "Binary.skip": {
+      "sig": "(cursor: Cursor<Word8VectorSlice.Slice>, width: Real64) -> Result<Cursor<Word8VectorSlice.Slice>, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/skip",
+      "lib": "std"
+    },
+    "Binary.take": {
+      "sig": "(bytes: Word8VectorSlice.Slice, offset: Real64, width: Real64) -> Result<Word8VectorSlice.Slice!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/take",
+      "lib": "std"
+    },
+    "Binary.u16be": {
+      "sig": "(bytes: Word8VectorSlice.Slice, offset: Real64) -> Result<Word16!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/u16be",
+      "lib": "std"
+    },
+    "Binary.u16le": {
+      "sig": "(bytes: Word8VectorSlice.Slice, offset: Real64) -> Result<Word16!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/u16le",
+      "lib": "std"
+    },
+    "Binary.u32be": {
+      "sig": "(bytes: Word8VectorSlice.Slice, offset: Real64) -> Result<Word32!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/u32be",
+      "lib": "std"
+    },
+    "Binary.u32le": {
+      "sig": "(bytes: Word8VectorSlice.Slice, offset: Real64) -> Result<Word32!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/u32le",
+      "lib": "std"
+    },
+    "Binary.u64be": {
+      "sig": "(bytes: Word8VectorSlice.Slice, offset: Real64) -> Result<Word64!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/u64be",
+      "lib": "std"
+    },
+    "Binary.u64le": {
+      "sig": "(bytes: Word8VectorSlice.Slice, offset: Real64) -> Result<Word64!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/u64le",
+      "lib": "std"
+    },
+    "Binary.u8": {
+      "sig": "(bytes: Word8VectorSlice.Slice, offset: Real64) -> Result<Word8!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/binary/u8",
+      "lib": "std"
+    },
+    "PackReal32Big.bytesPerElem": {
+      "sig": "Real64",
+      "doc": "https://workman.petplay.fi/#/api/pack-real32-big/bytesPerElem",
+      "lib": "std"
+    },
+    "PackReal32Big.isBigEndian": {
+      "sig": "Bool",
+      "doc": "https://workman.petplay.fi/#/api/pack-real32-big/isBigEndian",
+      "lib": "std"
+    },
+    "PackReal32Big.pack": {
+      "sig": "(value: Real32) -> Word8Vector.Vector!",
+      "doc": "https://workman.petplay.fi/#/api/pack-real32-big/pack",
+      "lib": "std"
+    },
+    "PackReal32Big.subSlice": {
+      "sig": "(slice: Word8VectorSlice.Slice, index: Real64) -> Result<Real32!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-real32-big/subSlice",
+      "lib": "std"
+    },
+    "PackReal32Big.subVec": {
+      "sig": "(vector: Word8Vector.Vector, index: Real64) -> Result<Real32!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-real32-big/subVec",
+      "lib": "std"
+    },
+    "PackReal32Little.bytesPerElem": {
+      "sig": "Real64",
+      "doc": "https://workman.petplay.fi/#/api/pack-real32-little/bytesPerElem",
+      "lib": "std"
+    },
+    "PackReal32Little.isBigEndian": {
+      "sig": "Bool",
+      "doc": "https://workman.petplay.fi/#/api/pack-real32-little/isBigEndian",
+      "lib": "std"
+    },
+    "PackReal32Little.pack": {
+      "sig": "(value: Real32) -> Word8Vector.Vector!",
+      "doc": "https://workman.petplay.fi/#/api/pack-real32-little/pack",
+      "lib": "std"
+    },
+    "PackReal32Little.subSlice": {
+      "sig": "(slice: Word8VectorSlice.Slice, index: Real64) -> Result<Real32!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-real32-little/subSlice",
+      "lib": "std"
+    },
+    "PackReal32Little.subVec": {
+      "sig": "(vector: Word8Vector.Vector, index: Real64) -> Result<Real32!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-real32-little/subVec",
+      "lib": "std"
+    },
+    "PackReal64Big.bytesPerElem": {
+      "sig": "Real64",
+      "doc": "https://workman.petplay.fi/#/api/pack-real64-big/bytesPerElem",
+      "lib": "std"
+    },
+    "PackReal64Big.isBigEndian": {
+      "sig": "Bool",
+      "doc": "https://workman.petplay.fi/#/api/pack-real64-big/isBigEndian",
+      "lib": "std"
+    },
+    "PackReal64Big.pack": {
+      "sig": "(value: Real64) -> Word8Vector.Vector!",
+      "doc": "https://workman.petplay.fi/#/api/pack-real64-big/pack",
+      "lib": "std"
+    },
+    "PackReal64Big.subSlice": {
+      "sig": "(slice: Word8VectorSlice.Slice, index: Real64) -> Result<Real64!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-real64-big/subSlice",
+      "lib": "std"
+    },
+    "PackReal64Big.subVec": {
+      "sig": "(vector: Word8Vector.Vector, index: Real64) -> Result<Real64!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-real64-big/subVec",
+      "lib": "std"
+    },
+    "PackReal64Little.bytesPerElem": {
+      "sig": "Real64",
+      "doc": "https://workman.petplay.fi/#/api/pack-real64-little/bytesPerElem",
+      "lib": "std"
+    },
+    "PackReal64Little.isBigEndian": {
+      "sig": "Bool",
+      "doc": "https://workman.petplay.fi/#/api/pack-real64-little/isBigEndian",
+      "lib": "std"
+    },
+    "PackReal64Little.pack": {
+      "sig": "(value: Real64) -> Word8Vector.Vector!",
+      "doc": "https://workman.petplay.fi/#/api/pack-real64-little/pack",
+      "lib": "std"
+    },
+    "PackReal64Little.subSlice": {
+      "sig": "(slice: Word8VectorSlice.Slice, index: Real64) -> Result<Real64!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-real64-little/subSlice",
+      "lib": "std"
+    },
+    "PackReal64Little.subVec": {
+      "sig": "(vector: Word8Vector.Vector, index: Real64) -> Result<Real64!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-real64-little/subVec",
+      "lib": "std"
+    },
+    "PackWord16Big.bytesPerElem": {
+      "sig": "Real64",
+      "doc": "https://workman.petplay.fi/#/api/pack-word16-big/bytesPerElem",
+      "lib": "std"
+    },
+    "PackWord16Big.isBigEndian": {
+      "sig": "Bool",
+      "doc": "https://workman.petplay.fi/#/api/pack-word16-big/isBigEndian",
+      "lib": "std"
+    },
+    "PackWord16Big.pack": {
+      "sig": "(value: Word16) -> Word8Vector.Vector!",
+      "doc": "https://workman.petplay.fi/#/api/pack-word16-big/pack",
+      "lib": "std"
+    },
+    "PackWord16Big.subSlice": {
+      "sig": "(slice: Word8VectorSlice.Slice, index: Real64) -> Result<Word16!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-word16-big/subSlice",
+      "lib": "std"
+    },
+    "PackWord16Big.subVec": {
+      "sig": "(vector: Word8Vector.Vector, index: Real64) -> Result<Word16!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-word16-big/subVec",
+      "lib": "std"
+    },
+    "PackWord16Little.bytesPerElem": {
+      "sig": "Real64",
+      "doc": "https://workman.petplay.fi/#/api/pack-word16-little/bytesPerElem",
+      "lib": "std"
+    },
+    "PackWord16Little.isBigEndian": {
+      "sig": "Bool",
+      "doc": "https://workman.petplay.fi/#/api/pack-word16-little/isBigEndian",
+      "lib": "std"
+    },
+    "PackWord16Little.pack": {
+      "sig": "(value: Word16) -> Word8Vector.Vector!",
+      "doc": "https://workman.petplay.fi/#/api/pack-word16-little/pack",
+      "lib": "std"
+    },
+    "PackWord16Little.subSlice": {
+      "sig": "(slice: Word8VectorSlice.Slice, index: Real64) -> Result<Word16!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-word16-little/subSlice",
+      "lib": "std"
+    },
+    "PackWord16Little.subVec": {
+      "sig": "(vector: Word8Vector.Vector, index: Real64) -> Result<Word16!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-word16-little/subVec",
+      "lib": "std"
+    },
+    "PackWord32Big.bytesPerElem": {
+      "sig": "Real64",
+      "doc": "https://workman.petplay.fi/#/api/pack-word32-big/bytesPerElem",
+      "lib": "std"
+    },
+    "PackWord32Big.isBigEndian": {
+      "sig": "Bool",
+      "doc": "https://workman.petplay.fi/#/api/pack-word32-big/isBigEndian",
+      "lib": "std"
+    },
+    "PackWord32Big.pack": {
+      "sig": "(value: Word32) -> Word8Vector.Vector!",
+      "doc": "https://workman.petplay.fi/#/api/pack-word32-big/pack",
+      "lib": "std"
+    },
+    "PackWord32Big.subSlice": {
+      "sig": "(slice: Word8VectorSlice.Slice, index: Real64) -> Result<Word32!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-word32-big/subSlice",
+      "lib": "std"
+    },
+    "PackWord32Big.subVec": {
+      "sig": "(vector: Word8Vector.Vector, index: Real64) -> Result<Word32!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-word32-big/subVec",
+      "lib": "std"
+    },
+    "PackWord32Little.bytesPerElem": {
+      "sig": "Real64",
+      "doc": "https://workman.petplay.fi/#/api/pack-word32-little/bytesPerElem",
+      "lib": "std"
+    },
+    "PackWord32Little.isBigEndian": {
+      "sig": "Bool",
+      "doc": "https://workman.petplay.fi/#/api/pack-word32-little/isBigEndian",
+      "lib": "std"
+    },
+    "PackWord32Little.pack": {
+      "sig": "(value: Word32) -> Word8Vector.Vector!",
+      "doc": "https://workman.petplay.fi/#/api/pack-word32-little/pack",
+      "lib": "std"
+    },
+    "PackWord32Little.subSlice": {
+      "sig": "(slice: Word8VectorSlice.Slice, index: Real64) -> Result<Word32!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-word32-little/subSlice",
+      "lib": "std"
+    },
+    "PackWord32Little.subVec": {
+      "sig": "(vector: Word8Vector.Vector, index: Real64) -> Result<Word32!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-word32-little/subVec",
+      "lib": "std"
+    },
+    "PackWord64Big.bytesPerElem": {
+      "sig": "Real64",
+      "doc": "https://workman.petplay.fi/#/api/pack-word64-big/bytesPerElem",
+      "lib": "std"
+    },
+    "PackWord64Big.isBigEndian": {
+      "sig": "Bool",
+      "doc": "https://workman.petplay.fi/#/api/pack-word64-big/isBigEndian",
+      "lib": "std"
+    },
+    "PackWord64Big.pack": {
+      "sig": "(value: Word64) -> Word8Vector.Vector!",
+      "doc": "https://workman.petplay.fi/#/api/pack-word64-big/pack",
+      "lib": "std"
+    },
+    "PackWord64Big.subSlice": {
+      "sig": "(slice: Word8VectorSlice.Slice, index: Real64) -> Result<Word64!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-word64-big/subSlice",
+      "lib": "std"
+    },
+    "PackWord64Big.subVec": {
+      "sig": "(vector: Word8Vector.Vector, index: Real64) -> Result<Word64!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-word64-big/subVec",
+      "lib": "std"
+    },
+    "PackWord64Little.bytesPerElem": {
+      "sig": "Real64",
+      "doc": "https://workman.petplay.fi/#/api/pack-word64-little/bytesPerElem",
+      "lib": "std"
+    },
+    "PackWord64Little.isBigEndian": {
+      "sig": "Bool",
+      "doc": "https://workman.petplay.fi/#/api/pack-word64-little/isBigEndian",
+      "lib": "std"
+    },
+    "PackWord64Little.pack": {
+      "sig": "(value: Word64) -> Word8Vector.Vector!",
+      "doc": "https://workman.petplay.fi/#/api/pack-word64-little/pack",
+      "lib": "std"
+    },
+    "PackWord64Little.subSlice": {
+      "sig": "(slice: Word8VectorSlice.Slice, index: Real64) -> Result<Word64!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-word64-little/subSlice",
+      "lib": "std"
+    },
+    "PackWord64Little.subVec": {
+      "sig": "(vector: Word8Vector.Vector, index: Real64) -> Result<Word64!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/pack-word64-little/subVec",
+      "lib": "std"
+    },
+    "Monad.andThen": {
+      "sig": "(wrapped: T, domain: Carrier<a, b, c, d, e, f, g, h, i, j, k, l, m, T, U, p, q, r, s, iteration>, transform: U) -> p",
+      "doc": "https://workman.petplay.fi/#/api/monad/andThen",
+      "lib": "std"
+    },
+    "Monad.Applicative": {
+      "sig": "(arg1: succeedArg -> succeedResult, arg2: (mapCarrier, mapTransform) -> mapResult, arg3: (map2Left, map2Right, map2Combine) -> map2Result) -> Applicative<succeedArg, succeedResult, mapCarrier, mapTransform, mapResult, map2Left, map2Right, map2Combine, map2Result>",
+      "doc": "https://workman.petplay.fi/#/api/monad/Applicative",
+      "lib": "std"
+    },
+    "Monad.Carrier": {
+      "sig": "(arg1: viaArg -> viaResult, arg2: viaErrArg -> viaErrResult, arg3: succeedArg -> succeedResult, arg4: (mapCarrier, mapTransform) -> mapResult, arg5: (map2Left, map2Right, map2Combine) -> map2Result, arg6: (andThenCarrier, andThenTransform) -> andThenResult, arg7: (mapErrCarrier, mapErrTransform) -> mapErrResult, arg8: iteration) -> Carrier<viaArg, viaResult, viaErrArg, viaErrResult, succeedArg, succeedResult, mapCarrier, mapTransform, mapResult, map2Left, map2Right, map2Combine, map2Result, andThenCarrier, andThenTransform, andThenResult, mapErrCarrier, mapErrTransform, mapErrResult, iteration>",
+      "doc": "https://workman.petplay.fi/#/api/monad/Carrier",
+      "lib": "std"
+    },
+    "Monad.loop": {
+      "sig": "(initial: T, domain: Carrier<a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, q, r, s, (T, T -> checked) -> output>, advance: T -> checked) -> output",
+      "doc": "https://workman.petplay.fi/#/api/monad/loop",
+      "lib": "std"
+    },
+    "Monad.map": {
+      "sig": "(wrapped: T, domain: Carrier<a, b, c, d, e, f, T, U, i, j, k, l, m, n, o, p, q, r, s, iteration>, transform: U) -> i",
+      "doc": "https://workman.petplay.fi/#/api/monad/map",
+      "lib": "std"
+    },
+    "Monad.mapErr": {
+      "sig": "(wrapped: T, domain: Carrier<a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, T, U, s, iteration>, transform: U) -> s",
+      "doc": "https://workman.petplay.fi/#/api/monad/mapErr",
+      "lib": "std"
+    },
+    "Monad.traverse": {
+      "sig": "(items: List<item>, domain: Carrier<a, b, c, d, List<T>, U, V, T -> List<T>, U, e, f, g, h, U, List<T> -> U, U, i, j, k, iteration>, f: item -> V) -> U",
+      "doc": "https://workman.petplay.fi/#/api/monad/traverse",
+      "lib": "std"
+    },
+    "Monad.via": {
+      "sig": "(domain: Carrier<T, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, q, r, s, iteration>) -> T -> b",
+      "doc": "https://workman.petplay.fi/#/api/monad/via",
+      "lib": "std"
+    },
+    "Monad.viaErr": {
+      "sig": "(domain: Carrier<a, b, T, U -> e, f, g, h, i, j, k, l, m, n, o, p, q, r, s, t, iteration>) -> T -> U -> e",
+      "doc": "https://workman.petplay.fi/#/api/monad/viaErr",
+      "lib": "std"
+    },
+    "Primitive.all": {
+      "sig": "Consumer<T, Bool, Bool, Bool>",
+      "doc": "https://workman.petplay.fi/#/api/primitive/all",
+      "lib": "std"
+    },
+    "Primitive.concatMap": {
+      "sig": "Consumer<T, List<U>, List<U>, List<U>>",
+      "doc": "https://workman.petplay.fi/#/api/primitive/concatMap",
+      "lib": "std"
+    },
+    "Primitive.Consumer": {
+      "sig": "(arg1: state, arg2: (item, answer, state) -> Step<state, output>, arg3: state -> output) -> Consumer<item, answer, state, output>",
+      "doc": "https://workman.petplay.fi/#/api/primitive/Consumer",
+      "lib": "std"
+    },
+    "Primitive.exists": {
+      "sig": "Consumer<T, Bool, Bool, Bool>",
+      "doc": "https://workman.petplay.fi/#/api/primitive/exists",
+      "lib": "std"
+    },
+    "Primitive.filter": {
+      "sig": "Consumer<T, Bool, List<T>, List<T>>",
+      "doc": "https://workman.petplay.fi/#/api/primitive/filter",
+      "lib": "std"
+    },
+    "Primitive.filterMap": {
+      "sig": "Consumer<T, Option<U>, List<U>, List<U>>",
+      "doc": "https://workman.petplay.fi/#/api/primitive/filterMap",
+      "lib": "std"
+    },
+    "Primitive.find": {
+      "sig": "Consumer<T, Bool, Option<T>, Option<T>>",
+      "doc": "https://workman.petplay.fi/#/api/primitive/find",
+      "lib": "std"
+    },
+    "Primitive.findMap": {
+      "sig": "Consumer<T, Option<U>, Option<U>, Option<U>>",
+      "doc": "https://workman.petplay.fi/#/api/primitive/findMap",
+      "lib": "std"
+    },
+    "Primitive.lastOr": {
+      "sig": "(fallback: T) -> Consumer<U, T, T, T>",
+      "doc": "https://workman.petplay.fi/#/api/primitive/lastOr",
+      "lib": "std"
+    },
+    "Primitive.map": {
+      "sig": "Consumer<T, U, List<U>, List<U>>",
+      "doc": "https://workman.petplay.fi/#/api/primitive/map",
+      "lib": "std"
+    },
+    "Primitive.partition": {
+      "sig": "Consumer<T, Bool, (List<T>, List<T>), (List<T>, List<T>)>",
+      "doc": "https://workman.petplay.fi/#/api/primitive/partition",
+      "lib": "std"
+    },
+    "Primitive.takeWhile": {
+      "sig": "Consumer<T, Bool, List<T>, List<T>>",
+      "doc": "https://workman.petplay.fi/#/api/primitive/takeWhile",
+      "lib": "std"
+    },
+    "Task.all": {
+      "sig": "(tasks: Js.Array<Task<a, e>>) -> Task<Js.Array<a>, e>!",
+      "doc": "https://workman.petplay.fi/#/api/task/all",
+      "lib": "std"
+    },
+    "Task.andThen": {
+      "sig": "(task: Task<a, e>, f: a -> Task<b, e>!) -> Task<b, e>!",
+      "doc": "https://workman.petplay.fi/#/api/task/andThen",
+      "lib": "std"
+    },
+    "Task.carrier": {
+      "sig": "Carrier<T -> Task<U, V>!, Task<T, V> -> Task<U, V>!, W -> X, (Y -> Task<Z, W>) -> Task<Y, X> -> Task<Z, X>!, A, Task<A, B>!, Task<C, D>, C -> E, Task<E, D>!, Task<T13, T14>, Task<T15, T14>, (T13, T15) -> T16, Task<T16, T14>!, Task<T17, T18>, T17 -> Task<T19, T18>!, Task<T19, T18>!, Task<T20, T21>, T21 -> T22, Task<T20, T22>!, (T23, T23 -> Task<Step<T23, T24>, T25>) -> Task<T24, T25>!>",
+      "doc": "https://workman.petplay.fi/#/api/task/carrier",
+      "lib": "std"
+    },
+    "Task.collectList": {
+      "sig": "(tasks: List<Task<T, U>>) -> Task<List<T>, U>!",
+      "doc": "https://workman.petplay.fi/#/api/task/collectList",
+      "lib": "std"
+    },
+    "Task.fail": {
+      "sig": "(error: e) -> Task<a, e>!",
+      "doc": "https://workman.petplay.fi/#/api/task/fail",
+      "lib": "std"
+    },
+    "Task.fromCallback": {
+      "sig": "(handle: T -> Result<U, V>, register: (T -> Void) -> Result<Void, V>) -> Task<U, V>!",
+      "doc": "https://workman.petplay.fi/#/api/task/fromCallback",
+      "lib": "std"
+    },
+    "Task.fromResult": {
+      "sig": "(result: Result<a, e>) -> Task<a, e>!",
+      "doc": "https://workman.petplay.fi/#/api/task/fromResult",
+      "lib": "std"
+    },
+    "Task.loop": {
+      "sig": "(state: T, advance: T -> Task<Step<T, U>, V>) -> Task<U, V>!",
+      "doc": "https://workman.petplay.fi/#/api/task/loop",
+      "lib": "std"
+    },
+    "Task.map": {
+      "sig": "(task: Task<a, e>, f: a -> b) -> Task<b, e>!",
+      "doc": "https://workman.petplay.fi/#/api/task/map",
+      "lib": "std"
+    },
+    "Task.map2": {
+      "sig": "(left: Task<a, e>, right: Task<b, e>, combine: (a, b) -> c) -> Task<c, e>!",
+      "doc": "https://workman.petplay.fi/#/api/task/map2",
+      "lib": "std"
+    },
+    "Task.mapErr": {
+      "sig": "(task: Task<a, e>, f: e -> f) -> Task<a, f>!",
+      "doc": "https://workman.petplay.fi/#/api/task/mapErr",
+      "lib": "std"
+    },
+    "Task.new": {
+      "sig": "(register: (Result<a, e> -> Void) -> Result<Void, e>) -> Task<a, e>!",
+      "doc": "https://workman.petplay.fi/#/api/task/new",
+      "lib": "std"
+    },
+    "Task.orElse": {
+      "sig": "(task: Task<a, e>, f: e -> Task<a, f>!) -> Task<a, f>!",
+      "doc": "https://workman.petplay.fi/#/api/task/orElse",
+      "lib": "std"
+    },
+    "Task.race": {
+      "sig": "(left: Task<a, e>!, right: Task<a, e>!) -> Task<a, e>!",
+      "doc": "https://workman.petplay.fi/#/api/task/race",
+      "lib": "std"
+    },
+    "Task.recover": {
+      "sig": "(task: Task<a, e>, f: e -> a) -> Task<a, e>!",
+      "doc": "https://workman.petplay.fi/#/api/task/recover",
+      "lib": "std"
+    },
+    "Task.succeed": {
+      "sig": "(value: a) -> Task<a, e>!",
+      "doc": "https://workman.petplay.fi/#/api/task/succeed",
+      "lib": "std"
+    },
+    "Task.traverse": {
+      "sig": "(items: List<T>, f: T -> Task<U, V>) -> Task<List<U>, V>!",
+      "doc": "https://workman.petplay.fi/#/api/task/traverse",
+      "lib": "std"
+    },
+    "Task.via": {
+      "sig": "(f: T -> Task<U, V>!) -> Task<T, V> -> Task<U, V>!",
+      "doc": "https://workman.petplay.fi/#/api/task/via",
+      "lib": "std"
+    },
+    "Task.viaErr": {
+      "sig": "(inject: T -> U) -> (V -> Task<W, T>) -> Task<V, U> -> Task<W, U>!",
+      "doc": "https://workman.petplay.fi/#/api/task/viaErr",
+      "lib": "std"
+    },
+    "Traverse.with": {
+      "sig": "(arg1: Carrier<fnArg, fnResult, errorArg, errorResult, List<T>, U, U, List<T> -> List<T>, U, map2Left, map2Right, map2Combine, map2Result, V, T -> U, U, mapErrCarrier, mapErrTransform, mapErrResult, iteration>) -> (List<W>, W -> V) -> U",
+      "doc": "https://workman.petplay.fi/#/api/traverse/with",
+      "lib": "std"
+    },
+    "Io.bytes": {
+      "sig": "(value: String) -> Result<List<Char!>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-io/bytes",
+      "lib": "basis"
+    },
+    "Io.canonicalPath": {
+      "sig": "(file: String) -> Result<String, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-io/canonicalPath",
+      "lib": "basis"
+    },
+    "Io.errorText": {
+      "sig": "($wm_match_2: Error) -> String",
+      "doc": "https://workman.petplay.fi/#/api/basis-io/errorText",
+      "lib": "basis"
+    },
+    "Io.host": {
+      "sig": "(result: Result<T, String>) -> Result<T, Error>",
+      "doc": "https://workman.petplay.fi/#/api/basis-io/host",
+      "lib": "basis"
+    },
+    "Io.native": {
+      "sig": "(value: List<Char>) -> Result<String!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-io/native",
+      "lib": "basis"
+    },
+    "Io.path": {
+      "sig": "(value: String) -> Result<String, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-io/path",
+      "lib": "basis"
+    },
+    "Io.printLine": {
+      "sig": "(text: String) -> Void!",
+      "doc": "https://workman.petplay.fi/#/api/basis-io/printLine",
+      "lib": "basis"
+    },
+    "Io.readFile": {
+      "sig": "(file: String) -> Result<List<Char!>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-io/readFile",
+      "lib": "basis"
+    },
+    "Io.writeFile": {
+      "sig": "(data: List<Char>, file: String) -> Result<Void, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-io/writeFile",
+      "lib": "basis"
+    },
+    "Io.writeStderr": {
+      "sig": "(data: List<Char>) -> Result<Void, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-io/writeStderr",
+      "lib": "basis"
+    },
+    "Io.writeStdout": {
+      "sig": "(data: List<Char>) -> Result<Void, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-io/writeStdout",
+      "lib": "basis"
+    },
+    "Path.dir": {
+      "sig": "(value: String) -> Result<String!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-path/dir",
+      "lib": "basis"
+    },
+    "Process.arguments": {
+      "sig": "(arg1: Void) -> Result<List<String>, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-process/arguments",
+      "lib": "basis"
+    },
+    "Process.exit": {
+      "sig": "(status: Status) -> T!",
+      "doc": "https://workman.petplay.fi/#/api/basis-process/exit",
+      "lib": "basis"
+    },
+    "Process.failure": {
+      "sig": "Status",
+      "doc": "https://workman.petplay.fi/#/api/basis-process/failure",
+      "lib": "basis"
+    },
+    "Process.getEnv": {
+      "sig": "(name: String) -> Option<String!>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-process/getEnv",
+      "lib": "basis"
+    },
+    "Process.isSuccess": {
+      "sig": "($wm_match_0: Status) -> Bool",
+      "doc": "https://workman.petplay.fi/#/api/basis-process/isSuccess",
+      "lib": "basis"
+    },
+    "Process.panic": {
+      "sig": "(message: String) -> T!",
+      "doc": "https://workman.petplay.fi/#/api/basis-process/panic",
+      "lib": "basis"
+    },
+    "Process.success": {
+      "sig": "Status",
+      "doc": "https://workman.petplay.fi/#/api/basis-process/success",
+      "lib": "basis"
+    },
+    "Process.system": {
+      "sig": "(command: String) -> Result<Status, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-process/system",
+      "lib": "basis"
+    },
+    "Process.terminate": {
+      "sig": "(status: Status) -> T!",
+      "doc": "https://workman.petplay.fi/#/api/basis-process/terminate",
+      "lib": "basis"
+    },
+    "Won.attribute": {
+      "sig": "(found: Result<Node, Problem>, key: String) -> Result<Node, Problem>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/attribute",
+      "lib": "basis"
+    },
+    "Won.blob": {
+      "sig": "(found: Result<Node, Problem>) -> Result<List<Char>, Problem>",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/blob",
+      "lib": "basis"
+    },
+    "Won.boolean": {
+      "sig": "(found: Result<Node, Problem>) -> Result<Bool, Problem>",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/boolean",
+      "lib": "basis"
+    },
+    "Won.decode": {
+      "sig": "(arg1: String) -> Result<Value!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/decode",
+      "lib": "basis"
+    },
+    "Won.encode": {
+      "sig": "(value: Value) -> Result<String!, String>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/encode",
+      "lib": "basis"
+    },
+    "Won.entries": {
+      "sig": "(found: Result<Node, Problem>) -> Result<List<(String, Node!)>!, Problem>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/entries",
+      "lib": "basis"
+    },
+    "Won.get": {
+      "sig": "(found: Result<Node, Problem>, key: String) -> Result<Node, Problem>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/get",
+      "lib": "basis"
+    },
+    "Won.index": {
+      "sig": "(found: Result<Node, Problem>, position: Int32) -> Result<Node, Problem>",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/index",
+      "lib": "basis"
+    },
+    "Won.indexStep": {
+      "sig": "(path: List<String>, position: Int32) -> List<String>",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/indexStep",
+      "lib": "basis"
+    },
+    "Won.items": {
+      "sig": "(found: Result<Node, Problem>) -> Result<List<Node>, Problem>",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/items",
+      "lib": "basis"
+    },
+    "Won.keyStep": {
+      "sig": "(path: List<String!>, key: String) -> List<String!>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/keyStep",
+      "lib": "basis"
+    },
+    "Won.lookup": {
+      "sig": "(fields: List<(T, Value)>, key: T, path: List<String>) -> Result<Node, Problem>",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/lookup",
+      "lib": "basis"
+    },
+    "Won.mismatch": {
+      "sig": "(node: Node, kind: String) -> Result<T, Problem>",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/mismatch",
+      "lib": "basis"
+    },
+    "Won.number": {
+      "sig": "(found: Result<Node, Problem>) -> Result<String, Problem>",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/number",
+      "lib": "basis"
+    },
+    "Won.optional": {
+      "sig": "(found: Result<T, Problem>) -> Result<Option<T>, Problem>",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/optional",
+      "lib": "basis"
+    },
+    "Won.pathText": {
+      "sig": "(path: List<String>) -> String",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/pathText",
+      "lib": "basis"
+    },
+    "Won.payload": {
+      "sig": "(found: Result<Node, Problem>) -> Result<Node, Problem>",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/payload",
+      "lib": "basis"
+    },
+    "Won.problemText": {
+      "sig": "(problem: Problem) -> String",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/problemText",
+      "lib": "basis"
+    },
+    "Won.read": {
+      "sig": "(source: String) -> Result<Node, Problem>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/read",
+      "lib": "basis"
+    },
+    "Won.render": {
+      "sig": "(value: Value) -> String!",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/render",
+      "lib": "basis"
+    },
+    "Won.root": {
+      "sig": "(value: Value) -> Result<Node, T>",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/root",
+      "lib": "basis"
+    },
+    "Won.tagName": {
+      "sig": "(found: Result<Node, Problem>) -> Result<String, Problem>",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/tagName",
+      "lib": "basis"
+    },
+    "Won.text": {
+      "sig": "(found: Result<Node, Problem>) -> Result<List<Char>, Problem>",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/text",
+      "lib": "basis"
+    },
+    "Won.textString": {
+      "sig": "(found: Result<Node, Problem>) -> Result<String!, Problem>!",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/textString",
+      "lib": "basis"
+    },
+    "Won.value": {
+      "sig": "(found: Result<Node, T>) -> Result<Value, T>",
+      "doc": "https://workman.petplay.fi/#/api/basis-won/value",
+      "lib": "basis"
+    },
+    "Json.at": {
+      "sig": "(found: Result<Node, Problem>, index: Int32) -> Result<Node, Problem>",
+      "doc": "https://workman.petplay.fi/#/api/json/at",
+      "lib": "std"
+    },
+    "Json.boolean": {
+      "sig": "(found: Result<Node, Problem>) -> Result<Bool, Problem>",
+      "doc": "https://workman.petplay.fi/#/api/json/boolean",
+      "lib": "std"
+    },
+    "Json.decode": {
+      "sig": "(source: String) -> Result<Value!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/json/decode",
+      "lib": "std"
+    },
+    "Json.decodeBytes": {
+      "sig": "(arg1: List<Char>!) -> Result<Value!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/json/decodeBytes",
+      "lib": "std"
+    },
+    "Json.decodeWithLimit": {
+      "sig": "(source: String, limit: Int32) -> Result<Value!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/json/decodeWithLimit",
+      "lib": "std"
+    },
+    "Json.encode": {
+      "sig": "(value: Value) -> Result<String!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/json/encode",
+      "lib": "std"
+    },
+    "Json.encodeBytes": {
+      "sig": "(value: Value) -> Result<List<Char!>!, Error>!",
+      "doc": "https://workman.petplay.fi/#/api/json/encodeBytes",
+      "lib": "std"
+    },
+    "Json.entries": {
+      "sig": "(found: Result<Node, Problem>) -> Result<List<(String!, Node!)>!, Problem>!",
+      "doc": "https://workman.petplay.fi/#/api/json/entries",
+      "lib": "std"
+    },
+    "Json.fields": {
+      "sig": "(arg1: Result<Node, Problem>) -> Result<List<(String!, Node!)>!, Problem>!",
+      "doc": "https://workman.petplay.fi/#/api/json/fields",
+      "lib": "std"
+    },
+    "Json.get": {
+      "sig": "(found: Result<Node, Problem!>, key: String) -> Result<Node!, Problem!>!",
+      "doc": "https://workman.petplay.fi/#/api/json/get",
+      "lib": "std"
+    },
+    "Json.index": {
+      "sig": "(arg1: Result<Node, Problem>, arg2: Int32) -> Result<Node, Problem>",
+      "doc": "https://workman.petplay.fi/#/api/json/index",
+      "lib": "std"
+    },
+    "Json.integer": {
+      "sig": "(found: Result<Node, Problem>) -> Result<Int32!, Problem>!",
+      "doc": "https://workman.petplay.fi/#/api/json/integer",
+      "lib": "std"
+    },
+    "Json.isNull": {
+      "sig": "(found: Result<Node, T>) -> Result<Bool, T>",
+      "doc": "https://workman.petplay.fi/#/api/json/isNull",
+      "lib": "std"
+    },
+    "Json.items": {
+      "sig": "(found: Result<Node, Problem>, decode: Result<Node, T> -> Result<U, Problem>) -> Result<List<U>, Problem>",
+      "doc": "https://workman.petplay.fi/#/api/json/items",
+      "lib": "std"
+    },
+    "Json.keys": {
+      "sig": "(found: Result<Node, Problem>) -> Result<List<String!>!, Problem>!",
+      "doc": "https://workman.petplay.fi/#/api/json/keys",
+      "lib": "std"
+    },
+    "Json.nodes": {
+      "sig": "(found: Result<Node, Problem>) -> Result<List<Node>, Problem>",
+      "doc": "https://workman.petplay.fi/#/api/json/nodes",
+      "lib": "std"
+    },
+    "Json.number": {
+      "sig": "(found: Result<Node, Problem>) -> Result<String, Problem>",
+      "doc": "https://workman.petplay.fi/#/api/json/number",
+      "lib": "std"
+    },
+    "Json.optional": {
+      "sig": "(found: Result<T, Problem>) -> Result<Option<T>, Problem>",
+      "doc": "https://workman.petplay.fi/#/api/json/optional",
+      "lib": "std"
+    },
+    "Json.pathText": {
+      "sig": "(steps: List<Step>) -> String!",
+      "doc": "https://workman.petplay.fi/#/api/json/pathText",
+      "lib": "std"
+    },
+    "Json.problemText": {
+      "sig": "(problem: Problem) -> String!",
+      "doc": "https://workman.petplay.fi/#/api/json/problemText",
+      "lib": "std"
+    },
+    "Json.read": {
+      "sig": "(source: String) -> Result<Node, Problem>!",
+      "doc": "https://workman.petplay.fi/#/api/json/read",
+      "lib": "std"
+    },
+    "Json.readBytes": {
+      "sig": "(bytes: List<Char>!) -> Result<Node, Problem>!",
+      "doc": "https://workman.petplay.fi/#/api/json/readBytes",
+      "lib": "std"
+    },
+    "Json.root": {
+      "sig": "(value: Value) -> Result<Node, T>",
+      "doc": "https://workman.petplay.fi/#/api/json/root",
+      "lib": "std"
+    },
+    "Json.text": {
+      "sig": "(found: Result<Node, Problem>) -> Result<String!, Problem>!",
+      "doc": "https://workman.petplay.fi/#/api/json/text",
+      "lib": "std"
+    },
+    "Json.value": {
+      "sig": "(found: Result<Node, T>) -> Result<Value, T>",
+      "doc": "https://workman.petplay.fi/#/api/json/value",
+      "lib": "std"
+    }
+  },
+  "sml": {
+    "List.null": {
+      "sig": "'a list -> bool",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.null:VAL",
+      "lib": "Basis"
+    },
+    "List.length": {
+      "sig": "'a list -> int",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.length:VAL",
+      "lib": "Basis"
+    },
+    "List.@": {
+      "sig": "'a list * 'a list -> 'a list",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.@:VAL",
+      "lib": "Basis"
+    },
+    "List.hd": {
+      "sig": "'a list -> 'a",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.hd:VAL",
+      "lib": "Basis"
+    },
+    "List.tl": {
+      "sig": "'a list -> 'a list",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.tl:VAL",
+      "lib": "Basis"
+    },
+    "List.last": {
+      "sig": "'a list -> 'a",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.last:VAL",
+      "lib": "Basis"
+    },
+    "List.getItem": {
+      "sig": "'a list -> ('a * 'a list) option",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.getItem:VAL",
+      "lib": "Basis"
+    },
+    "List.nth": {
+      "sig": "'a list * int -> 'a",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.nth:VAL",
+      "lib": "Basis"
+    },
+    "List.take": {
+      "sig": "'a list * int -> 'a list",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.take:VAL",
+      "lib": "Basis"
+    },
+    "List.drop": {
+      "sig": "'a list * int -> 'a list",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.drop:VAL",
+      "lib": "Basis"
+    },
+    "List.rev": {
+      "sig": "'a list -> 'a list",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.rev:VAL",
+      "lib": "Basis"
+    },
+    "List.concat": {
+      "sig": "'a list list -> 'a list",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.concat:VAL",
+      "lib": "Basis"
+    },
+    "List.revAppend": {
+      "sig": "'a list * 'a list -> 'a list",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.revAppend:VAL",
+      "lib": "Basis"
+    },
+    "List.app": {
+      "sig": "('a -> unit) -> 'a list -> unit",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.app:VAL",
+      "lib": "Basis"
+    },
+    "List.map": {
+      "sig": "('a -> 'b) -> 'a list -> 'b list",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.map:VAL",
+      "lib": "Basis"
+    },
+    "List.mapPartial": {
+      "sig": "('a -> 'b option) -> 'a list -> 'b list",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.mapPartial:VAL",
+      "lib": "Basis"
+    },
+    "List.find": {
+      "sig": "('a -> bool) -> 'a list -> 'a option",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.find:VAL",
+      "lib": "Basis"
+    },
+    "List.filter": {
+      "sig": "('a -> bool) -> 'a list -> 'a list",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.filter:VAL",
+      "lib": "Basis"
+    },
+    "List.partition": {
+      "sig": "('a -> bool)",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.partition:VAL",
+      "lib": "Basis"
+    },
+    "List.foldl": {
+      "sig": "('a * 'b -> 'b) -> 'b -> 'a list -> 'b",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.foldl:VAL",
+      "lib": "Basis"
+    },
+    "List.foldr": {
+      "sig": "('a * 'b -> 'b) -> 'b -> 'a list -> 'b",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.foldr:VAL",
+      "lib": "Basis"
+    },
+    "List.exists": {
+      "sig": "('a -> bool) -> 'a list -> bool",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.exists:VAL",
+      "lib": "Basis"
+    },
+    "List.all": {
+      "sig": "('a -> bool) -> 'a list -> bool",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.all:VAL",
+      "lib": "Basis"
+    },
+    "List.tabulate": {
+      "sig": "int * (int -> 'a) -> 'a list",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.tabulate:VAL",
+      "lib": "Basis"
+    },
+    "List.collate": {
+      "sig": "('a * 'a -> order)",
+      "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.collate:VAL",
+      "lib": "Basis"
+    },
+    "ListPair.zipEq": {
+      "sig": "'a list * 'b list -> ('a * 'b) list",
+      "doc": "https://smlfamily.github.io/Basis/list-pair.html#SIG:LIST_PAIR.zipEq:VAL",
+      "lib": "Basis"
+    },
+    "ListPair.unzip": {
+      "sig": "('a * 'b) list -> 'a list * 'b list",
+      "doc": "https://smlfamily.github.io/Basis/list-pair.html#SIG:LIST_PAIR.unzip:VAL",
+      "lib": "Basis"
+    },
+    "ListPair.appEq": {
+      "sig": "('a * 'b -> unit) -> 'a list * 'b list -> unit",
+      "doc": "https://smlfamily.github.io/Basis/list-pair.html#SIG:LIST_PAIR.appEq:VAL",
+      "lib": "Basis"
+    },
+    "ListPair.mapEq": {
+      "sig": "('a * 'b -> 'c) -> 'a list * 'b list -> 'c list",
+      "doc": "https://smlfamily.github.io/Basis/list-pair.html#SIG:LIST_PAIR.mapEq:VAL",
+      "lib": "Basis"
+    },
+    "ListPair.foldlEq": {
+      "sig": "('a * 'b * 'c -> 'c)",
+      "doc": "https://smlfamily.github.io/Basis/list-pair.html#SIG:LIST_PAIR.foldlEq:VAL",
+      "lib": "Basis"
+    },
+    "ListPair.foldrEq": {
+      "sig": "('a * 'b * 'c -> 'c)",
+      "doc": "https://smlfamily.github.io/Basis/list-pair.html#SIG:LIST_PAIR.foldrEq:VAL",
+      "lib": "Basis"
+    },
+    "ListPair.exists": {
+      "sig": "('a * 'b -> bool) -> 'a list * 'b list -> bool",
+      "doc": "https://smlfamily.github.io/Basis/list-pair.html#SIG:LIST_PAIR.exists:VAL",
+      "lib": "Basis"
+    },
+    "Option.getOpt": {
+      "sig": "'a option * 'a -> 'a",
+      "doc": "https://smlfamily.github.io/Basis/option.html#SIG:OPTION.getOpt:VAL",
+      "lib": "Basis"
+    },
+    "Option.isSome": {
+      "sig": "'a option -> bool",
+      "doc": "https://smlfamily.github.io/Basis/option.html#SIG:OPTION.isSome:VAL",
+      "lib": "Basis"
+    },
+    "Option.valOf": {
+      "sig": "'a option -> 'a",
+      "doc": "https://smlfamily.github.io/Basis/option.html#SIG:OPTION.valOf:VAL",
+      "lib": "Basis"
+    },
+    "Option.filter": {
+      "sig": "('a -> bool) -> 'a -> 'a option",
+      "doc": "https://smlfamily.github.io/Basis/option.html#SIG:OPTION.filter:VAL",
+      "lib": "Basis"
+    },
+    "Option.join": {
+      "sig": "'a option option -> 'a option",
+      "doc": "https://smlfamily.github.io/Basis/option.html#SIG:OPTION.join:VAL",
+      "lib": "Basis"
+    },
+    "Option.app": {
+      "sig": "('a -> unit) -> 'a option -> unit",
+      "doc": "https://smlfamily.github.io/Basis/option.html#SIG:OPTION.app:VAL",
+      "lib": "Basis"
+    },
+    "Option.map": {
+      "sig": "('a -> 'b) -> 'a option -> 'b option",
+      "doc": "https://smlfamily.github.io/Basis/option.html#SIG:OPTION.map:VAL",
+      "lib": "Basis"
+    },
+    "Option.mapPartial": {
+      "sig": "('a -> 'b option)",
+      "doc": "https://smlfamily.github.io/Basis/option.html#SIG:OPTION.mapPartial:VAL",
+      "lib": "Basis"
+    },
+    "Option.compose": {
+      "sig": "('a -> 'b) * ('c -> 'a option)",
+      "doc": "https://smlfamily.github.io/Basis/option.html#SIG:OPTION.compose:VAL",
+      "lib": "Basis"
+    },
+    "Option.composePartial": {
+      "sig": "('a -> 'b option) * ('c -> 'a option)",
+      "doc": "https://smlfamily.github.io/Basis/option.html#SIG:OPTION.composePartial:VAL",
+      "lib": "Basis"
+    },
+    "String.maxSize": {
+      "sig": "int",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.maxSize:VAL",
+      "lib": "Basis"
+    },
+    "String.size": {
+      "sig": "string -> int",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.size:VAL",
+      "lib": "Basis"
+    },
+    "String.sub": {
+      "sig": "string * int -> char",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.sub:VAL",
+      "lib": "Basis"
+    },
+    "String.substring": {
+      "sig": "string * int * int -> string",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.substring:VAL",
+      "lib": "Basis"
+    },
+    "String.^": {
+      "sig": "string * string -> string",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.^:VAL",
+      "lib": "Basis"
+    },
+    "String.concat": {
+      "sig": "string list -> string",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.concat:VAL",
+      "lib": "Basis"
+    },
+    "String.concatWith": {
+      "sig": "string -> string list -> string",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.concatWith:VAL",
+      "lib": "Basis"
+    },
+    "String.str": {
+      "sig": "char -> string",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.str:VAL",
+      "lib": "Basis"
+    },
+    "String.implode": {
+      "sig": "char list -> string",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.implode:VAL",
+      "lib": "Basis"
+    },
+    "String.explode": {
+      "sig": "string -> char list",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.explode:VAL",
+      "lib": "Basis"
+    },
+    "String.map": {
+      "sig": "(char -> char) -> string -> string",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.map:VAL",
+      "lib": "Basis"
+    },
+    "String.translate": {
+      "sig": "(char -> string) -> string -> string",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.translate:VAL",
+      "lib": "Basis"
+    },
+    "String.tokens": {
+      "sig": "(char -> bool) -> string -> string list",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.tokens:VAL",
+      "lib": "Basis"
+    },
+    "String.fields": {
+      "sig": "(char -> bool) -> string -> string list",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.fields:VAL",
+      "lib": "Basis"
+    },
+    "String.isSubstring": {
+      "sig": "string -> string -> bool",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.isSubstring:VAL",
+      "lib": "Basis"
+    },
+    "String.compare": {
+      "sig": "string * string -> order",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.compare:VAL",
+      "lib": "Basis"
+    },
+    "String.collate": {
+      "sig": "(char * char -> order)",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.collate:VAL",
+      "lib": "Basis"
+    },
+    "String.<=": {
+      "sig": "string * string -> bool",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.\\|@LTE\\|:VAL",
+      "lib": "Basis"
+    },
+    "String.>=": {
+      "sig": "string * string -> bool",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.\\|@GTE\\|:VAL",
+      "lib": "Basis"
+    },
+    "String.toString": {
+      "sig": "string -> String.string",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.toString:VAL",
+      "lib": "Basis"
+    },
+    "String.fromString": {
+      "sig": "String.string -> string option",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.fromString:VAL",
+      "lib": "Basis"
+    },
+    "String.toCString": {
+      "sig": "string -> String.string",
+      "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.toCString:VAL",
+      "lib": "Basis"
+    },
+    "Char.minChar": {
+      "sig": "char",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.minChar:VAL",
+      "lib": "Basis"
+    },
+    "Char.maxChar": {
+      "sig": "char",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.maxChar:VAL",
+      "lib": "Basis"
+    },
+    "Char.maxOrd": {
+      "sig": "int",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.maxOrd:VAL",
+      "lib": "Basis"
+    },
+    "Char.ord": {
+      "sig": "char -> int",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.ord:VAL",
+      "lib": "Basis"
+    },
+    "Char.chr": {
+      "sig": "int -> char",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.chr:VAL",
+      "lib": "Basis"
+    },
+    "Char.succ": {
+      "sig": "char -> char",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.succ:VAL",
+      "lib": "Basis"
+    },
+    "Char.pred": {
+      "sig": "char -> char",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.pred:VAL",
+      "lib": "Basis"
+    },
+    "Char.compare": {
+      "sig": "char * char -> order",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.compare:VAL",
+      "lib": "Basis"
+    },
+    "Char.<=": {
+      "sig": "char * char -> bool",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.\\|@LTE\\|:VAL",
+      "lib": "Basis"
+    },
+    "Char.>=": {
+      "sig": "char * char -> bool",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.\\|@GTE\\|:VAL",
+      "lib": "Basis"
+    },
+    "Char.contains": {
+      "sig": "string -> char -> bool",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.contains:VAL",
+      "lib": "Basis"
+    },
+    "Char.notContains": {
+      "sig": "string -> char -> bool",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.notContains:VAL",
+      "lib": "Basis"
+    },
+    "Char.isAscii": {
+      "sig": "char -> bool",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.isAscii:VAL",
+      "lib": "Basis"
+    },
+    "Char.toLower": {
+      "sig": "char -> char",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.toLower:VAL",
+      "lib": "Basis"
+    },
+    "Char.toUpper": {
+      "sig": "char -> char",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.toUpper:VAL",
+      "lib": "Basis"
+    },
+    "Char.isAlpha": {
+      "sig": "char -> bool",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.isAlpha:VAL",
+      "lib": "Basis"
+    },
+    "Char.isAlphaNum": {
+      "sig": "char -> bool",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.isAlphaNum:VAL",
+      "lib": "Basis"
+    },
+    "Char.isCntrl": {
+      "sig": "char -> bool",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.isCntrl:VAL",
+      "lib": "Basis"
+    },
+    "Char.isDigit": {
+      "sig": "char -> bool",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.isDigit:VAL",
+      "lib": "Basis"
+    },
+    "Char.isGraph": {
+      "sig": "char -> bool",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.isGraph:VAL",
+      "lib": "Basis"
+    },
+    "Char.isHexDigit": {
+      "sig": "char -> bool",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.isHexDigit:VAL",
+      "lib": "Basis"
+    },
+    "Char.isLower": {
+      "sig": "char -> bool",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.isLower:VAL",
+      "lib": "Basis"
+    },
+    "Char.isPrint": {
+      "sig": "char -> bool",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.isPrint:VAL",
+      "lib": "Basis"
+    },
+    "Char.isSpace": {
+      "sig": "char -> bool",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.isSpace:VAL",
+      "lib": "Basis"
+    },
+    "Char.isPunct": {
+      "sig": "char -> bool",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.isPunct:VAL",
+      "lib": "Basis"
+    },
+    "Char.isUpper": {
+      "sig": "char -> bool",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.isUpper:VAL",
+      "lib": "Basis"
+    },
+    "Char.toString": {
+      "sig": "char -> String.string",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.toString:VAL",
+      "lib": "Basis"
+    },
+    "Char.fromString": {
+      "sig": "String.string -> char option",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.fromString:VAL",
+      "lib": "Basis"
+    },
+    "Char.toCString": {
+      "sig": "char -> String.string",
+      "doc": "https://smlfamily.github.io/Basis/char.html#SIG:CHAR.toCString:VAL",
+      "lib": "Basis"
+    },
+    "Vector.maxLen": {
+      "sig": "int",
+      "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.maxLen:VAL",
+      "lib": "Basis"
+    },
+    "Vector.fromList": {
+      "sig": "'a list -> 'a vector",
+      "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.fromList:VAL",
+      "lib": "Basis"
+    },
+    "Vector.tabulate": {
+      "sig": "int * (int -> 'a) -> 'a vector",
+      "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.tabulate:VAL",
+      "lib": "Basis"
+    },
+    "Vector.length": {
+      "sig": "'a vector -> int",
+      "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.length:VAL",
+      "lib": "Basis"
+    },
+    "Vector.sub": {
+      "sig": "'a vector * int -> 'a",
+      "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.sub:VAL",
+      "lib": "Basis"
+    },
+    "Vector.update": {
+      "sig": "'a vector * int * 'a -> 'a vector",
+      "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.update:VAL",
+      "lib": "Basis"
+    },
+    "Vector.concat": {
+      "sig": "'a vector list -> 'a vector",
+      "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.concat:VAL",
+      "lib": "Basis"
+    },
+    "Vector.appi": {
+      "sig": "(int * 'a -> unit) -> 'a vector -> unit",
+      "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.appi:VAL",
+      "lib": "Basis"
+    },
+    "Vector.mapi": {
+      "sig": "(int * 'a -> 'b) -> 'a vector -> 'b vector",
+      "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.mapi:VAL",
+      "lib": "Basis"
+    },
+    "Vector.foldli": {
+      "sig": "(int * 'a * 'b -> 'b) -> 'b -> 'a vector -> 'b",
+      "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.foldli:VAL",
+      "lib": "Basis"
+    },
+    "Vector.foldri": {
+      "sig": "(int * 'a * 'b -> 'b) -> 'b -> 'a vector -> 'b",
+      "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.foldri:VAL",
+      "lib": "Basis"
+    },
+    "Vector.findi": {
+      "sig": "(int * 'a -> bool)",
+      "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.findi:VAL",
+      "lib": "Basis"
+    },
+    "Vector.exists": {
+      "sig": "('a -> bool) -> 'a vector -> bool",
+      "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.exists:VAL",
+      "lib": "Basis"
+    },
+    "Vector.all": {
+      "sig": "('a -> bool) -> 'a vector -> bool",
+      "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.all:VAL",
+      "lib": "Basis"
+    },
+    "Vector.collate": {
+      "sig": "('a * 'a -> order)",
+      "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.collate:VAL",
+      "lib": "Basis"
+    },
+    "VectorSlice.length": {
+      "sig": "'a slice -> int",
+      "doc": "https://smlfamily.github.io/Basis/vector-slice.html#SIG:VECTOR_SLICE.length:VAL",
+      "lib": "Basis"
+    },
+    "VectorSlice.sub": {
+      "sig": "'a slice * int -> 'a",
+      "doc": "https://smlfamily.github.io/Basis/vector-slice.html#SIG:VECTOR_SLICE.sub:VAL",
+      "lib": "Basis"
+    },
+    "VectorSlice.full": {
+      "sig": "'a Vector.vector -> 'a slice",
+      "doc": "https://smlfamily.github.io/Basis/vector-slice.html#SIG:VECTOR_SLICE.full:VAL",
+      "lib": "Basis"
+    },
+    "VectorSlice.slice": {
+      "sig": "'a Vector.vector * int * int option -> 'a slice",
+      "doc": "https://smlfamily.github.io/Basis/vector-slice.html#SIG:VECTOR_SLICE.slice:VAL",
+      "lib": "Basis"
+    },
+    "VectorSlice.subslice": {
+      "sig": "'a slice * int * int option -> 'a slice",
+      "doc": "https://smlfamily.github.io/Basis/vector-slice.html#SIG:VECTOR_SLICE.subslice:VAL",
+      "lib": "Basis"
+    },
+    "VectorSlice.base": {
+      "sig": "'a slice -> 'a Vector.vector * int * int",
+      "doc": "https://smlfamily.github.io/Basis/vector-slice.html#SIG:VECTOR_SLICE.base:VAL",
+      "lib": "Basis"
+    },
+    "VectorSlice.vector": {
+      "sig": "'a slice -> 'a Vector.vector",
+      "doc": "https://smlfamily.github.io/Basis/vector-slice.html#SIG:VECTOR_SLICE.vector:VAL",
+      "lib": "Basis"
+    },
+    "VectorSlice.concat": {
+      "sig": "'a slice list -> 'a Vector.vector",
+      "doc": "https://smlfamily.github.io/Basis/vector-slice.html#SIG:VECTOR_SLICE.concat:VAL",
+      "lib": "Basis"
+    },
+    "VectorSlice.isEmpty": {
+      "sig": "'a slice -> bool",
+      "doc": "https://smlfamily.github.io/Basis/vector-slice.html#SIG:VECTOR_SLICE.isEmpty:VAL",
+      "lib": "Basis"
+    },
+    "VectorSlice.getItem": {
+      "sig": "'a slice -> ('a * 'a slice) option",
+      "doc": "https://smlfamily.github.io/Basis/vector-slice.html#SIG:VECTOR_SLICE.getItem:VAL",
+      "lib": "Basis"
+    },
+    "VectorSlice.appi": {
+      "sig": "(int * 'a -> unit) -> 'a slice -> unit",
+      "doc": "https://smlfamily.github.io/Basis/vector-slice.html#SIG:VECTOR_SLICE.appi:VAL",
+      "lib": "Basis"
+    },
+    "VectorSlice.mapi": {
+      "sig": "(int * 'a -> 'b) -> 'a slice -> 'b Vector.vector",
+      "doc": "https://smlfamily.github.io/Basis/vector-slice.html#SIG:VECTOR_SLICE.mapi:VAL",
+      "lib": "Basis"
+    },
+    "VectorSlice.foldli": {
+      "sig": "(int * 'a * 'b -> 'b) -> 'b -> 'a slice -> 'b",
+      "doc": "https://smlfamily.github.io/Basis/vector-slice.html#SIG:VECTOR_SLICE.foldli:VAL",
+      "lib": "Basis"
+    },
+    "VectorSlice.foldri": {
+      "sig": "(int * 'a * 'b -> 'b) -> 'b -> 'a slice -> 'b",
+      "doc": "https://smlfamily.github.io/Basis/vector-slice.html#SIG:VECTOR_SLICE.foldri:VAL",
+      "lib": "Basis"
+    },
+    "VectorSlice.findi": {
+      "sig": "(int * 'a -> bool)",
+      "doc": "https://smlfamily.github.io/Basis/vector-slice.html#SIG:VECTOR_SLICE.findi:VAL",
+      "lib": "Basis"
+    },
+    "VectorSlice.exists": {
+      "sig": "('a -> bool) -> 'a slice -> bool",
+      "doc": "https://smlfamily.github.io/Basis/vector-slice.html#SIG:VECTOR_SLICE.exists:VAL",
+      "lib": "Basis"
+    },
+    "VectorSlice.all": {
+      "sig": "('a -> bool) -> 'a slice -> bool",
+      "doc": "https://smlfamily.github.io/Basis/vector-slice.html#SIG:VECTOR_SLICE.all:VAL",
+      "lib": "Basis"
+    },
+    "VectorSlice.collate": {
+      "sig": "('a * 'a -> order)",
+      "doc": "https://smlfamily.github.io/Basis/vector-slice.html#SIG:VECTOR_SLICE.collate:VAL",
+      "lib": "Basis"
+    },
+    "Int.fromLarge": {
+      "sig": "LargeInt.int -> int",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.fromLarge:VAL",
+      "lib": "Basis"
+    },
+    "Int.fromInt": {
+      "sig": "Int.int -> int",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.fromInt:VAL",
+      "lib": "Basis"
+    },
+    "Int.precision": {
+      "sig": "Int.int option",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.precision:VAL",
+      "lib": "Basis"
+    },
+    "Int.minInt": {
+      "sig": "int option",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.minInt:VAL",
+      "lib": "Basis"
+    },
+    "Int.maxInt": {
+      "sig": "int option",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.maxInt:VAL",
+      "lib": "Basis"
+    },
+    "Int.+": {
+      "sig": "int * int -> int",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.+:VAL",
+      "lib": "Basis"
+    },
+    "Int.-": {
+      "sig": "int * int -> int",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.-:VAL",
+      "lib": "Basis"
+    },
+    "Int.*": {
+      "sig": "int * int -> int",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.*:VAL",
+      "lib": "Basis"
+    },
+    "Int.div": {
+      "sig": "int * int -> int",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.div:VAL",
+      "lib": "Basis"
+    },
+    "Int.mod": {
+      "sig": "int * int -> int",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.mod:VAL",
+      "lib": "Basis"
+    },
+    "Int.quot": {
+      "sig": "int * int -> int",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.quot:VAL",
+      "lib": "Basis"
+    },
+    "Int.rem": {
+      "sig": "int * int -> int",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.rem:VAL",
+      "lib": "Basis"
+    },
+    "Int.compare": {
+      "sig": "int * int -> order",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.compare:VAL",
+      "lib": "Basis"
+    },
+    "Int.<=": {
+      "sig": "int * int -> bool",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.\\|@LTE\\|:VAL",
+      "lib": "Basis"
+    },
+    "Int.>=": {
+      "sig": "int * int -> bool",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.\\|@GTE\\|:VAL",
+      "lib": "Basis"
+    },
+    "Int.~": {
+      "sig": "int -> int",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.~:VAL",
+      "lib": "Basis"
+    },
+    "Int.abs": {
+      "sig": "int -> int",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.abs:VAL",
+      "lib": "Basis"
+    },
+    "Int.min": {
+      "sig": "int * int -> int",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.min:VAL",
+      "lib": "Basis"
+    },
+    "Int.max": {
+      "sig": "int * int -> int",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.max:VAL",
+      "lib": "Basis"
+    },
+    "Int.sign": {
+      "sig": "int -> Int.int",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.sign:VAL",
+      "lib": "Basis"
+    },
+    "Int.sameSign": {
+      "sig": "int * int -> bool",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.sameSign:VAL",
+      "lib": "Basis"
+    },
+    "Int.toString": {
+      "sig": "int -> string",
+      "doc": "https://smlfamily.github.io/Basis/integer.html#SIG:INTEGER.toString:VAL",
+      "lib": "Basis"
+    },
+    "Real.radix": {
+      "sig": "int",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.radix:VAL",
+      "lib": "Basis"
+    },
+    "Real.precision": {
+      "sig": "int",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.precision:VAL",
+      "lib": "Basis"
+    },
+    "Real.minNormalPos": {
+      "sig": "real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.minNormalPos:VAL",
+      "lib": "Basis"
+    },
+    "Real.posInf": {
+      "sig": "real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.posInf:VAL",
+      "lib": "Basis"
+    },
+    "Real.negInf": {
+      "sig": "real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.negInf:VAL",
+      "lib": "Basis"
+    },
+    "Real.+": {
+      "sig": "real * real -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.+:VAL",
+      "lib": "Basis"
+    },
+    "Real.-": {
+      "sig": "real * real -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.-:VAL",
+      "lib": "Basis"
+    },
+    "Real.*": {
+      "sig": "real * real -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.*:VAL",
+      "lib": "Basis"
+    },
+    "Real./": {
+      "sig": "real * real -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL./:VAL",
+      "lib": "Basis"
+    },
+    "Real.rem": {
+      "sig": "real * real -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.rem:VAL",
+      "lib": "Basis"
+    },
+    "Real.*+": {
+      "sig": "real * real * real -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.*+:VAL",
+      "lib": "Basis"
+    },
+    "Real.*-": {
+      "sig": "real * real * real -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.*-:VAL",
+      "lib": "Basis"
+    },
+    "Real.~": {
+      "sig": "real -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.~:VAL",
+      "lib": "Basis"
+    },
+    "Real.abs": {
+      "sig": "real -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.abs:VAL",
+      "lib": "Basis"
+    },
+    "Real.min": {
+      "sig": "real * real -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.min:VAL",
+      "lib": "Basis"
+    },
+    "Real.max": {
+      "sig": "real * real -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.max:VAL",
+      "lib": "Basis"
+    },
+    "Real.sign": {
+      "sig": "real -> int",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.sign:VAL",
+      "lib": "Basis"
+    },
+    "Real.signBit": {
+      "sig": "real -> bool",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.signBit:VAL",
+      "lib": "Basis"
+    },
+    "Real.sameSign": {
+      "sig": "real * real -> bool",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.sameSign:VAL",
+      "lib": "Basis"
+    },
+    "Real.copySign": {
+      "sig": "real * real -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.copySign:VAL",
+      "lib": "Basis"
+    },
+    "Real.compareReal": {
+      "sig": "real * real -> IEEEReal.real_order",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.compareReal:VAL",
+      "lib": "Basis"
+    },
+    "Real.<=": {
+      "sig": "real * real -> bool",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.\\|@LTE\\|:VAL",
+      "lib": "Basis"
+    },
+    "Real.>=": {
+      "sig": "real * real -> bool",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.\\|@GTE\\|:VAL",
+      "lib": "Basis"
+    },
+    "Real.==": {
+      "sig": "real * real -> bool",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.==:VAL",
+      "lib": "Basis"
+    },
+    "Real.!=": {
+      "sig": "real * real -> bool",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.!=:VAL",
+      "lib": "Basis"
+    },
+    "Real.?=": {
+      "sig": "real * real -> bool",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.?=:VAL",
+      "lib": "Basis"
+    },
+    "Real.unordered": {
+      "sig": "real * real -> bool",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.unordered:VAL",
+      "lib": "Basis"
+    },
+    "Real.isFinite": {
+      "sig": "real -> bool",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.isFinite:VAL",
+      "lib": "Basis"
+    },
+    "Real.isNan": {
+      "sig": "real -> bool",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.isNan:VAL",
+      "lib": "Basis"
+    },
+    "Real.isNormal": {
+      "sig": "real -> bool",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.isNormal:VAL",
+      "lib": "Basis"
+    },
+    "Real.class": {
+      "sig": "real -> IEEEReal.float_class",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.class:VAL",
+      "lib": "Basis"
+    },
+    "Real.toManExp": {
+      "sig": "real -> {man : real, exp : int}",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.toManExp:VAL",
+      "lib": "Basis"
+    },
+    "Real.fromManExp": {
+      "sig": "{man : real, exp : int} -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.fromManExp:VAL",
+      "lib": "Basis"
+    },
+    "Real.realMod": {
+      "sig": "real -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.realMod:VAL",
+      "lib": "Basis"
+    },
+    "Real.nextAfter": {
+      "sig": "real * real -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.nextAfter:VAL",
+      "lib": "Basis"
+    },
+    "Real.checkFloat": {
+      "sig": "real -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.checkFloat:VAL",
+      "lib": "Basis"
+    },
+    "Real.realFloor": {
+      "sig": "real -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.realFloor:VAL",
+      "lib": "Basis"
+    },
+    "Real.realTrunc": {
+      "sig": "real -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.realTrunc:VAL",
+      "lib": "Basis"
+    },
+    "Real.realRound": {
+      "sig": "real -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.realRound:VAL",
+      "lib": "Basis"
+    },
+    "Real.floor": {
+      "sig": "real -> int",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.floor:VAL",
+      "lib": "Basis"
+    },
+    "Real.trunc": {
+      "sig": "real -> int",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.trunc:VAL",
+      "lib": "Basis"
+    },
+    "Real.round": {
+      "sig": "real -> int",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.round:VAL",
+      "lib": "Basis"
+    },
+    "Real.toLargeInt": {
+      "sig": "IEEEReal.rounding_mode",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.toLargeInt:VAL",
+      "lib": "Basis"
+    },
+    "Real.fromLargeInt": {
+      "sig": "LargeInt.int -> real",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.fromLargeInt:VAL",
+      "lib": "Basis"
+    },
+    "Real.fromLarge": {
+      "sig": "IEEEReal.rounding_mode",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.fromLarge:VAL",
+      "lib": "Basis"
+    },
+    "Real.toString": {
+      "sig": "real -> string",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.toString:VAL",
+      "lib": "Basis"
+    },
+    "Real.fromString": {
+      "sig": "string -> real option",
+      "doc": "https://smlfamily.github.io/Basis/real.html#SIG:REAL.fromString:VAL",
+      "lib": "Basis"
+    },
+    "Math.pi": {
+      "sig": "real",
+      "doc": "https://smlfamily.github.io/Basis/math.html#SIG:MATH.pi:VAL",
+      "lib": "Basis"
+    },
+    "Math.e": {
+      "sig": "real",
+      "doc": "https://smlfamily.github.io/Basis/math.html#SIG:MATH.e:VAL",
+      "lib": "Basis"
+    },
+    "Math.sqrt": {
+      "sig": "real -> real",
+      "doc": "https://smlfamily.github.io/Basis/math.html#SIG:MATH.sqrt:VAL",
+      "lib": "Basis"
+    },
+    "Math.sin": {
+      "sig": "real -> real",
+      "doc": "https://smlfamily.github.io/Basis/math.html#SIG:MATH.sin:VAL",
+      "lib": "Basis"
+    },
+    "Math.cos": {
+      "sig": "real -> real",
+      "doc": "https://smlfamily.github.io/Basis/math.html#SIG:MATH.cos:VAL",
+      "lib": "Basis"
+    },
+    "Math.tan": {
+      "sig": "real -> real",
+      "doc": "https://smlfamily.github.io/Basis/math.html#SIG:MATH.tan:VAL",
+      "lib": "Basis"
+    },
+    "Math.asin": {
+      "sig": "real -> real",
+      "doc": "https://smlfamily.github.io/Basis/math.html#SIG:MATH.asin:VAL",
+      "lib": "Basis"
+    },
+    "Math.acos": {
+      "sig": "real -> real",
+      "doc": "https://smlfamily.github.io/Basis/math.html#SIG:MATH.acos:VAL",
+      "lib": "Basis"
+    },
+    "Math.atan": {
+      "sig": "real -> real",
+      "doc": "https://smlfamily.github.io/Basis/math.html#SIG:MATH.atan:VAL",
+      "lib": "Basis"
+    },
+    "Math.atan2": {
+      "sig": "real * real -> real",
+      "doc": "https://smlfamily.github.io/Basis/math.html#SIG:MATH.atan2:VAL",
+      "lib": "Basis"
+    },
+    "Math.exp": {
+      "sig": "real -> real",
+      "doc": "https://smlfamily.github.io/Basis/math.html#SIG:MATH.exp:VAL",
+      "lib": "Basis"
+    },
+    "Math.pow": {
+      "sig": "real * real -> real",
+      "doc": "https://smlfamily.github.io/Basis/math.html#SIG:MATH.pow:VAL",
+      "lib": "Basis"
+    },
+    "Math.log10": {
+      "sig": "real -> real",
+      "doc": "https://smlfamily.github.io/Basis/math.html#SIG:MATH.log10:VAL",
+      "lib": "Basis"
+    },
+    "Math.sinh": {
+      "sig": "real -> real",
+      "doc": "https://smlfamily.github.io/Basis/math.html#SIG:MATH.sinh:VAL",
+      "lib": "Basis"
+    },
+    "Math.cosh": {
+      "sig": "real -> real",
+      "doc": "https://smlfamily.github.io/Basis/math.html#SIG:MATH.cosh:VAL",
+      "lib": "Basis"
+    },
+    "Word.wordSize": {
+      "sig": "int",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.wordSize:VAL",
+      "lib": "Basis"
+    },
+    "Word.toLargeWordX": {
+      "sig": "word -> LargeWord.word",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.toLargeWordX:VAL",
+      "lib": "Basis"
+    },
+    "Word.fromLargeWord": {
+      "sig": "LargeWord.word -> word",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.fromLargeWord:VAL",
+      "lib": "Basis"
+    },
+    "Word.toLargeIntX": {
+      "sig": "word -> LargeInt.int",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.toLargeIntX:VAL",
+      "lib": "Basis"
+    },
+    "Word.fromLargeInt": {
+      "sig": "LargeInt.int -> word",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.fromLargeInt:VAL",
+      "lib": "Basis"
+    },
+    "Word.toIntX": {
+      "sig": "word -> int",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.toIntX:VAL",
+      "lib": "Basis"
+    },
+    "Word.fromInt": {
+      "sig": "int -> word",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.fromInt:VAL",
+      "lib": "Basis"
+    },
+    "Word.andb": {
+      "sig": "word * word -> word",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.andb:VAL",
+      "lib": "Basis"
+    },
+    "Word.xorb": {
+      "sig": "word * word -> word",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.xorb:VAL",
+      "lib": "Basis"
+    },
+    "Word.notb": {
+      "sig": "word -> word",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.notb:VAL",
+      "lib": "Basis"
+    },
+    "Word.<<": {
+      "sig": "word * Word.word -> word",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.\\|@LT\\|\\|@LT\\|:VAL",
+      "lib": "Basis"
+    },
+    "Word.>>": {
+      "sig": "word * Word.word -> word",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.\\|@GT\\|\\|@GT\\|:VAL",
+      "lib": "Basis"
+    },
+    "Word.~>>": {
+      "sig": "word * Word.word -> word",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.~\\|@GT\\|\\|@GT\\|:VAL",
+      "lib": "Basis"
+    },
+    "Word.+": {
+      "sig": "word * word -> word",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.+:VAL",
+      "lib": "Basis"
+    },
+    "Word.-": {
+      "sig": "word * word -> word",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.-:VAL",
+      "lib": "Basis"
+    },
+    "Word.*": {
+      "sig": "word * word -> word",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.*:VAL",
+      "lib": "Basis"
+    },
+    "Word.div": {
+      "sig": "word * word -> word",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.div:VAL",
+      "lib": "Basis"
+    },
+    "Word.mod": {
+      "sig": "word * word -> word",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.mod:VAL",
+      "lib": "Basis"
+    },
+    "Word.compare": {
+      "sig": "word * word -> order",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.compare:VAL",
+      "lib": "Basis"
+    },
+    "Word.<=": {
+      "sig": "word * word -> bool",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.\\|@LTE\\|:VAL",
+      "lib": "Basis"
+    },
+    "Word.>=": {
+      "sig": "word * word -> bool",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.\\|@GTE\\|:VAL",
+      "lib": "Basis"
+    },
+    "Word.~": {
+      "sig": "word -> word",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.~:VAL",
+      "lib": "Basis"
+    },
+    "Word.min": {
+      "sig": "word * word -> word",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.min:VAL",
+      "lib": "Basis"
+    },
+    "Word.max": {
+      "sig": "word * word -> word",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.max:VAL",
+      "lib": "Basis"
+    },
+    "Word.toString": {
+      "sig": "word -> string",
+      "doc": "https://smlfamily.github.io/Basis/word.html#SIG:WORD.toString:VAL",
+      "lib": "Basis"
+    },
+    "Bool.not": {
+      "sig": "bool -> bool",
+      "doc": "https://smlfamily.github.io/Basis/bool.html#SIG:BOOL.not:VAL",
+      "lib": "Basis"
+    },
+    "Bool.toString": {
+      "sig": "bool -> string",
+      "doc": "https://smlfamily.github.io/Basis/bool.html#SIG:BOOL.toString:VAL",
+      "lib": "Basis"
+    },
+    "General.exnName": {
+      "sig": "exn -> string",
+      "doc": "https://smlfamily.github.io/Basis/general.html#SIG:GENERAL.exnName:VAL",
+      "lib": "Basis"
+    },
+    "General.exnMessage": {
+      "sig": "exn -> string",
+      "doc": "https://smlfamily.github.io/Basis/general.html#SIG:GENERAL.exnMessage:VAL",
+      "lib": "Basis"
+    },
+    "General.!": {
+      "sig": "'a ref -> 'a",
+      "doc": "https://smlfamily.github.io/Basis/general.html#SIG:GENERAL.!:VAL",
+      "lib": "Basis"
+    },
+    "General.:=": {
+      "sig": "'a ref * 'a -> unit",
+      "doc": "https://smlfamily.github.io/Basis/general.html#SIG:GENERAL.:=:VAL",
+      "lib": "Basis"
+    },
+    "General.o": {
+      "sig": "('b -> 'c) * ('a -> 'b) -> 'a -> 'c",
+      "doc": "https://smlfamily.github.io/Basis/general.html#SIG:GENERAL.o:VAL",
+      "lib": "Basis"
+    },
+    "General.before": {
+      "sig": "'a * unit -> 'a",
+      "doc": "https://smlfamily.github.io/Basis/general.html#SIG:GENERAL.before:VAL",
+      "lib": "Basis"
+    },
+    "Byte.byteToChar": {
+      "sig": "Word8.word -> char",
+      "doc": "https://smlfamily.github.io/Basis/byte.html#SIG:BYTE.byteToChar:VAL",
+      "lib": "Basis"
+    },
+    "Byte.charToByte": {
+      "sig": "char -> Word8.word",
+      "doc": "https://smlfamily.github.io/Basis/byte.html#SIG:BYTE.charToByte:VAL",
+      "lib": "Basis"
+    },
+    "Byte.bytesToString": {
+      "sig": "Word8Vector.vector -> string",
+      "doc": "https://smlfamily.github.io/Basis/byte.html#SIG:BYTE.bytesToString:VAL",
+      "lib": "Basis"
+    },
+    "Byte.stringToBytes": {
+      "sig": "string -> Word8Vector.vector",
+      "doc": "https://smlfamily.github.io/Basis/byte.html#SIG:BYTE.stringToBytes:VAL",
+      "lib": "Basis"
+    },
+    "Byte.unpackStringVec": {
+      "sig": "Word8VectorSlice.slice -> string",
+      "doc": "https://smlfamily.github.io/Basis/byte.html#SIG:BYTE.unpackStringVec:VAL",
+      "lib": "Basis"
+    },
+    "Byte.unpackString": {
+      "sig": "Word8ArraySlice.slice -> string",
+      "doc": "https://smlfamily.github.io/Basis/byte.html#SIG:BYTE.unpackString:VAL",
+      "lib": "Basis"
+    },
+    "StringCvt.padRight": {
+      "sig": "char -> int -> string -> string",
+      "doc": "https://smlfamily.github.io/Basis/string-cvt.html#SIG:STRING_CVT.padRight:VAL",
+      "lib": "Basis"
+    },
+    "StringCvt.splitl": {
+      "sig": "(char -> bool)",
+      "doc": "https://smlfamily.github.io/Basis/string-cvt.html#SIG:STRING_CVT.splitl:VAL",
+      "lib": "Basis"
+    },
+    "StringCvt.takel": {
+      "sig": "(char -> bool)",
+      "doc": "https://smlfamily.github.io/Basis/string-cvt.html#SIG:STRING_CVT.takel:VAL",
+      "lib": "Basis"
+    },
+    "StringCvt.dropl": {
+      "sig": "(char -> bool) -> (char, 'a) reader -> 'a -> 'a",
+      "doc": "https://smlfamily.github.io/Basis/string-cvt.html#SIG:STRING_CVT.dropl:VAL",
+      "lib": "Basis"
+    },
+    "StringCvt.skipWS": {
+      "sig": "(char, 'a) reader -> 'a -> 'a",
+      "doc": "https://smlfamily.github.io/Basis/string-cvt.html#SIG:STRING_CVT.skipWS:VAL",
+      "lib": "Basis"
+    },
+    "StringCvt.scanString": {
+      "sig": "((char, cs) reader -> ('a, cs) reader)",
+      "doc": "https://smlfamily.github.io/Basis/string-cvt.html#SIG:STRING_CVT.scanString:VAL",
+      "lib": "Basis"
+    }
+  }
+}

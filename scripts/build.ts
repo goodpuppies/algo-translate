@@ -17,8 +17,103 @@ import {
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const conceptsDir = join(root, "concepts");
 const hooglePath = join(root, "data", "hoogle-translate.json");
+const wmCatalogPath = join(root, "..", "wm-mini", "docs", "api-catalog.json");
+const smlBasisDir = join(root, "..", "wm-mini", "research", "sml-basis-spec", "Basis");
 const distDir = join(root, "dist");
 const byLangDir = join(distDir, "by-lang");
+
+// Load optional Workman API catalog for live signatures, descriptions, and doc links
+const wmInfo = new Map<string, { sig: string; desc?: string; doc: string; lib: string }>();
+if (existsSync(wmCatalogPath)) {
+  const catalog = JSON.parse(readFileSync(wmCatalogPath, "utf8")) as {
+    modules: {
+      name: string;
+      slug: string;
+      scope: string;
+      values: { name: string; signature: string; doc?: { description?: string } }[];
+    }[];
+  };
+  for (const mod of catalog.modules) {
+    for (const v of mod.values) {
+      wmInfo.set(`${mod.name}.${v.name}`, {
+        sig: v.signature,
+        desc: v.doc?.description?.split("\n")[0],
+        doc: `https://workman.petplay.fi/#/api/${mod.slug}/${encodeURIComponent(v.name)}`,
+        lib: mod.scope,
+      });
+    }
+  }
+}
+
+// Load optional SML Basis spec HTML for exact SML signatures and official doc links
+const smlInfo = new Map<string, { sig: string; doc: string; lib: string }>();
+if (existsSync(smlBasisDir)) {
+  const smlFiles: Record<string, string> = {
+    "list.html": "List",
+    "list-pair.html": "ListPair",
+    "option.html": "Option",
+    "string.html": "String",
+    "char.html": "Char",
+    "vector.html": "Vector",
+    "vector-slice.html": "VectorSlice",
+    "integer.html": "Int",
+    "real.html": "Real",
+    "math.html": "Math",
+    "word.html": "Word",
+    "bool.html": "Bool",
+    "general.html": "General",
+    "byte.html": "Byte",
+    "string-cvt.html": "StringCvt",
+  };
+  const decodeHtml = (s: string) =>
+    s
+      .replace(/<[^>]+>/g, "")
+      .replace(/&nbsp;/g, " ")
+      .replace(/&gt;/g, ">")
+      .replace(/&lt;/g, "<")
+      .replace(/&amp;/g, "&")
+      .replace(/\s+/g, " ")
+      .trim();
+  const valRe = /<B>val<\/B>&nbsp;<A NAME="(SIG:[^"]+:VAL):SPEC"[^>]*>([^<]+)<\/A>&nbsp;<B>:<\/B>&nbsp;([^\n]+)<BR>/g;
+  for (const [file, structName] of Object.entries(smlFiles)) {
+    const full = join(smlBasisDir, file);
+    if (!existsSync(full)) continue;
+    const html = readFileSync(full, "utf8");
+    for (const m of html.matchAll(valRe)) {
+      const anchor = m[1];
+      const name = decodeHtml(m[2]);
+      const sig = decodeHtml(m[3]);
+      smlInfo.set(`${structName}.${name}`, {
+        sig,
+        doc: `https://smlfamily.github.io/Basis/${file}#${anchor}`,
+        lib: "Basis",
+      });
+    }
+  }
+}
+
+const enrichedFallbackPath = join(root, "data", "enriched-sigs.json");
+if (wmInfo.size > 0 || smlInfo.size > 0) {
+  mkdirSync(join(root, "data"), { recursive: true });
+  writeFileSync(
+    enrichedFallbackPath,
+    JSON.stringify(
+      {
+        workman: Object.fromEntries(wmInfo),
+        sml: Object.fromEntries(smlInfo),
+      },
+      null,
+      2,
+    ) + "\n",
+  );
+} else if (existsSync(enrichedFallbackPath)) {
+  const cached = JSON.parse(readFileSync(enrichedFallbackPath, "utf8")) as {
+    workman?: Record<string, { sig: string; desc?: string; doc: string; lib: string }>;
+    sml?: Record<string, { sig: string; doc: string; lib: string }>;
+  };
+  for (const [k, v] of Object.entries(cached.workman ?? {})) wmInfo.set(k, v);
+  for (const [k, v] of Object.entries(cached.sml ?? {})) smlInfo.set(k, v);
+}
 
 const hoogleGroups: Record<string, Record<string, LangEntry[]>> = existsSync(hooglePath)
   ? (JSON.parse(readFileSync(hooglePath, "utf8")) as { groups: Record<string, Record<string, LangEntry[]>> }).groups
@@ -62,6 +157,25 @@ for (const file of conceptFiles) {
             }
           }
         }
+      }
+    }
+
+    // Enrich Workman & SML entries with real signatures, descriptions, and doc links
+    for (const e of mergedLangs.workman ?? []) {
+      const info = wmInfo.get(e.symbol);
+      if (info) {
+        e.sig ??= info.sig;
+        e.lib ??= info.lib;
+        e.doc ??= info.doc;
+        if (!e.desc && info.desc) e.desc = info.desc;
+      }
+    }
+    for (const e of mergedLangs.sml ?? []) {
+      const info = smlInfo.get(e.symbol);
+      if (info) {
+        e.sig ??= info.sig;
+        e.lib ??= info.lib;
+        e.doc ??= info.doc;
       }
     }
 
@@ -150,9 +264,11 @@ for (const target of [...allLangs].sort()) {
   }
 }
 
-const webIndex = join(root, "web", "index.html");
-if (existsSync(webIndex)) {
-  copyFileSync(webIndex, join(distDir, "index.html"));
+for (const asset of ["index.html", "workman.svg"]) {
+  const src = join(root, "web", asset);
+  if (existsSync(src)) {
+    copyFileSync(src, join(distDir, asset));
+  }
 }
 
 console.log(

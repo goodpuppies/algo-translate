@@ -3,6 +3,10 @@ export interface LangEntry {
   symbol: string;
   /** Optional module/library qualifier, e.g. "std", "Data.List", "itertools" */
   lib?: string;
+  /** Optional language-specific type signature (auto-enriched at build time when available) */
+  sig?: string;
+  /** Optional short description */
+  desc?: string;
   /** Optional documentation URL */
   doc?: string;
   /** Optional extra search terms specific to this language */

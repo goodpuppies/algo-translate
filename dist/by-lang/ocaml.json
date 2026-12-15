@@ -1,6 +1,6 @@
 {
   "target": "ocaml",
-  "generatedAt": "2026-12-15T10:11:05.429Z",
+  "generatedAt": "2026-12-15T10:22:17.481Z",
   "conceptCount": 40,
   "bySymbol": {
     "Map.S.mem": {

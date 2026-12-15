@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:11:05.429Z",
+  "generatedAt": "2026-12-15T10:22:17.481Z",
   "count": 68,
   "concepts": [
     {
@@ -10,7 +10,10 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Map.has"
+            "symbol": "Map.has",
+            "sig": "(map: Map<T, U>, key: T) -> Bool",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/map/has"
           }
         ],
         "ocaml": [
@@ -54,7 +57,10 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Map.set"
+            "symbol": "Map.set",
+            "sig": "(map: Map<T, U>, key: T, value: U) -> Map<T, U>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/map/set"
           }
         ],
         "ocaml": [
@@ -98,7 +104,10 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Map.remove"
+            "symbol": "Map.remove",
+            "sig": "(map: Map<T!, U!>, key: T!) -> Map<T!, U!>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/map/remove"
           }
         ],
         "ocaml": [
@@ -142,7 +151,10 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Map.update"
+            "symbol": "Map.update",
+            "sig": "(map: Map<T!, U!>, key: T!, transform: Option<U> -> Option<U!>) -> Map<T!, U!>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/map/update"
           }
         ],
         "ocaml": [
@@ -176,7 +188,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Map.union"
+            "symbol": "Map.union",
+            "sig": "(left: Map<T, U>, right: Map<T, U>) -> Map<T, U>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/map/union",
+            "desc": "Merges two maps, preferring entries from `right` when keys collide."
           }
         ],
         "haskell": [
@@ -200,7 +216,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Set.has"
+            "symbol": "Set.has",
+            "sig": "(set: Set<T>, value: T) -> Bool",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/set/has",
+            "desc": "Returns `true` if `value` is a member of `set`."
           }
         ],
         "ocaml": [
@@ -244,7 +264,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Set.add"
+            "symbol": "Set.add",
+            "sig": "(set: Set<T>, value: T) -> Set<T>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/set/add",
+            "desc": "Returns a new set with `value` inserted."
           }
         ],
         "ocaml": [
@@ -289,7 +313,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Set.diff"
+            "symbol": "Set.diff",
+            "sig": "(left: Set<T>, right: Set<T>) -> Set<T>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/set/diff",
+            "desc": "Returns the set difference `left \\ right` (elements in `left` not in `right`)."
           }
         ],
         "ocaml": [
@@ -329,7 +357,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Set.intersect"
+            "symbol": "Set.intersect",
+            "sig": "(left: Set<T>, right: Set<T>) -> Set<T>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/set/intersect",
+            "desc": "Returns the intersection of `left` and `right`."
           }
         ],
         "ocaml": [
@@ -369,10 +401,16 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Int32.fromString"
+            "symbol": "Int32.fromString",
+            "sig": "(value: String) -> Result<Int32!, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/int32/fromString"
           },
           {
-            "symbol": "Int64.fromString"
+            "symbol": "Int64.fromString",
+            "sig": "(value: String) -> Result<Int64, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/int64/fromString"
           }
         ],
         "sml": [
@@ -416,10 +454,18 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Int32.gcd"
+            "symbol": "Int32.gcd",
+            "sig": "(a: Int32, b: Int32) -> Int32",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/int32/gcd",
+            "desc": "Computes the non-negative greatest common divisor of `a` and `b`."
           },
           {
-            "symbol": "Int64.gcd"
+            "symbol": "Int64.gcd",
+            "sig": "(a: Int64, b: Int64) -> Int64!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/int64/gcd",
+            "desc": "Computes the non-negative greatest common divisor of `a` and `b`."
           }
         ],
         "haskell": [
@@ -450,10 +496,18 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Int32.lcm"
+            "symbol": "Int32.lcm",
+            "sig": "(a: Int32, b: Int32) -> Int32",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/int32/lcm",
+            "desc": "Computes the non-negative least common multiple of `a` and `b`."
           },
           {
-            "symbol": "Int64.lcm"
+            "symbol": "Int64.lcm",
+            "sig": "(a: Int64, b: Int64) -> Int64!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/int64/lcm",
+            "desc": "Computes the non-negative least common multiple of `a` and `b`."
           }
         ],
         "haskell": [
@@ -484,10 +538,18 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Int32.clamp"
+            "symbol": "Int32.clamp",
+            "sig": "(value: Int32, low: Int32, high: Int32) -> Int32",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/int32/clamp",
+            "desc": "Clamps `value` to the inclusive range `[low, high]`."
           },
           {
-            "symbol": "Int64.clamp"
+            "symbol": "Int64.clamp",
+            "sig": "(value: Int64, low: Int64, high: Int64) -> Int64",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/int64/clamp",
+            "desc": "Clamps `value` to the inclusive range `[low, high]`."
           }
         ],
         "rust": [
@@ -517,10 +579,17 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Int32.range"
+            "symbol": "Int32.range",
+            "sig": "(first: Int32, last: Int32) -> List<Int32>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/int32/range"
           },
           {
-            "symbol": "Int64.range"
+            "symbol": "Int64.range",
+            "sig": "(first: Int64, last: Int64) -> List<Int64>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/int64/range",
+            "desc": "Inclusive ascending range; reversed bounds produce an empty list."
           }
         ],
         "python": [
@@ -599,12 +668,18 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Option.getOr"
+            "symbol": "Option.getOr",
+            "sig": "(value: Option<T>, fallback: T) -> T",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/option/getOr"
           }
         ],
         "sml": [
           {
-            "symbol": "Option.getOpt"
+            "symbol": "Option.getOpt",
+            "sig": "'a option * 'a -> 'a",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/option.html#SIG:OPTION.getOpt:VAL"
           }
         ],
         "ocaml": [
@@ -648,7 +723,10 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Option.andThen"
+            "symbol": "Option.andThen",
+            "sig": "(value: Option<T>, f: T -> Option<U>) -> Option<U>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/option/andThen"
           }
         ],
         "ocaml": [
@@ -686,12 +764,18 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Option.join"
+            "symbol": "Option.join",
+            "sig": "(option: Option<Option<T>>) -> Option<T>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/option/join"
           }
         ],
         "sml": [
           {
-            "symbol": "Option.join"
+            "symbol": "Option.join",
+            "sig": "'a option option -> 'a option",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/option.html#SIG:OPTION.join:VAL"
           }
         ],
         "ocaml": [
@@ -724,7 +808,10 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Result.getOr"
+            "symbol": "Result.getOr",
+            "sig": "(value: Result<T, U>, fallback: T) -> T",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/result/getOr"
           }
         ],
         "ocaml": [
@@ -762,7 +849,10 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Result.andThen"
+            "symbol": "Result.andThen",
+            "sig": "(value: Result<T, U>, f: T -> Result<V, U>) -> Result<V, U>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/result/andThen"
           }
         ],
         "ocaml": [
@@ -800,7 +890,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Queue.push"
+            "symbol": "Queue.push",
+            "sig": "(queue: Queue<T>, value: T) -> Queue<T>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/queue/push",
+            "desc": "Enqueues `value` at the back of `queue` in O(1) time."
           }
         ],
         "rust": [
@@ -837,7 +931,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Queue.pop"
+            "symbol": "Queue.pop",
+            "sig": "(queue: Queue<T>) -> Option<(T, Queue<T>)>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/queue/pop",
+            "desc": "Dequeues the front element of `queue` in amortized O(1) time."
           }
         ],
         "rust": [
@@ -871,7 +969,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Heap.push"
+            "symbol": "Heap.push",
+            "sig": "(heap: Heap<T>, value: T) -> Heap<T>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/heap/push",
+            "desc": "Inserts `value` into `heap` in O(1) time."
           }
         ],
         "rust": [
@@ -900,7 +1002,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Heap.pop"
+            "symbol": "Heap.pop",
+            "sig": "(heap: Heap<T>) -> Option<(T, Heap<T>)>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/heap/pop",
+            "desc": "Removes and returns the minimum element of `heap`, or `None` if empty."
           }
         ],
         "rust": [
@@ -929,7 +1035,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "Heap.peek"
+            "symbol": "Heap.peek",
+            "sig": "(heap: Heap<T>) -> Option<T>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/heap/peek",
+            "desc": "Returns the minimum element without removing it, or `None` if `heap` is empty."
           }
         ],
         "rust": [
@@ -953,15 +1063,24 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.map"
+            "symbol": "List.map",
+            "sig": "(xs: List<T>, f: T -> U) -> List<U>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/map"
           },
           {
-            "symbol": "Vector.map"
+            "symbol": "Vector.map",
+            "sig": "(vector: Vector.Vector<T>, f: T -> U) -> Vector.Vector<U>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/vector/map"
           }
         ],
         "sml": [
           {
-            "symbol": "List.map"
+            "symbol": "List.map",
+            "sig": "('a -> 'b) -> 'a list -> 'b list",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.map:VAL"
           },
           {
             "symbol": "Vector.map"
@@ -1095,12 +1214,18 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.filter"
+            "symbol": "List.filter",
+            "sig": "(xs: List<T>, predicate: T -> Bool) -> List<T>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/filter"
           }
         ],
         "sml": [
           {
-            "symbol": "List.filter"
+            "symbol": "List.filter",
+            "sig": "('a -> bool) -> 'a list -> 'a list",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.filter:VAL"
           }
         ],
         "ocaml": [
@@ -1236,15 +1361,24 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.filterMap"
+            "symbol": "List.filterMap",
+            "sig": "(xs: List<T>, f: T -> Option<U>) -> List<U>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/filterMap"
           },
           {
-            "symbol": "Primitive.filterMap"
+            "symbol": "Primitive.filterMap",
+            "sig": "Consumer<T, Option<U>, List<U>, List<U>>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/primitive/filterMap"
           }
         ],
         "sml": [
           {
-            "symbol": "List.mapPartial"
+            "symbol": "List.mapPartial",
+            "sig": "('a -> 'b option) -> 'a list -> 'b list",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.mapPartial:VAL"
           }
         ],
         "ocaml": [
@@ -1303,15 +1437,24 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.concatMap"
+            "symbol": "List.concatMap",
+            "sig": "(items: List<T>, emit: T -> List<U>) -> List<U>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/concatMap"
           },
           {
-            "symbol": "Primitive.concatMap"
+            "symbol": "Primitive.concatMap",
+            "sig": "Consumer<T, List<U>, List<U>, List<U>>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/primitive/concatMap"
           }
         ],
         "sml": [
           {
-            "symbol": "List.concat"
+            "symbol": "List.concat",
+            "sig": "'a list list -> 'a list",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.concat:VAL"
           }
         ],
         "ocaml": [
@@ -1371,15 +1514,24 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.foldLeft"
+            "symbol": "List.foldLeft",
+            "sig": "(xs: List<T>, initial: U, f: (T, U) -> U) -> U",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/foldLeft"
           },
           {
-            "symbol": "Vector.foldLeft"
+            "symbol": "Vector.foldLeft",
+            "sig": "(vector: Vector.Vector<T!>, initial: U!, f: (T, U) -> U!) -> U!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/vector/foldLeft"
           }
         ],
         "sml": [
           {
-            "symbol": "List.foldl"
+            "symbol": "List.foldl",
+            "sig": "('a * 'b -> 'b) -> 'b -> 'a list -> 'b",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.foldl:VAL"
           },
           {
             "symbol": "Vector.foldl"
@@ -1569,15 +1721,24 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.foldRight"
+            "symbol": "List.foldRight",
+            "sig": "(xs: List<T>, initial: U, f: (T, U) -> U) -> U",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/foldRight"
           },
           {
-            "symbol": "Vector.foldRight"
+            "symbol": "Vector.foldRight",
+            "sig": "(vector: Vector.Vector<T!>, initial: U!, f: (T, U) -> U!) -> U!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/vector/foldRight"
           }
         ],
         "sml": [
           {
-            "symbol": "List.foldr"
+            "symbol": "List.foldr",
+            "sig": "('a * 'b -> 'b) -> 'b -> 'a list -> 'b",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.foldr:VAL"
           },
           {
             "symbol": "Vector.foldr"
@@ -1629,15 +1790,24 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.forEach"
+            "symbol": "List.forEach",
+            "sig": "(xs: List<T>, f: T -> Void) -> Void",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/forEach"
           },
           {
-            "symbol": "Vector.forEach"
+            "symbol": "Vector.forEach",
+            "sig": "(vector: Vector.Vector<T!>, f: T -> U) -> Void!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/vector/forEach"
           }
         ],
         "sml": [
           {
-            "symbol": "List.app"
+            "symbol": "List.app",
+            "sig": "('a -> unit) -> 'a list -> unit",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.app:VAL"
           },
           {
             "symbol": "Vector.app"
@@ -1689,12 +1859,18 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.isEmpty"
+            "symbol": "List.isEmpty",
+            "sig": "($wm_match_0: List<T>) -> Bool",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/isEmpty"
           }
         ],
         "sml": [
           {
-            "symbol": "List.null"
+            "symbol": "List.null",
+            "sig": "'a list -> bool",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.null:VAL"
           }
         ],
         "ocaml": [
@@ -1738,12 +1914,18 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.head"
+            "symbol": "List.head",
+            "sig": "($wm_match_1: List<T>) -> Result<T, Error>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/head"
           }
         ],
         "sml": [
           {
-            "symbol": "List.hd"
+            "symbol": "List.hd",
+            "sig": "'a list -> 'a",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.hd:VAL"
           }
         ],
         "ocaml": [
@@ -1787,12 +1969,18 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.tail"
+            "symbol": "List.tail",
+            "sig": "($wm_match_2: List<T>) -> Result<List<T>, Error>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/tail"
           }
         ],
         "sml": [
           {
-            "symbol": "List.tl"
+            "symbol": "List.tl",
+            "sig": "'a list -> 'a list",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.tl:VAL"
           }
         ],
         "ocaml": [
@@ -1832,12 +2020,18 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.reverse"
+            "symbol": "List.reverse",
+            "sig": "(xs: List<T>) -> List<T>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/reverse"
           }
         ],
         "sml": [
           {
-            "symbol": "List.rev"
+            "symbol": "List.rev",
+            "sig": "'a list -> 'a list",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.rev:VAL"
           }
         ],
         "ocaml": [
@@ -1913,18 +2107,30 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.concat"
+            "symbol": "List.concat",
+            "sig": "(lists: List<List<T>>) -> List<T>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/concat"
           },
           {
-            "symbol": "Vector.concat"
+            "symbol": "Vector.concat",
+            "sig": "(vectors: List<Vector.Vector<T>>) -> Vector.Vector<T>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/vector/concat"
           }
         ],
         "sml": [
           {
-            "symbol": "List.concat"
+            "symbol": "List.concat",
+            "sig": "'a list list -> 'a list",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.concat:VAL"
           },
           {
-            "symbol": "Vector.concat"
+            "symbol": "Vector.concat",
+            "sig": "'a vector list -> 'a vector",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.concat:VAL"
           }
         ],
         "ocaml": [
@@ -2071,21 +2277,36 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.length"
+            "symbol": "List.length",
+            "sig": "(items: List<T>) -> Int64",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/length"
           },
           {
-            "symbol": "List.length32"
+            "symbol": "List.length32",
+            "sig": "(xs: List<T>) -> Int32",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/length32"
           },
           {
-            "symbol": "Vector.length"
+            "symbol": "Vector.length",
+            "sig": "(vector: Vector.Vector<T>) -> Real64!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/vector/length"
           }
         ],
         "sml": [
           {
-            "symbol": "List.length"
+            "symbol": "List.length",
+            "sig": "'a list -> int",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.length:VAL"
           },
           {
-            "symbol": "Vector.length"
+            "symbol": "Vector.length",
+            "sig": "'a vector -> int",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.length:VAL"
           }
         ],
         "ocaml": [
@@ -2130,21 +2351,36 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.at"
+            "symbol": "List.at",
+            "sig": "(items: List<T>, index: Int64) -> Result<T, Error>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/at"
           },
           {
-            "symbol": "List.at32"
+            "symbol": "List.at32",
+            "sig": "(xs: List<T>, index: Int32) -> Result<T, Error>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/at32"
           },
           {
-            "symbol": "Vector.at"
+            "symbol": "Vector.at",
+            "sig": "(vector: Vector.Vector<T!>, index: Real64) -> Result<T!, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/vector/at"
           }
         ],
         "sml": [
           {
-            "symbol": "List.nth"
+            "symbol": "List.nth",
+            "sig": "'a list * int -> 'a",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.nth:VAL"
           },
           {
-            "symbol": "Vector.sub"
+            "symbol": "Vector.sub",
+            "sig": "'a vector * int -> 'a",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.sub:VAL"
           }
         ],
         "ocaml": [
@@ -2178,15 +2414,24 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.take"
+            "symbol": "List.take",
+            "sig": "(items: List<T>, count: Int64) -> Result<List<T>, Error>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/take"
           },
           {
-            "symbol": "List.take32"
+            "symbol": "List.take32",
+            "sig": "(xs: List<T>, count: Int32) -> Result<List<T>, Error>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/take32"
           }
         ],
         "sml": [
           {
-            "symbol": "List.take"
+            "symbol": "List.take",
+            "sig": "'a list * int -> 'a list",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.take:VAL"
           }
         ],
         "haskell": [
@@ -2249,15 +2494,24 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.drop"
+            "symbol": "List.drop",
+            "sig": "(items: List<T>, count: Int64) -> Result<List<T>, Error>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/drop"
           },
           {
-            "symbol": "List.drop32"
+            "symbol": "List.drop32",
+            "sig": "(xs: List<T>, count: Int32) -> Result<List<T>, Error>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/drop32"
           }
         ],
         "sml": [
           {
-            "symbol": "List.drop"
+            "symbol": "List.drop",
+            "sig": "'a list * int -> 'a list",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.drop:VAL"
           }
         ],
         "haskell": [
@@ -2319,7 +2573,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.takeWhile"
+            "symbol": "List.takeWhile",
+            "sig": "(items: List<T>, predicate: T -> Bool) -> List<T>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/takeWhile",
+            "desc": "Takes the longest prefix of `items` whose elements satisfy `predicate`."
           }
         ],
         "haskell": [
@@ -2359,7 +2617,10 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.dropWhile"
+            "symbol": "List.dropWhile",
+            "sig": "(xs: List<T>, predicate: T -> Bool) -> List<T>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/dropWhile"
           }
         ],
         "haskell": [
@@ -2400,12 +2661,18 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.partition"
+            "symbol": "List.partition",
+            "sig": "(xs: List<T>, predicate: T -> Bool) -> (List<T>, List<T>)",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/partition"
           }
         ],
         "sml": [
           {
-            "symbol": "List.partition"
+            "symbol": "List.partition",
+            "sig": "('a -> bool)",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.partition:VAL"
           }
         ],
         "ocaml": [
@@ -2501,18 +2768,30 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.exists"
+            "symbol": "List.exists",
+            "sig": "(xs: List<T>, predicate: T -> Bool) -> Bool",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/exists"
           },
           {
-            "symbol": "Vector.exists"
+            "symbol": "Vector.exists",
+            "sig": "(vector: Vector.Vector<T!>, predicate: T -> Bool) -> Bool!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/vector/exists"
           }
         ],
         "sml": [
           {
-            "symbol": "List.exists"
+            "symbol": "List.exists",
+            "sig": "('a -> bool) -> 'a list -> bool",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.exists:VAL"
           },
           {
-            "symbol": "Vector.exists"
+            "symbol": "Vector.exists",
+            "sig": "('a -> bool) -> 'a vector -> bool",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.exists:VAL"
           }
         ],
         "ocaml": [
@@ -2631,18 +2910,30 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.all"
+            "symbol": "List.all",
+            "sig": "(xs: List<T>, predicate: T -> Bool) -> Bool",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/all"
           },
           {
-            "symbol": "Vector.all"
+            "symbol": "Vector.all",
+            "sig": "(vector: Vector.Vector<T!>, predicate: T -> Bool) -> Bool!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/vector/all"
           }
         ],
         "sml": [
           {
-            "symbol": "List.all"
+            "symbol": "List.all",
+            "sig": "('a -> bool) -> 'a list -> bool",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/list.html#SIG:LIST.all:VAL"
           },
           {
-            "symbol": "Vector.all"
+            "symbol": "Vector.all",
+            "sig": "('a -> bool) -> 'a vector -> bool",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/vector.html#SIG:VECTOR.all:VAL"
           }
         ],
         "ocaml": [
@@ -2805,7 +3096,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.sortBy"
+            "symbol": "List.sortBy",
+            "sig": "(items: List<T>, compare: (T, T) -> Order) -> List<T>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/sortBy",
+            "desc": "Sorts a list in ascending order using a stable, bottom-up merge sort."
           }
         ],
         "ocaml": [
@@ -2859,10 +3154,17 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.zipWith"
+            "symbol": "List.zipWith",
+            "sig": "(left: List<T>, right: List<U>, combine: (T, U) -> V) -> List<V>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/zipWith",
+            "desc": "Combines corresponding elements of two lists with `combine`, stopping at the shorter list."
           },
           {
-            "symbol": "ListPair.map"
+            "symbol": "ListPair.map",
+            "sig": "(left: List<T>, right: List<U>, f: (T, U) -> V) -> Result<List<V>, Error>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list-pair/map"
           }
         ],
         "sml": [
@@ -2929,7 +3231,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.enumerate"
+            "symbol": "List.enumerate",
+            "sig": "(items: List<T>) -> List<(Int64, T)>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/enumerate",
+            "desc": "Pairs each element of `items` with its 0-based `Int64` index."
           }
         ],
         "rust": [
@@ -3046,7 +3352,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.chunks"
+            "symbol": "List.chunks",
+            "sig": "(items: List<T>, size: Int64) -> Result<List<List<T>>, Error>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/chunks",
+            "desc": "Splits `items` into contiguous chunks of at most `size` elements."
           }
         ],
         "haskell": [
@@ -3116,7 +3426,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.windows"
+            "symbol": "List.windows",
+            "sig": "(items: List<T>, size: Int64) -> Result<List<List<T>>, Error>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/windows",
+            "desc": "Produces all contiguous sliding windows of length `size` over `items`."
           }
         ],
         "rust": [
@@ -3171,7 +3485,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.transpose"
+            "symbol": "List.transpose",
+            "sig": "(rows: List<List<T>>) -> List<List<T>>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/transpose",
+            "desc": "Transposes rows and columns of a 2D list. Skips empty rows if rows have different lengths."
           }
         ],
         "haskell": [
@@ -3247,7 +3565,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.dedupBy"
+            "symbol": "List.dedupBy",
+            "sig": "(items: List<T>, equal: (T, T) -> Bool) -> List<T>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/dedupBy",
+            "desc": "Removes consecutive duplicate elements according to `equal`."
           }
         ],
         "rust": [
@@ -3294,7 +3616,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.count"
+            "symbol": "List.count",
+            "sig": "(items: List<T>, predicate: T -> Bool) -> Int64",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/count",
+            "desc": "Counts how many elements of `items` satisfy `predicate`."
           }
         ],
         "rust": [
@@ -3367,7 +3693,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.findIndex"
+            "symbol": "List.findIndex",
+            "sig": "(items: List<T>, predicate: T -> Bool) -> Option<Int64>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/findIndex",
+            "desc": "Returns the 0-based `Int64` index of the first element satisfying `predicate`, or `None`."
           }
         ],
         "ocaml": [
@@ -3407,7 +3737,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.scanLeft"
+            "symbol": "List.scanLeft",
+            "sig": "(items: List<T>, initial: U, f: (T, U) -> U) -> List<U>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/scanLeft",
+            "desc": "Produces all intermediate accumulator values of a left fold, starting with `initial`."
           }
         ],
         "haskell": [
@@ -3512,7 +3846,11 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.intersperse"
+            "symbol": "List.intersperse",
+            "sig": "(items: List<T>, separator: T) -> List<T>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/intersperse",
+            "desc": "Inserts `separator` between adjacent elements of `items`."
           }
         ],
         "haskell": [
@@ -3569,10 +3907,16 @@
       "langs": {
         "workman": [
           {
-            "symbol": "List.repeat"
+            "symbol": "List.repeat",
+            "sig": "(value: T, count: Int64) -> Result<List<T>, Error>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/repeat"
           },
           {
-            "symbol": "List.repeat32"
+            "symbol": "List.repeat32",
+            "sig": "(value: T, count: Int32) -> Result<List<T>, Error>",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/list/repeat32"
           }
         ],
         "haskell": [
@@ -3636,12 +3980,18 @@
       "langs": {
         "workman": [
           {
-            "symbol": "String.concatWith"
+            "symbol": "String.concatWith",
+            "sig": "(pieces: List<String>, separator: String) -> String",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/string/concatWith"
           }
         ],
         "sml": [
           {
-            "symbol": "String.concatWith"
+            "symbol": "String.concatWith",
+            "sig": "string -> string list -> string",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.concatWith:VAL"
           }
         ],
         "ocaml": [
@@ -3691,10 +4041,16 @@
       "langs": {
         "workman": [
           {
-            "symbol": "String.isPrefix"
+            "symbol": "String.isPrefix",
+            "sig": "(value: String, prefix: String) -> Result<Bool, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/string/isPrefix"
           },
           {
-            "symbol": "Text.isPrefix"
+            "symbol": "Text.isPrefix",
+            "sig": "(value: String, prefix: String) -> Result<Bool, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/text/isPrefix"
           }
         ],
         "sml": [
@@ -3749,10 +4105,16 @@
       "langs": {
         "workman": [
           {
-            "symbol": "String.isSuffix"
+            "symbol": "String.isSuffix",
+            "sig": "(value: String, suffix: String) -> Result<Bool!, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/string/isSuffix"
           },
           {
-            "symbol": "Text.isSuffix"
+            "symbol": "Text.isSuffix",
+            "sig": "(value: String, suffix: String) -> Result<Bool!, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/text/isSuffix"
           }
         ],
         "sml": [
@@ -3807,15 +4169,24 @@
       "langs": {
         "workman": [
           {
-            "symbol": "String.isSubstring"
+            "symbol": "String.isSubstring",
+            "sig": "(value: String, needle: String) -> Result<Bool, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/string/isSubstring"
           },
           {
-            "symbol": "Text.isSubstring"
+            "symbol": "Text.isSubstring",
+            "sig": "(value: String, needle: String) -> Result<Bool, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/text/isSubstring"
           }
         ],
         "sml": [
           {
-            "symbol": "String.isSubstring"
+            "symbol": "String.isSubstring",
+            "sig": "string -> string -> bool",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.isSubstring:VAL"
           }
         ],
         "haskell": [
@@ -3854,10 +4225,18 @@
       "langs": {
         "workman": [
           {
-            "symbol": "String.split"
+            "symbol": "String.split",
+            "sig": "(value: String, separator: String) -> Result<List<String!>!, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/string/split",
+            "desc": "Splits `value` on every non-overlapping occurrence of `separator`."
           },
           {
-            "symbol": "Text.split"
+            "symbol": "Text.split",
+            "sig": "(value: String, separator: String) -> Result<List<String!>!, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/text/split",
+            "desc": "Splits `value` on every non-overlapping occurrence of `separator`."
           }
         ],
         "rust": [
@@ -3896,10 +4275,18 @@
       "langs": {
         "workman": [
           {
-            "symbol": "String.lines"
+            "symbol": "String.lines",
+            "sig": "(value: String) -> Result<List<String!>!, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/string/lines",
+            "desc": "Splits `value` into lines on `\\n` (stripping a preceding `\\r` if present)."
           },
           {
-            "symbol": "Text.lines"
+            "symbol": "Text.lines",
+            "sig": "(value: String) -> Result<List<String!>!, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/text/lines",
+            "desc": "Splits `value` into lines on `\\n` (stripping a preceding `\\r` if present)."
           }
         ],
         "haskell": [
@@ -3929,10 +4316,18 @@
       "langs": {
         "workman": [
           {
-            "symbol": "String.trimSpace"
+            "symbol": "String.trimSpace",
+            "sig": "(value: String) -> Result<String!, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/string/trimSpace",
+            "desc": "Removes leading and trailing ASCII whitespace."
           },
           {
-            "symbol": "Text.trimSpace"
+            "symbol": "Text.trimSpace",
+            "sig": "(value: String) -> Result<String!, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/text/trimSpace",
+            "desc": "Removes leading and trailing ASCII whitespace (`\" \"`, `\\t`, `\\n`, `\\r`, `\\v`, `\\f`)."
           }
         ],
         "ocaml": [
@@ -3976,10 +4371,18 @@
       "langs": {
         "workman": [
           {
-            "symbol": "String.replace"
+            "symbol": "String.replace",
+            "sig": "(value: String, needle: String, replacement: String) -> Result<String!, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/string/replace",
+            "desc": "Replaces all non-overlapping occurrences of `needle` in `value` with `replacement`."
           },
           {
-            "symbol": "Text.replace"
+            "symbol": "Text.replace",
+            "sig": "(value: String, needle: String, replacement: String) -> Result<String!, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/text/replace",
+            "desc": "Replaces all non-overlapping occurrences of `needle` in `value` with `replacement`."
           }
         ],
         "rust": [
@@ -4018,21 +4421,36 @@
       "langs": {
         "workman": [
           {
-            "symbol": "String.size"
+            "symbol": "String.size",
+            "sig": "(value: String) -> Result<Int64, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/string/size"
           },
           {
-            "symbol": "String.size32"
+            "symbol": "String.size32",
+            "sig": "(value: String) -> Result<Int32, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/string/size32"
           },
           {
-            "symbol": "Text.size"
+            "symbol": "Text.size",
+            "sig": "(value: String) -> Result<Int64, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/text/size"
           },
           {
-            "symbol": "Text.size32"
+            "symbol": "Text.size32",
+            "sig": "(value: String) -> Result<Int32, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/text/size32"
           }
         ],
         "sml": [
           {
-            "symbol": "String.size"
+            "symbol": "String.size",
+            "sig": "string -> int",
+            "lib": "Basis",
+            "doc": "https://smlfamily.github.io/Basis/string.html#SIG:STRING.size:VAL"
           }
         ],
         "ocaml": [
@@ -4071,10 +4489,18 @@
       "langs": {
         "workman": [
           {
-            "symbol": "String.stripPrefix"
+            "symbol": "String.stripPrefix",
+            "sig": "(value: String, prefix: String) -> Result<Option<String!>, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/string/stripPrefix",
+            "desc": "Removes `prefix` from the start of `value`, returning `Some(rest)` if it matched or `None`."
           },
           {
-            "symbol": "Text.stripPrefix"
+            "symbol": "Text.stripPrefix",
+            "sig": "(value: String, prefix: String) -> Result<Option<String!>, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/text/stripPrefix",
+            "desc": "Removes `prefix` from the start of `value`, returning `Some(rest)` if it matched or `None`."
           }
         ],
         "haskell": [
@@ -4104,10 +4530,18 @@
       "langs": {
         "workman": [
           {
-            "symbol": "String.stripSuffix"
+            "symbol": "String.stripSuffix",
+            "sig": "(value: String, suffix: String) -> Result<Option<String!>, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/string/stripSuffix",
+            "desc": "Removes `suffix` from the end of `value`, returning `Some(rest)` if it matched or `None`."
           },
           {
-            "symbol": "Text.stripSuffix"
+            "symbol": "Text.stripSuffix",
+            "sig": "(value: String, suffix: String) -> Result<Option<String!>, Error>!",
+            "lib": "std",
+            "doc": "https://workman.petplay.fi/#/api/text/stripSuffix",
+            "desc": "Removes `suffix` from the end of `value`, returning `Some(rest)` if it matched or `None`."
           }
         ],
         "rust": [
