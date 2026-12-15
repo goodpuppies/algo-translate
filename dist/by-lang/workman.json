@@ -1,0 +1,3586 @@
+{
+  "target": "workman",
+  "generatedAt": "2026-12-15T10:11:05.429Z",
+  "conceptCount": 68,
+  "bySymbol": {
+    "Map.has": {
+      "conceptId": "map.has",
+      "summary": "Test whether a key is present in a map",
+      "aliases": [
+        "contains",
+        "contains_key",
+        "has_key",
+        "mem",
+        "member"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "Map.S.mem"
+        ],
+        "haskell": [
+          "member"
+        ],
+        "rust": [
+          "BTreeMap::contains_key"
+        ],
+        "js": [
+          "Map.prototype.has"
+        ],
+        "gleam": [
+          "dict.has_key"
+        ],
+        "grain": [
+          "Map.contains"
+        ]
+      }
+    },
+    "Map.set": {
+      "conceptId": "map.set",
+      "summary": "Insert or overwrite a key-value entry in a map",
+      "aliases": [
+        "add",
+        "insert"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "Map.S.add"
+        ],
+        "haskell": [
+          "insert"
+        ],
+        "rust": [
+          "BTreeMap::insert"
+        ],
+        "js": [
+          "Map.prototype.set"
+        ],
+        "gleam": [
+          "dict.insert"
+        ],
+        "grain": [
+          "Map.set"
+        ]
+      }
+    },
+    "Map.remove": {
+      "conceptId": "map.remove",
+      "summary": "Remove a key from a map",
+      "aliases": [
+        "delete"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "Map.S.remove"
+        ],
+        "haskell": [
+          "delete"
+        ],
+        "rust": [
+          "BTreeMap::remove"
+        ],
+        "js": [
+          "Map.prototype.delete"
+        ],
+        "gleam": [
+          "dict.delete"
+        ],
+        "grain": [
+          "Map.remove"
+        ]
+      }
+    },
+    "Map.update": {
+      "conceptId": "map.update",
+      "summary": "Insert, modify, or delete a key's value via Option -> Option",
+      "aliases": [
+        "alter",
+        "upsert"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "Map.S.update"
+        ],
+        "haskell": [
+          "alter"
+        ],
+        "gleam": [
+          "dict.upsert"
+        ],
+        "grain": [
+          "Map.update"
+        ]
+      }
+    },
+    "Map.union": {
+      "conceptId": "map.union",
+      "summary": "Merge two maps together",
+      "aliases": [
+        "merge"
+      ],
+      "equivalents": {
+        "haskell": [
+          "union"
+        ],
+        "gleam": [
+          "dict.merge"
+        ]
+      }
+    },
+    "Set.has": {
+      "conceptId": "set.has",
+      "summary": "Test whether an element is a member of a set",
+      "aliases": [
+        "contains",
+        "mem",
+        "member"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "Set.S.mem"
+        ],
+        "haskell": [
+          "member"
+        ],
+        "rust": [
+          "BTreeSet::contains"
+        ],
+        "js": [
+          "Set.prototype.has"
+        ],
+        "gleam": [
+          "set.contains"
+        ],
+        "grain": [
+          "Set.contains"
+        ]
+      }
+    },
+    "Set.add": {
+      "conceptId": "set.add",
+      "summary": "Insert an element into a set",
+      "aliases": [
+        "insert"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "Set.S.add"
+        ],
+        "haskell": [
+          "insert"
+        ],
+        "rust": [
+          "BTreeSet::insert"
+        ],
+        "js": [
+          "Set.prototype.add"
+        ],
+        "python": [
+          "set.add"
+        ],
+        "gleam": [
+          "set.insert"
+        ]
+      }
+    },
+    "Set.diff": {
+      "conceptId": "set.diff",
+      "summary": "Return elements in the first set that are not in the second",
+      "aliases": [
+        "difference"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "Set.S.diff"
+        ],
+        "haskell": [
+          "difference"
+        ],
+        "rust": [
+          "BTreeSet::difference"
+        ],
+        "python": [
+          "set.difference"
+        ],
+        "gleam": [
+          "set.difference"
+        ]
+      }
+    },
+    "Set.intersect": {
+      "conceptId": "set.intersect",
+      "summary": "Return elements present in both sets",
+      "aliases": [
+        "inter",
+        "intersection"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "Set.S.inter"
+        ],
+        "haskell": [
+          "intersection"
+        ],
+        "rust": [
+          "BTreeSet::intersection"
+        ],
+        "python": [
+          "set.intersection"
+        ],
+        "gleam": [
+          "set.intersection"
+        ]
+      }
+    },
+    "Int32.fromString": {
+      "conceptId": "int.parse",
+      "summary": "Parse an integer from a decimal string",
+      "aliases": [
+        "int",
+        "int_of_string_opt",
+        "parse",
+        "parseInt"
+      ],
+      "equivalents": {
+        "sml": [
+          "Int.fromString"
+        ],
+        "ocaml": [
+          "int_of_string_opt"
+        ],
+        "rust": [
+          "str::parse"
+        ],
+        "js": [
+          "parseInt"
+        ],
+        "python": [
+          "int"
+        ],
+        "gleam": [
+          "int.parse"
+        ]
+      }
+    },
+    "Int64.fromString": {
+      "conceptId": "int.parse",
+      "summary": "Parse an integer from a decimal string",
+      "aliases": [
+        "int",
+        "int_of_string_opt",
+        "parse",
+        "parseInt"
+      ],
+      "equivalents": {
+        "sml": [
+          "Int.fromString"
+        ],
+        "ocaml": [
+          "int_of_string_opt"
+        ],
+        "rust": [
+          "str::parse"
+        ],
+        "js": [
+          "parseInt"
+        ],
+        "python": [
+          "int"
+        ],
+        "gleam": [
+          "int.parse"
+        ]
+      }
+    },
+    "Int32.gcd": {
+      "conceptId": "int.gcd",
+      "summary": "Compute the greatest common divisor of two integers",
+      "aliases": [],
+      "equivalents": {
+        "haskell": [
+          "gcd"
+        ],
+        "python": [
+          "math.gcd"
+        ],
+        "cpp": [
+          "std::gcd"
+        ]
+      }
+    },
+    "Int64.gcd": {
+      "conceptId": "int.gcd",
+      "summary": "Compute the greatest common divisor of two integers",
+      "aliases": [],
+      "equivalents": {
+        "haskell": [
+          "gcd"
+        ],
+        "python": [
+          "math.gcd"
+        ],
+        "cpp": [
+          "std::gcd"
+        ]
+      }
+    },
+    "Int32.lcm": {
+      "conceptId": "int.lcm",
+      "summary": "Compute the least common multiple of two integers",
+      "aliases": [],
+      "equivalents": {
+        "haskell": [
+          "lcm"
+        ],
+        "python": [
+          "math.lcm"
+        ],
+        "cpp": [
+          "std::lcm"
+        ]
+      }
+    },
+    "Int64.lcm": {
+      "conceptId": "int.lcm",
+      "summary": "Compute the least common multiple of two integers",
+      "aliases": [],
+      "equivalents": {
+        "haskell": [
+          "lcm"
+        ],
+        "python": [
+          "math.lcm"
+        ],
+        "cpp": [
+          "std::lcm"
+        ]
+      }
+    },
+    "Int32.clamp": {
+      "conceptId": "int.clamp",
+      "summary": "Clamp a number to an inclusive [low, high] range",
+      "aliases": [],
+      "equivalents": {
+        "rust": [
+          "Ord::clamp"
+        ],
+        "cpp": [
+          "std::clamp"
+        ],
+        "gleam": [
+          "int.clamp"
+        ]
+      }
+    },
+    "Int64.clamp": {
+      "conceptId": "int.clamp",
+      "summary": "Clamp a number to an inclusive [low, high] range",
+      "aliases": [],
+      "equivalents": {
+        "rust": [
+          "Ord::clamp"
+        ],
+        "cpp": [
+          "std::clamp"
+        ],
+        "gleam": [
+          "int.clamp"
+        ]
+      }
+    },
+    "Int32.range": {
+      "conceptId": "int.range",
+      "summary": "Generate an ascending range of integers",
+      "aliases": [
+        "iota",
+        "until"
+      ],
+      "equivalents": {
+        "python": [
+          "range"
+        ],
+        "gleam": [
+          "list.range"
+        ],
+        "cpp": [
+          "std::iota"
+        ],
+        "clojure": [
+          "range"
+        ],
+        "d": [
+          "iota"
+        ],
+        "haskell": [
+          "range"
+        ],
+        "js": [
+          "range"
+        ],
+        "julia": [
+          "range"
+        ],
+        "racket": [
+          "range"
+        ],
+        "scala": [
+          "until"
+        ]
+      }
+    },
+    "Int64.range": {
+      "conceptId": "int.range",
+      "summary": "Generate an ascending range of integers",
+      "aliases": [
+        "iota",
+        "until"
+      ],
+      "equivalents": {
+        "python": [
+          "range"
+        ],
+        "gleam": [
+          "list.range"
+        ],
+        "cpp": [
+          "std::iota"
+        ],
+        "clojure": [
+          "range"
+        ],
+        "d": [
+          "iota"
+        ],
+        "haskell": [
+          "range"
+        ],
+        "js": [
+          "range"
+        ],
+        "julia": [
+          "range"
+        ],
+        "racket": [
+          "range"
+        ],
+        "scala": [
+          "until"
+        ]
+      }
+    },
+    "Option.getOr": {
+      "conceptId": "opt.get_or",
+      "summary": "Extract the value from Some or return a fallback",
+      "aliases": [
+        "defaultValue",
+        "fromMaybe",
+        "getOpt",
+        "unwrap",
+        "unwrap_or",
+        "unwrapWithDefault",
+        "value"
+      ],
+      "equivalents": {
+        "sml": [
+          "Option.getOpt"
+        ],
+        "ocaml": [
+          "Option.value"
+        ],
+        "haskell": [
+          "fromMaybe"
+        ],
+        "rust": [
+          "Option::unwrap_or"
+        ],
+        "gleam": [
+          "option.unwrap"
+        ],
+        "grain": [
+          "Option.unwrapWithDefault"
+        ],
+        "fsharp": [
+          "Option.defaultValue"
+        ]
+      }
+    },
+    "Option.andThen": {
+      "conceptId": "opt.and_then",
+      "summary": "Chain an Option-returning function on a Some value",
+      "aliases": [
+        "and_then",
+        "bind",
+        "flatMap",
+        "then"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "Option.bind"
+        ],
+        "rust": [
+          "Option::and_then"
+        ],
+        "gleam": [
+          "option.then"
+        ],
+        "grain": [
+          "Option.flatMap"
+        ],
+        "fsharp": [
+          "Option.bind"
+        ]
+      }
+    },
+    "Option.join": {
+      "conceptId": "opt.join",
+      "summary": "Flatten a nested Option<Option<A>> into Option<A>",
+      "aliases": [
+        "flatten"
+      ],
+      "equivalents": {
+        "sml": [
+          "Option.join"
+        ],
+        "ocaml": [
+          "Option.join"
+        ],
+        "rust": [
+          "Option::flatten"
+        ],
+        "gleam": [
+          "option.flatten"
+        ],
+        "grain": [
+          "Option.flatten"
+        ]
+      }
+    },
+    "Result.getOr": {
+      "conceptId": "res.get_or",
+      "summary": "Extract the Ok value or return a fallback",
+      "aliases": [
+        "defaultValue",
+        "unwrap",
+        "unwrap_or",
+        "unwrapWithDefault",
+        "value"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "Result.value"
+        ],
+        "rust": [
+          "Result::unwrap_or"
+        ],
+        "gleam": [
+          "result.unwrap"
+        ],
+        "grain": [
+          "Result.unwrapWithDefault"
+        ],
+        "fsharp": [
+          "Result.defaultValue"
+        ]
+      }
+    },
+    "Result.andThen": {
+      "conceptId": "res.and_then",
+      "summary": "Chain a Result-returning function on an Ok value",
+      "aliases": [
+        "and_then",
+        "bind",
+        "flatMap",
+        "try"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "Result.bind"
+        ],
+        "rust": [
+          "Result::and_then"
+        ],
+        "gleam": [
+          "result.try"
+        ],
+        "grain": [
+          "Result.flatMap"
+        ],
+        "fsharp": [
+          "Result.bind"
+        ]
+      }
+    },
+    "Queue.push": {
+      "conceptId": "queue.push",
+      "summary": "Enqueue an element at the back of a FIFO queue",
+      "aliases": [
+        "add",
+        "append",
+        "push_back"
+      ],
+      "equivalents": {
+        "rust": [
+          "VecDeque::push_back"
+        ],
+        "python": [
+          "collections.deque.append"
+        ],
+        "grain": [
+          "Queue.push"
+        ],
+        "ocaml": [
+          "Queue.add",
+          "Queue.push"
+        ]
+      }
+    },
+    "Queue.pop": {
+      "conceptId": "queue.pop",
+      "summary": "Dequeue the front element from a FIFO queue",
+      "aliases": [
+        "pop_front",
+        "popleft",
+        "shift"
+      ],
+      "equivalents": {
+        "rust": [
+          "VecDeque::pop_front"
+        ],
+        "python": [
+          "collections.deque.popleft"
+        ],
+        "js": [
+          "Array.prototype.shift"
+        ],
+        "grain": [
+          "Queue.pop"
+        ]
+      }
+    },
+    "Heap.push": {
+      "conceptId": "heap.push",
+      "summary": "Insert an element into a priority queue / heap",
+      "aliases": [
+        "heappush"
+      ],
+      "equivalents": {
+        "rust": [
+          "BinaryHeap::push"
+        ],
+        "python": [
+          "heapq.heappush"
+        ],
+        "grain": [
+          "PriorityQueue.push"
+        ]
+      }
+    },
+    "Heap.pop": {
+      "conceptId": "heap.pop",
+      "summary": "Remove and return the highest-priority element from a heap",
+      "aliases": [
+        "heappop"
+      ],
+      "equivalents": {
+        "rust": [
+          "BinaryHeap::pop"
+        ],
+        "python": [
+          "heapq.heappop"
+        ],
+        "grain": [
+          "PriorityQueue.pop"
+        ]
+      }
+    },
+    "Heap.peek": {
+      "conceptId": "heap.peek",
+      "summary": "Inspect the minimum/top element of a heap without removing it",
+      "aliases": [],
+      "equivalents": {
+        "rust": [
+          "BinaryHeap::peek"
+        ],
+        "grain": [
+          "PriorityQueue.peek"
+        ]
+      }
+    },
+    "List.map": {
+      "conceptId": "seq.map",
+      "summary": "Transform every element of a sequence with a function",
+      "aliases": [
+        "transform"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.map",
+          "Vector.map"
+        ],
+        "ocaml": [
+          "List.map"
+        ],
+        "haskell": [
+          "map"
+        ],
+        "rust": [
+          "Iterator::map"
+        ],
+        "js": [
+          "Array.prototype.map"
+        ],
+        "python": [
+          "map"
+        ],
+        "gleam": [
+          "list.map"
+        ],
+        "grain": [
+          "List.map"
+        ],
+        "fsharp": [
+          "List.map"
+        ],
+        "cpp": [
+          "std::transform"
+        ],
+        "clojure": [
+          "map"
+        ],
+        "common_lisp": [
+          "map"
+        ],
+        "d": [
+          "map"
+        ],
+        "elixir": [
+          "map"
+        ],
+        "java": [
+          "map"
+        ],
+        "julia": [
+          "map"
+        ],
+        "kotlin": [
+          "map"
+        ],
+        "racket": [
+          "map"
+        ],
+        "ruby": [
+          "map"
+        ],
+        "scala": [
+          "map"
+        ]
+      }
+    },
+    "Vector.map": {
+      "conceptId": "seq.map",
+      "summary": "Transform every element of a sequence with a function",
+      "aliases": [
+        "transform"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.map",
+          "Vector.map"
+        ],
+        "ocaml": [
+          "List.map"
+        ],
+        "haskell": [
+          "map"
+        ],
+        "rust": [
+          "Iterator::map"
+        ],
+        "js": [
+          "Array.prototype.map"
+        ],
+        "python": [
+          "map"
+        ],
+        "gleam": [
+          "list.map"
+        ],
+        "grain": [
+          "List.map"
+        ],
+        "fsharp": [
+          "List.map"
+        ],
+        "cpp": [
+          "std::transform"
+        ],
+        "clojure": [
+          "map"
+        ],
+        "common_lisp": [
+          "map"
+        ],
+        "d": [
+          "map"
+        ],
+        "elixir": [
+          "map"
+        ],
+        "java": [
+          "map"
+        ],
+        "julia": [
+          "map"
+        ],
+        "kotlin": [
+          "map"
+        ],
+        "racket": [
+          "map"
+        ],
+        "ruby": [
+          "map"
+        ],
+        "scala": [
+          "map"
+        ]
+      }
+    },
+    "List.filter": {
+      "conceptId": "seq.filter",
+      "summary": "Keep only elements satisfying a predicate",
+      "aliases": [
+        "copy_if",
+        "Where"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.filter"
+        ],
+        "ocaml": [
+          "List.filter"
+        ],
+        "haskell": [
+          "filter"
+        ],
+        "rust": [
+          "Iterator::filter"
+        ],
+        "js": [
+          "Array.prototype.filter"
+        ],
+        "python": [
+          "filter"
+        ],
+        "gleam": [
+          "list.filter"
+        ],
+        "grain": [
+          "List.filter"
+        ],
+        "fsharp": [
+          "List.filter"
+        ],
+        "cpp": [
+          "std::copy_if",
+          "filter"
+        ],
+        "csharp": [
+          "Where"
+        ],
+        "clojure": [
+          "filter"
+        ],
+        "d": [
+          "filter"
+        ],
+        "elixir": [
+          "filter"
+        ],
+        "java": [
+          "filter"
+        ],
+        "julia": [
+          "filter"
+        ],
+        "kotlin": [
+          "filter"
+        ],
+        "racket": [
+          "filter"
+        ],
+        "ruby": [
+          "filter"
+        ],
+        "scala": [
+          "filter"
+        ]
+      }
+    },
+    "List.filterMap": {
+      "conceptId": "seq.filter_map",
+      "summary": "Map each element to an Option and keep only the Some results",
+      "aliases": [
+        "choose",
+        "collect",
+        "compactMap",
+        "filter_map",
+        "mapMaybe",
+        "mapNotNull",
+        "mapPartial"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.mapPartial"
+        ],
+        "ocaml": [
+          "List.filter_map"
+        ],
+        "haskell": [
+          "mapMaybe"
+        ],
+        "rust": [
+          "Iterator::filter_map"
+        ],
+        "gleam": [
+          "list.filter_map"
+        ],
+        "grain": [
+          "List.filterMap"
+        ],
+        "fsharp": [
+          "List.choose"
+        ],
+        "swift": [
+          "Sequence.compactMap"
+        ],
+        "kotlin": [
+          "Iterable.mapNotNull"
+        ],
+        "scala": [
+          "Iterable.collect"
+        ]
+      }
+    },
+    "Primitive.filterMap": {
+      "conceptId": "seq.filter_map",
+      "summary": "Map each element to an Option and keep only the Some results",
+      "aliases": [
+        "choose",
+        "collect",
+        "compactMap",
+        "filter_map",
+        "mapMaybe",
+        "mapNotNull",
+        "mapPartial"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.mapPartial"
+        ],
+        "ocaml": [
+          "List.filter_map"
+        ],
+        "haskell": [
+          "mapMaybe"
+        ],
+        "rust": [
+          "Iterator::filter_map"
+        ],
+        "gleam": [
+          "list.filter_map"
+        ],
+        "grain": [
+          "List.filterMap"
+        ],
+        "fsharp": [
+          "List.choose"
+        ],
+        "swift": [
+          "Sequence.compactMap"
+        ],
+        "kotlin": [
+          "Iterable.mapNotNull"
+        ],
+        "scala": [
+          "Iterable.collect"
+        ]
+      }
+    },
+    "List.concatMap": {
+      "conceptId": "seq.flat_map",
+      "summary": "Map each element to a sequence and flatten the results",
+      "aliases": [
+        "collect",
+        "concat",
+        "concat_map",
+        "flat_map",
+        "flatMap"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.concat"
+        ],
+        "ocaml": [
+          "List.concat_map"
+        ],
+        "haskell": [
+          "concatMap"
+        ],
+        "rust": [
+          "Iterator::flat_map"
+        ],
+        "js": [
+          "Array.prototype.flatMap"
+        ],
+        "gleam": [
+          "list.flat_map"
+        ],
+        "grain": [
+          "List.flatMap"
+        ],
+        "fsharp": [
+          "List.collect"
+        ],
+        "scala": [
+          "Iterable.flatMap"
+        ],
+        "kotlin": [
+          "Iterable.flatMap"
+        ]
+      }
+    },
+    "Primitive.concatMap": {
+      "conceptId": "seq.flat_map",
+      "summary": "Map each element to a sequence and flatten the results",
+      "aliases": [
+        "collect",
+        "concat",
+        "concat_map",
+        "flat_map",
+        "flatMap"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.concat"
+        ],
+        "ocaml": [
+          "List.concat_map"
+        ],
+        "haskell": [
+          "concatMap"
+        ],
+        "rust": [
+          "Iterator::flat_map"
+        ],
+        "js": [
+          "Array.prototype.flatMap"
+        ],
+        "gleam": [
+          "list.flat_map"
+        ],
+        "grain": [
+          "List.flatMap"
+        ],
+        "fsharp": [
+          "List.collect"
+        ],
+        "scala": [
+          "Iterable.flatMap"
+        ],
+        "kotlin": [
+          "Iterable.flatMap"
+        ]
+      }
+    },
+    "List.foldLeft": {
+      "conceptId": "seq.fold_left",
+      "summary": "Reduce a sequence from left to right with an accumulator",
+      "aliases": [
+        "accumulate",
+        "Aggregate",
+        "fold",
+        "fold_left",
+        "fold_left_first",
+        "fold_right",
+        "fold_right_last",
+        "foldl",
+        "foldl'",
+        "inject",
+        "reduce"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.foldl",
+          "Vector.foldl"
+        ],
+        "ocaml": [
+          "List.fold_left"
+        ],
+        "haskell": [
+          "foldl",
+          "foldl'"
+        ],
+        "rust": [
+          "Iterator::fold"
+        ],
+        "js": [
+          "Array.prototype.reduce"
+        ],
+        "python": [
+          "functools.reduce"
+        ],
+        "gleam": [
+          "list.fold"
+        ],
+        "grain": [
+          "List.reduce"
+        ],
+        "fsharp": [
+          "List.fold"
+        ],
+        "csharp": [
+          "Aggregate"
+        ],
+        "cpp": [
+          "accumulate",
+          "fold_left",
+          "fold_left_first",
+          "fold_right",
+          "fold_right_last",
+          "reduce"
+        ],
+        "clojure": [
+          "reduce"
+        ],
+        "common_lisp": [
+          "reduce"
+        ],
+        "d": [
+          "reduce",
+          "fold"
+        ],
+        "elixir": [
+          "reduce"
+        ],
+        "java": [
+          "reduce"
+        ],
+        "julia": [
+          "reduce"
+        ],
+        "kotlin": [
+          "reduce",
+          "fold"
+        ],
+        "racket": [
+          "foldl"
+        ],
+        "ruby": [
+          "reduce",
+          "inject"
+        ],
+        "scala": [
+          "fold",
+          "reduce"
+        ]
+      }
+    },
+    "Vector.foldLeft": {
+      "conceptId": "seq.fold_left",
+      "summary": "Reduce a sequence from left to right with an accumulator",
+      "aliases": [
+        "accumulate",
+        "Aggregate",
+        "fold",
+        "fold_left",
+        "fold_left_first",
+        "fold_right",
+        "fold_right_last",
+        "foldl",
+        "foldl'",
+        "inject",
+        "reduce"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.foldl",
+          "Vector.foldl"
+        ],
+        "ocaml": [
+          "List.fold_left"
+        ],
+        "haskell": [
+          "foldl",
+          "foldl'"
+        ],
+        "rust": [
+          "Iterator::fold"
+        ],
+        "js": [
+          "Array.prototype.reduce"
+        ],
+        "python": [
+          "functools.reduce"
+        ],
+        "gleam": [
+          "list.fold"
+        ],
+        "grain": [
+          "List.reduce"
+        ],
+        "fsharp": [
+          "List.fold"
+        ],
+        "csharp": [
+          "Aggregate"
+        ],
+        "cpp": [
+          "accumulate",
+          "fold_left",
+          "fold_left_first",
+          "fold_right",
+          "fold_right_last",
+          "reduce"
+        ],
+        "clojure": [
+          "reduce"
+        ],
+        "common_lisp": [
+          "reduce"
+        ],
+        "d": [
+          "reduce",
+          "fold"
+        ],
+        "elixir": [
+          "reduce"
+        ],
+        "java": [
+          "reduce"
+        ],
+        "julia": [
+          "reduce"
+        ],
+        "kotlin": [
+          "reduce",
+          "fold"
+        ],
+        "racket": [
+          "foldl"
+        ],
+        "ruby": [
+          "reduce",
+          "inject"
+        ],
+        "scala": [
+          "fold",
+          "reduce"
+        ]
+      }
+    },
+    "List.foldRight": {
+      "conceptId": "seq.fold_right",
+      "summary": "Reduce a sequence from right to left with an accumulator",
+      "aliases": [
+        "fold_right",
+        "foldBack",
+        "foldr",
+        "reduceRight",
+        "rfold"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.foldr",
+          "Vector.foldr"
+        ],
+        "ocaml": [
+          "List.fold_right"
+        ],
+        "haskell": [
+          "foldr"
+        ],
+        "rust": [
+          "DoubleEndedIterator::rfold"
+        ],
+        "js": [
+          "Array.prototype.reduceRight"
+        ],
+        "gleam": [
+          "list.fold_right"
+        ],
+        "grain": [
+          "List.reduceRight"
+        ],
+        "fsharp": [
+          "List.foldBack"
+        ]
+      }
+    },
+    "Vector.foldRight": {
+      "conceptId": "seq.fold_right",
+      "summary": "Reduce a sequence from right to left with an accumulator",
+      "aliases": [
+        "fold_right",
+        "foldBack",
+        "foldr",
+        "reduceRight",
+        "rfold"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.foldr",
+          "Vector.foldr"
+        ],
+        "ocaml": [
+          "List.fold_right"
+        ],
+        "haskell": [
+          "foldr"
+        ],
+        "rust": [
+          "DoubleEndedIterator::rfold"
+        ],
+        "js": [
+          "Array.prototype.reduceRight"
+        ],
+        "gleam": [
+          "list.fold_right"
+        ],
+        "grain": [
+          "List.reduceRight"
+        ],
+        "fsharp": [
+          "List.foldBack"
+        ]
+      }
+    },
+    "List.forEach": {
+      "conceptId": "seq.for_each",
+      "summary": "Apply a side-effecting function to every element",
+      "aliases": [
+        "app",
+        "each",
+        "for_each",
+        "iter",
+        "mapM_"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.app",
+          "Vector.app"
+        ],
+        "ocaml": [
+          "List.iter"
+        ],
+        "haskell": [
+          "mapM_"
+        ],
+        "rust": [
+          "Iterator::for_each"
+        ],
+        "js": [
+          "Array.prototype.forEach"
+        ],
+        "gleam": [
+          "list.each"
+        ],
+        "grain": [
+          "List.forEach"
+        ],
+        "fsharp": [
+          "List.iter"
+        ]
+      }
+    },
+    "Vector.forEach": {
+      "conceptId": "seq.for_each",
+      "summary": "Apply a side-effecting function to every element",
+      "aliases": [
+        "app",
+        "each",
+        "for_each",
+        "iter",
+        "mapM_"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.app",
+          "Vector.app"
+        ],
+        "ocaml": [
+          "List.iter"
+        ],
+        "haskell": [
+          "mapM_"
+        ],
+        "rust": [
+          "Iterator::for_each"
+        ],
+        "js": [
+          "Array.prototype.forEach"
+        ],
+        "gleam": [
+          "list.each"
+        ],
+        "grain": [
+          "List.forEach"
+        ],
+        "fsharp": [
+          "List.iter"
+        ]
+      }
+    },
+    "List.isEmpty": {
+      "conceptId": "seq.is_empty",
+      "summary": "Test whether a sequence has no elements",
+      "aliases": [
+        "is_empty",
+        "null"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.null"
+        ],
+        "ocaml": [
+          "List.is_empty"
+        ],
+        "haskell": [
+          "null"
+        ],
+        "rust": [
+          "Vec::is_empty"
+        ],
+        "gleam": [
+          "list.is_empty"
+        ],
+        "grain": [
+          "List.isEmpty"
+        ],
+        "fsharp": [
+          "List.isEmpty"
+        ]
+      }
+    },
+    "List.head": {
+      "conceptId": "seq.head",
+      "summary": "Return the first element of a sequence",
+      "aliases": [
+        "first",
+        "hd"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.hd"
+        ],
+        "ocaml": [
+          "List.hd"
+        ],
+        "haskell": [
+          "head"
+        ],
+        "rust": [
+          "slice::first"
+        ],
+        "gleam": [
+          "list.first"
+        ],
+        "grain": [
+          "List.head"
+        ],
+        "fsharp": [
+          "List.head"
+        ]
+      }
+    },
+    "List.tail": {
+      "conceptId": "seq.tail",
+      "summary": "Return all elements after the first",
+      "aliases": [
+        "rest",
+        "tl"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.tl"
+        ],
+        "ocaml": [
+          "List.tl"
+        ],
+        "haskell": [
+          "tail"
+        ],
+        "gleam": [
+          "list.rest"
+        ],
+        "grain": [
+          "List.tail"
+        ],
+        "fsharp": [
+          "List.tail"
+        ]
+      }
+    },
+    "List.reverse": {
+      "conceptId": "seq.reverse",
+      "summary": "Reverse the order of elements in a sequence",
+      "aliases": [
+        "rev",
+        "reversed"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.rev"
+        ],
+        "ocaml": [
+          "List.rev"
+        ],
+        "haskell": [
+          "reverse"
+        ],
+        "rust": [
+          "Iterator::rev"
+        ],
+        "js": [
+          "Array.prototype.reverse"
+        ],
+        "python": [
+          "reversed",
+          "reverse"
+        ],
+        "gleam": [
+          "list.reverse"
+        ],
+        "grain": [
+          "List.reverse"
+        ],
+        "csharp": [
+          "Reverse"
+        ],
+        "cpp": [
+          "reverse"
+        ],
+        "julia": [
+          "reverse"
+        ]
+      }
+    },
+    "List.concat": {
+      "conceptId": "seq.concat",
+      "summary": "Flatten a sequence of sequences into one sequence",
+      "aliases": [
+        "filter",
+        "flat",
+        "flatten",
+        "from_iterable",
+        "join",
+        "joinTo",
+        "mkString"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.concat",
+          "Vector.concat"
+        ],
+        "ocaml": [
+          "List.concat",
+          "List.flatten"
+        ],
+        "haskell": [
+          "concat"
+        ],
+        "rust": [
+          "Iterator::flatten",
+          "join",
+          "concat"
+        ],
+        "js": [
+          "Array.prototype.flat",
+          "join"
+        ],
+        "python": [
+          "itertools.chain.from_iterable",
+          "join"
+        ],
+        "gleam": [
+          "list.flatten"
+        ],
+        "grain": [
+          "List.flatten"
+        ],
+        "erlang": [
+          "filter"
+        ],
+        "csharp": [
+          "join"
+        ],
+        "cpp": [
+          "join"
+        ],
+        "clojure": [
+          "join"
+        ],
+        "d": [
+          "join"
+        ],
+        "julia": [
+          "join"
+        ],
+        "kotlin": [
+          "joinTo"
+        ],
+        "racket": [
+          "join"
+        ],
+        "ruby": [
+          "join"
+        ],
+        "scala": [
+          "flatten",
+          "mkString"
+        ]
+      }
+    },
+    "Vector.concat": {
+      "conceptId": "seq.concat",
+      "summary": "Flatten a sequence of sequences into one sequence",
+      "aliases": [
+        "filter",
+        "flat",
+        "flatten",
+        "from_iterable",
+        "join",
+        "joinTo",
+        "mkString"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.concat",
+          "Vector.concat"
+        ],
+        "ocaml": [
+          "List.concat",
+          "List.flatten"
+        ],
+        "haskell": [
+          "concat"
+        ],
+        "rust": [
+          "Iterator::flatten",
+          "join",
+          "concat"
+        ],
+        "js": [
+          "Array.prototype.flat",
+          "join"
+        ],
+        "python": [
+          "itertools.chain.from_iterable",
+          "join"
+        ],
+        "gleam": [
+          "list.flatten"
+        ],
+        "grain": [
+          "List.flatten"
+        ],
+        "erlang": [
+          "filter"
+        ],
+        "csharp": [
+          "join"
+        ],
+        "cpp": [
+          "join"
+        ],
+        "clojure": [
+          "join"
+        ],
+        "d": [
+          "join"
+        ],
+        "julia": [
+          "join"
+        ],
+        "kotlin": [
+          "joinTo"
+        ],
+        "racket": [
+          "join"
+        ],
+        "ruby": [
+          "join"
+        ],
+        "scala": [
+          "flatten",
+          "mkString"
+        ]
+      }
+    },
+    "List.length": {
+      "conceptId": "seq.length",
+      "summary": "Return the number of elements in a sequence",
+      "aliases": [
+        "len"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.length",
+          "Vector.length"
+        ],
+        "ocaml": [
+          "List.length"
+        ],
+        "haskell": [
+          "length"
+        ],
+        "rust": [
+          "Vec::len"
+        ],
+        "python": [
+          "len"
+        ],
+        "gleam": [
+          "list.length"
+        ],
+        "grain": [
+          "List.length"
+        ]
+      }
+    },
+    "List.length32": {
+      "conceptId": "seq.length",
+      "summary": "Return the number of elements in a sequence",
+      "aliases": [
+        "len",
+        "length"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.length",
+          "Vector.length"
+        ],
+        "ocaml": [
+          "List.length"
+        ],
+        "haskell": [
+          "length"
+        ],
+        "rust": [
+          "Vec::len"
+        ],
+        "python": [
+          "len"
+        ],
+        "gleam": [
+          "list.length"
+        ],
+        "grain": [
+          "List.length"
+        ]
+      }
+    },
+    "Vector.length": {
+      "conceptId": "seq.length",
+      "summary": "Return the number of elements in a sequence",
+      "aliases": [
+        "len"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.length",
+          "Vector.length"
+        ],
+        "ocaml": [
+          "List.length"
+        ],
+        "haskell": [
+          "length"
+        ],
+        "rust": [
+          "Vec::len"
+        ],
+        "python": [
+          "len"
+        ],
+        "gleam": [
+          "list.length"
+        ],
+        "grain": [
+          "List.length"
+        ]
+      }
+    },
+    "List.at": {
+      "conceptId": "seq.at",
+      "summary": "Index into a sequence at a 0-based position",
+      "aliases": [
+        "get",
+        "nth",
+        "nth_opt",
+        "sub"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.nth",
+          "Vector.sub"
+        ],
+        "ocaml": [
+          "List.nth_opt"
+        ],
+        "rust": [
+          "slice::get"
+        ],
+        "js": [
+          "Array.prototype.at"
+        ],
+        "grain": [
+          "List.nth"
+        ]
+      }
+    },
+    "List.at32": {
+      "conceptId": "seq.at",
+      "summary": "Index into a sequence at a 0-based position",
+      "aliases": [
+        "at",
+        "get",
+        "nth",
+        "nth_opt",
+        "sub"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.nth",
+          "Vector.sub"
+        ],
+        "ocaml": [
+          "List.nth_opt"
+        ],
+        "rust": [
+          "slice::get"
+        ],
+        "js": [
+          "Array.prototype.at"
+        ],
+        "grain": [
+          "List.nth"
+        ]
+      }
+    },
+    "Vector.at": {
+      "conceptId": "seq.at",
+      "summary": "Index into a sequence at a 0-based position",
+      "aliases": [
+        "get",
+        "nth",
+        "nth_opt",
+        "sub"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.nth",
+          "Vector.sub"
+        ],
+        "ocaml": [
+          "List.nth_opt"
+        ],
+        "rust": [
+          "slice::get"
+        ],
+        "js": [
+          "Array.prototype.at"
+        ],
+        "grain": [
+          "List.nth"
+        ]
+      }
+    },
+    "List.take": {
+      "conceptId": "seq.take",
+      "summary": "Take the first n elements of a sequence",
+      "aliases": [],
+      "equivalents": {
+        "sml": [
+          "List.take"
+        ],
+        "haskell": [
+          "take"
+        ],
+        "rust": [
+          "Iterator::take"
+        ],
+        "gleam": [
+          "list.take"
+        ],
+        "grain": [
+          "List.take"
+        ],
+        "cpp": [
+          "take"
+        ],
+        "js": [
+          "take"
+        ],
+        "julia": [
+          "take"
+        ],
+        "scala": [
+          "take"
+        ]
+      }
+    },
+    "List.take32": {
+      "conceptId": "seq.take",
+      "summary": "Take the first n elements of a sequence",
+      "aliases": [
+        "take"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.take"
+        ],
+        "haskell": [
+          "take"
+        ],
+        "rust": [
+          "Iterator::take"
+        ],
+        "gleam": [
+          "list.take"
+        ],
+        "grain": [
+          "List.take"
+        ],
+        "cpp": [
+          "take"
+        ],
+        "js": [
+          "take"
+        ],
+        "julia": [
+          "take"
+        ],
+        "scala": [
+          "take"
+        ]
+      }
+    },
+    "List.drop": {
+      "conceptId": "seq.drop",
+      "summary": "Drop the first n elements of a sequence",
+      "aliases": [
+        "skip"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.drop"
+        ],
+        "haskell": [
+          "drop"
+        ],
+        "rust": [
+          "Iterator::skip"
+        ],
+        "gleam": [
+          "list.drop"
+        ],
+        "grain": [
+          "List.drop"
+        ],
+        "cpp": [
+          "drop"
+        ],
+        "js": [
+          "drop"
+        ],
+        "julia": [
+          "drop"
+        ],
+        "scala": [
+          "drop"
+        ]
+      }
+    },
+    "List.drop32": {
+      "conceptId": "seq.drop",
+      "summary": "Drop the first n elements of a sequence",
+      "aliases": [
+        "drop",
+        "skip"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.drop"
+        ],
+        "haskell": [
+          "drop"
+        ],
+        "rust": [
+          "Iterator::skip"
+        ],
+        "gleam": [
+          "list.drop"
+        ],
+        "grain": [
+          "List.drop"
+        ],
+        "cpp": [
+          "drop"
+        ],
+        "js": [
+          "drop"
+        ],
+        "julia": [
+          "drop"
+        ],
+        "scala": [
+          "drop"
+        ]
+      }
+    },
+    "List.takeWhile": {
+      "conceptId": "seq.take_while",
+      "summary": "Take the longest leading prefix satisfying a predicate",
+      "aliases": [
+        "take_while"
+      ],
+      "equivalents": {
+        "haskell": [
+          "takeWhile"
+        ],
+        "rust": [
+          "Iterator::take_while"
+        ],
+        "python": [
+          "itertools.takewhile"
+        ],
+        "gleam": [
+          "list.take_while"
+        ],
+        "grain": [
+          "List.takeWhile"
+        ]
+      }
+    },
+    "List.dropWhile": {
+      "conceptId": "seq.drop_while",
+      "summary": "Drop the longest leading prefix satisfying a predicate",
+      "aliases": [
+        "drop_while",
+        "skip_while"
+      ],
+      "equivalents": {
+        "haskell": [
+          "dropWhile"
+        ],
+        "rust": [
+          "Iterator::skip_while"
+        ],
+        "python": [
+          "itertools.dropwhile"
+        ],
+        "gleam": [
+          "list.drop_while"
+        ],
+        "grain": [
+          "List.dropWhile"
+        ]
+      }
+    },
+    "List.partition": {
+      "conceptId": "seq.partition",
+      "summary": "Split elements into matching and non-matching lists",
+      "aliases": [
+        "part",
+        "partition_copy",
+        "split_with"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.partition"
+        ],
+        "ocaml": [
+          "List.partition"
+        ],
+        "haskell": [
+          "partition"
+        ],
+        "rust": [
+          "Iterator::partition"
+        ],
+        "gleam": [
+          "list.partition"
+        ],
+        "grain": [
+          "List.part"
+        ],
+        "cpp": [
+          "partition_copy"
+        ],
+        "elixir": [
+          "split_with"
+        ],
+        "julia": [
+          "partition"
+        ],
+        "kotlin": [
+          "partition"
+        ],
+        "python": [
+          "partition"
+        ],
+        "racket": [
+          "partition"
+        ],
+        "ruby": [
+          "partition"
+        ],
+        "scala": [
+          "partition"
+        ]
+      }
+    },
+    "List.exists": {
+      "conceptId": "seq.exists",
+      "summary": "Return true if any element satisfies a predicate",
+      "aliases": [
+        "any",
+        "any_of",
+        "any?",
+        "memf",
+        "some"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.exists",
+          "Vector.exists"
+        ],
+        "ocaml": [
+          "List.exists"
+        ],
+        "haskell": [
+          "any"
+        ],
+        "rust": [
+          "Iterator::any"
+        ],
+        "js": [
+          "Array.prototype.some",
+          "any"
+        ],
+        "python": [
+          "any"
+        ],
+        "gleam": [
+          "list.any"
+        ],
+        "grain": [
+          "List.some"
+        ],
+        "cpp": [
+          "any_of"
+        ],
+        "clojure": [
+          "some"
+        ],
+        "d": [
+          "any"
+        ],
+        "elixir": [
+          "any?"
+        ],
+        "julia": [
+          "any"
+        ],
+        "kotlin": [
+          "any"
+        ],
+        "racket": [
+          "memf"
+        ],
+        "ruby": [
+          "any?"
+        ],
+        "scala": [
+          "exists"
+        ]
+      }
+    },
+    "Vector.exists": {
+      "conceptId": "seq.exists",
+      "summary": "Return true if any element satisfies a predicate",
+      "aliases": [
+        "any",
+        "any_of",
+        "any?",
+        "memf",
+        "some"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.exists",
+          "Vector.exists"
+        ],
+        "ocaml": [
+          "List.exists"
+        ],
+        "haskell": [
+          "any"
+        ],
+        "rust": [
+          "Iterator::any"
+        ],
+        "js": [
+          "Array.prototype.some",
+          "any"
+        ],
+        "python": [
+          "any"
+        ],
+        "gleam": [
+          "list.any"
+        ],
+        "grain": [
+          "List.some"
+        ],
+        "cpp": [
+          "any_of"
+        ],
+        "clojure": [
+          "some"
+        ],
+        "d": [
+          "any"
+        ],
+        "elixir": [
+          "any?"
+        ],
+        "julia": [
+          "any"
+        ],
+        "kotlin": [
+          "any"
+        ],
+        "racket": [
+          "memf"
+        ],
+        "ruby": [
+          "any?"
+        ],
+        "scala": [
+          "exists"
+        ]
+      }
+    },
+    "List.all": {
+      "conceptId": "seq.all",
+      "summary": "Return true if every element satisfies a predicate",
+      "aliases": [
+        "all_of",
+        "all?",
+        "allMatch",
+        "any",
+        "every",
+        "every?",
+        "foldl",
+        "for_all",
+        "forall",
+        "map",
+        "max",
+        "min"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.all",
+          "Vector.all"
+        ],
+        "ocaml": [
+          "List.for_all"
+        ],
+        "haskell": [
+          "all"
+        ],
+        "rust": [
+          "Iterator::all"
+        ],
+        "js": [
+          "Array.prototype.every",
+          "all"
+        ],
+        "python": [
+          "all"
+        ],
+        "gleam": [
+          "list.all"
+        ],
+        "grain": [
+          "List.every"
+        ],
+        "erlang": [
+          "foldl",
+          "map",
+          "any",
+          "all",
+          "max",
+          "min"
+        ],
+        "csharp": [
+          "All"
+        ],
+        "cpp": [
+          "all_of"
+        ],
+        "clojure": [
+          "every?"
+        ],
+        "common_lisp": [
+          "every"
+        ],
+        "d": [
+          "all"
+        ],
+        "elixir": [
+          "all?"
+        ],
+        "java": [
+          "allMatch"
+        ],
+        "julia": [
+          "all"
+        ],
+        "kotlin": [
+          "all"
+        ],
+        "ruby": [
+          "all"
+        ],
+        "scala": [
+          "forall"
+        ]
+      }
+    },
+    "Vector.all": {
+      "conceptId": "seq.all",
+      "summary": "Return true if every element satisfies a predicate",
+      "aliases": [
+        "all_of",
+        "all?",
+        "allMatch",
+        "any",
+        "every",
+        "every?",
+        "foldl",
+        "for_all",
+        "forall",
+        "map",
+        "max",
+        "min"
+      ],
+      "equivalents": {
+        "sml": [
+          "List.all",
+          "Vector.all"
+        ],
+        "ocaml": [
+          "List.for_all"
+        ],
+        "haskell": [
+          "all"
+        ],
+        "rust": [
+          "Iterator::all"
+        ],
+        "js": [
+          "Array.prototype.every",
+          "all"
+        ],
+        "python": [
+          "all"
+        ],
+        "gleam": [
+          "list.all"
+        ],
+        "grain": [
+          "List.every"
+        ],
+        "erlang": [
+          "foldl",
+          "map",
+          "any",
+          "all",
+          "max",
+          "min"
+        ],
+        "csharp": [
+          "All"
+        ],
+        "cpp": [
+          "all_of"
+        ],
+        "clojure": [
+          "every?"
+        ],
+        "common_lisp": [
+          "every"
+        ],
+        "d": [
+          "all"
+        ],
+        "elixir": [
+          "all?"
+        ],
+        "java": [
+          "allMatch"
+        ],
+        "julia": [
+          "all"
+        ],
+        "kotlin": [
+          "all"
+        ],
+        "ruby": [
+          "all"
+        ],
+        "scala": [
+          "forall"
+        ]
+      }
+    },
+    "List.sortBy": {
+      "conceptId": "seq.sort_by",
+      "summary": "Sort elements according to a comparator function",
+      "aliases": [
+        "sort",
+        "sort_by",
+        "sorted",
+        "toSorted"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "List.sort"
+        ],
+        "haskell": [
+          "sortBy"
+        ],
+        "rust": [
+          "slice::sort_by"
+        ],
+        "js": [
+          "Array.prototype.sort",
+          "Array.prototype.toSorted"
+        ],
+        "python": [
+          "sorted"
+        ],
+        "gleam": [
+          "list.sort"
+        ],
+        "grain": [
+          "List.sort"
+        ]
+      }
+    },
+    "List.zipWith": {
+      "conceptId": "seq.zip_with",
+      "summary": "Combine corresponding elements of two sequences",
+      "aliases": [
+        "map",
+        "map2",
+        "transform",
+        "zip_transform"
+      ],
+      "equivalents": {
+        "sml": [
+          "ListPair.map"
+        ],
+        "ocaml": [
+          "List.map2"
+        ],
+        "haskell": [
+          "zipWith"
+        ],
+        "gleam": [
+          "list.map2"
+        ],
+        "cpp": [
+          "transform",
+          "zip_transform"
+        ],
+        "clojure": [
+          "map"
+        ],
+        "js": [
+          "map"
+        ],
+        "racket": [
+          "map"
+        ]
+      }
+    },
+    "ListPair.map": {
+      "conceptId": "seq.zip_with",
+      "summary": "Combine corresponding elements of two sequences",
+      "aliases": [
+        "map2",
+        "transform",
+        "zip_transform",
+        "zipWith"
+      ],
+      "equivalents": {
+        "sml": [
+          "ListPair.map"
+        ],
+        "ocaml": [
+          "List.map2"
+        ],
+        "haskell": [
+          "zipWith"
+        ],
+        "gleam": [
+          "list.map2"
+        ],
+        "cpp": [
+          "transform",
+          "zip_transform"
+        ],
+        "clojure": [
+          "map"
+        ],
+        "js": [
+          "map"
+        ],
+        "racket": [
+          "map"
+        ]
+      }
+    },
+    "List.enumerate": {
+      "conceptId": "seq.enumerate",
+      "summary": "Pair each element with its 0-based index",
+      "aliases": [
+        "addIndex",
+        "index_map",
+        "indexed",
+        "map-indexed",
+        "Select",
+        "with_index",
+        "withIndex",
+        "zipWithIndex"
+      ],
+      "equivalents": {
+        "rust": [
+          "Iterator::enumerate"
+        ],
+        "python": [
+          "enumerate"
+        ],
+        "gleam": [
+          "list.index_map"
+        ],
+        "scala": [
+          "Iterable.zipWithIndex"
+        ],
+        "csharp": [
+          "Select"
+        ],
+        "cpp": [
+          "enumerate"
+        ],
+        "clojure": [
+          "map-indexed"
+        ],
+        "d": [
+          "enumerate"
+        ],
+        "elixir": [
+          "with_index"
+        ],
+        "haskell": [
+          "indexed"
+        ],
+        "js": [
+          "addIndex"
+        ],
+        "julia": [
+          "enumerate"
+        ],
+        "kotlin": [
+          "withIndex"
+        ],
+        "racket": [
+          "enumerate",
+          "indexed"
+        ],
+        "ruby": [
+          "with_index"
+        ]
+      }
+    },
+    "List.chunks": {
+      "conceptId": "seq.chunks",
+      "summary": "Split a sequence into contiguous chunks of size n",
+      "aliases": [
+        "chunk",
+        "chunked",
+        "chunksOf",
+        "grouped",
+        "partition",
+        "sized_chunk",
+        "splitEvery"
+      ],
+      "equivalents": {
+        "haskell": [
+          "chunksOf"
+        ],
+        "rust": [
+          "slice::chunks"
+        ],
+        "gleam": [
+          "list.sized_chunk"
+        ],
+        "scala": [
+          "Iterable.grouped"
+        ],
+        "cpp": [
+          "chunk"
+        ],
+        "clojure": [
+          "partition"
+        ],
+        "d": [
+          "chunks"
+        ],
+        "js": [
+          "splitEvery"
+        ],
+        "kotlin": [
+          "chunked"
+        ]
+      }
+    },
+    "List.windows": {
+      "conceptId": "seq.windows",
+      "summary": "Produce contiguous sliding windows of length n",
+      "aliases": [
+        "aperture",
+        "slide",
+        "sliding",
+        "window",
+        "windowed"
+      ],
+      "equivalents": {
+        "rust": [
+          "slice::windows"
+        ],
+        "gleam": [
+          "list.window"
+        ],
+        "scala": [
+          "Iterable.sliding"
+        ],
+        "kotlin": [
+          "Iterable.windowed"
+        ],
+        "cpp": [
+          "slide"
+        ],
+        "d": [
+          "slide"
+        ],
+        "js": [
+          "aperture"
+        ]
+      }
+    },
+    "List.transpose": {
+      "conceptId": "seq.transpose",
+      "summary": "Transpose rows and columns of a 2D sequence",
+      "aliases": [
+        "transposed",
+        "zip(*)"
+      ],
+      "equivalents": {
+        "haskell": [
+          "transpose"
+        ],
+        "gleam": [
+          "list.transpose"
+        ],
+        "scala": [
+          "Iterable.transpose"
+        ],
+        "clojure": [
+          "transpose"
+        ],
+        "d": [
+          "transposed"
+        ],
+        "elixir": [
+          "transpose"
+        ],
+        "julia": [
+          "transpose"
+        ],
+        "python": [
+          "zip(*)",
+          "transpose"
+        ],
+        "ruby": [
+          "transpose"
+        ]
+      }
+    },
+    "List.dedupBy": {
+      "conceptId": "seq.dedup_by",
+      "summary": "Collapse consecutive duplicate elements",
+      "aliases": [
+        "adjacent_filter",
+        "dedup",
+        "dedup_by",
+        "uniq",
+        "unique"
+      ],
+      "equivalents": {
+        "rust": [
+          "Vec::dedup_by",
+          "Vec::dedup"
+        ],
+        "cpp": [
+          "std::unique",
+          "adjacent_filter"
+        ],
+        "d": [
+          "uniq"
+        ],
+        "js": [
+          "uniq"
+        ]
+      }
+    },
+    "List.count": {
+      "conceptId": "seq.count",
+      "summary": "Count elements matching a predicate",
+      "aliases": [
+        "Counter",
+        "counts",
+        "frequencies",
+        "value_counts"
+      ],
+      "equivalents": {
+        "rust": [
+          "Iterator::count",
+          "counts"
+        ],
+        "gleam": [
+          "list.count"
+        ],
+        "grain": [
+          "List.count"
+        ],
+        "clojure": [
+          "frequencies"
+        ],
+        "haskell": [
+          "count"
+        ],
+        "js": [
+          "count"
+        ],
+        "python": [
+          "Counter",
+          "value_counts"
+        ],
+        "racket": [
+          "frequencies"
+        ]
+      }
+    },
+    "List.findIndex": {
+      "conceptId": "seq.find_index",
+      "summary": "Find the 0-based index of the first matching element",
+      "aliases": [
+        "find_index",
+        "position"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "List.find_index"
+        ],
+        "haskell": [
+          "findIndex"
+        ],
+        "rust": [
+          "Iterator::position"
+        ],
+        "js": [
+          "Array.prototype.findIndex"
+        ],
+        "grain": [
+          "List.findIndex"
+        ]
+      }
+    },
+    "List.scanLeft": {
+      "conceptId": "seq.scan_left",
+      "summary": "Produce running prefix fold values from left to right",
+      "aliases": [
+        "accumulate",
+        "cumsum",
+        "cumulativeFold",
+        "inclusive_scan",
+        "partial_sum",
+        "reductions",
+        "runningFold",
+        "runningReduce",
+        "scan",
+        "scanl",
+        "scanl1"
+      ],
+      "equivalents": {
+        "haskell": [
+          "scanl",
+          "scanl1"
+        ],
+        "rust": [
+          "Iterator::scan"
+        ],
+        "python": [
+          "itertools.accumulate",
+          "cumsum"
+        ],
+        "gleam": [
+          "list.scan"
+        ],
+        "cpp": [
+          "inclusive_scan",
+          "partial_sum"
+        ],
+        "clojure": [
+          "reductions"
+        ],
+        "d": [
+          "cumulativeFold"
+        ],
+        "elixir": [
+          "scan"
+        ],
+        "js": [
+          "scan"
+        ],
+        "kotlin": [
+          "runningReduce",
+          "runningFold"
+        ],
+        "scala": [
+          "scan"
+        ]
+      }
+    },
+    "List.intersperse": {
+      "conceptId": "seq.intersperse",
+      "summary": "Insert a separator between adjacent elements",
+      "aliases": [
+        "add-between"
+      ],
+      "equivalents": {
+        "haskell": [
+          "intersperse"
+        ],
+        "gleam": [
+          "list.intersperse"
+        ],
+        "elixir": [
+          "intersperse"
+        ],
+        "js": [
+          "intersperse"
+        ],
+        "racket": [
+          "intersperse",
+          "add-between"
+        ],
+        "rust": [
+          "intersperse"
+        ]
+      }
+    },
+    "List.repeat": {
+      "conceptId": "seq.repeat",
+      "summary": "Create a sequence containing n copies of a value",
+      "aliases": [
+        "init",
+        "repeat_n",
+        "replicate",
+        "tabulate"
+      ],
+      "equivalents": {
+        "haskell": [
+          "replicate"
+        ],
+        "gleam": [
+          "list.repeat"
+        ],
+        "grain": [
+          "List.init"
+        ],
+        "csharp": [
+          "repeat"
+        ],
+        "cpp": [
+          "repeat_n"
+        ],
+        "js": [
+          "repeat"
+        ],
+        "julia": [
+          "repeat"
+        ],
+        "scala": [
+          "tabulate"
+        ]
+      }
+    },
+    "List.repeat32": {
+      "conceptId": "seq.repeat",
+      "summary": "Create a sequence containing n copies of a value",
+      "aliases": [
+        "init",
+        "repeat",
+        "repeat_n",
+        "replicate",
+        "tabulate"
+      ],
+      "equivalents": {
+        "haskell": [
+          "replicate"
+        ],
+        "gleam": [
+          "list.repeat"
+        ],
+        "grain": [
+          "List.init"
+        ],
+        "csharp": [
+          "repeat"
+        ],
+        "cpp": [
+          "repeat_n"
+        ],
+        "js": [
+          "repeat"
+        ],
+        "julia": [
+          "repeat"
+        ],
+        "scala": [
+          "tabulate"
+        ]
+      }
+    },
+    "String.concatWith": {
+      "conceptId": "str.join",
+      "summary": "Join a list of strings with a separator",
+      "aliases": [
+        "concat",
+        "intercalate",
+        "join"
+      ],
+      "equivalents": {
+        "sml": [
+          "String.concatWith"
+        ],
+        "ocaml": [
+          "String.concat"
+        ],
+        "haskell": [
+          "intercalate"
+        ],
+        "rust": [
+          "slice::join"
+        ],
+        "js": [
+          "Array.prototype.join"
+        ],
+        "python": [
+          "str.join"
+        ],
+        "gleam": [
+          "string.join"
+        ],
+        "grain": [
+          "Array.join"
+        ]
+      }
+    },
+    "String.isPrefix": {
+      "conceptId": "str.starts_with",
+      "summary": "Test whether a string begins with a prefix",
+      "aliases": [
+        "isPrefixOf",
+        "starts_with",
+        "startswith",
+        "startsWith"
+      ],
+      "equivalents": {
+        "sml": [
+          "String.isPrefix"
+        ],
+        "ocaml": [
+          "String.starts_with"
+        ],
+        "haskell": [
+          "isPrefixOf"
+        ],
+        "rust": [
+          "str::starts_with"
+        ],
+        "js": [
+          "String.prototype.startsWith"
+        ],
+        "python": [
+          "str.startswith"
+        ],
+        "gleam": [
+          "string.starts_with"
+        ],
+        "grain": [
+          "String.startsWith"
+        ]
+      }
+    },
+    "Text.isPrefix": {
+      "conceptId": "str.starts_with",
+      "summary": "Test whether a string begins with a prefix",
+      "aliases": [
+        "isPrefixOf",
+        "starts_with",
+        "startswith",
+        "startsWith"
+      ],
+      "equivalents": {
+        "sml": [
+          "String.isPrefix"
+        ],
+        "ocaml": [
+          "String.starts_with"
+        ],
+        "haskell": [
+          "isPrefixOf"
+        ],
+        "rust": [
+          "str::starts_with"
+        ],
+        "js": [
+          "String.prototype.startsWith"
+        ],
+        "python": [
+          "str.startswith"
+        ],
+        "gleam": [
+          "string.starts_with"
+        ],
+        "grain": [
+          "String.startsWith"
+        ]
+      }
+    },
+    "String.isSuffix": {
+      "conceptId": "str.ends_with",
+      "summary": "Test whether a string ends with a suffix",
+      "aliases": [
+        "ends_with",
+        "endswith",
+        "endsWith",
+        "isSuffixOf"
+      ],
+      "equivalents": {
+        "sml": [
+          "String.isSuffix"
+        ],
+        "ocaml": [
+          "String.ends_with"
+        ],
+        "haskell": [
+          "isSuffixOf"
+        ],
+        "rust": [
+          "str::ends_with"
+        ],
+        "js": [
+          "String.prototype.endsWith"
+        ],
+        "python": [
+          "str.endswith"
+        ],
+        "gleam": [
+          "string.ends_with"
+        ],
+        "grain": [
+          "String.endsWith"
+        ]
+      }
+    },
+    "Text.isSuffix": {
+      "conceptId": "str.ends_with",
+      "summary": "Test whether a string ends with a suffix",
+      "aliases": [
+        "ends_with",
+        "endswith",
+        "endsWith",
+        "isSuffixOf"
+      ],
+      "equivalents": {
+        "sml": [
+          "String.isSuffix"
+        ],
+        "ocaml": [
+          "String.ends_with"
+        ],
+        "haskell": [
+          "isSuffixOf"
+        ],
+        "rust": [
+          "str::ends_with"
+        ],
+        "js": [
+          "String.prototype.endsWith"
+        ],
+        "python": [
+          "str.endswith"
+        ],
+        "gleam": [
+          "string.ends_with"
+        ],
+        "grain": [
+          "String.endsWith"
+        ]
+      }
+    },
+    "String.isSubstring": {
+      "conceptId": "str.contains",
+      "summary": "Test whether a substring occurs anywhere in a string",
+      "aliases": [
+        "contains",
+        "includes",
+        "isInfixOf"
+      ],
+      "equivalents": {
+        "sml": [
+          "String.isSubstring"
+        ],
+        "haskell": [
+          "isInfixOf"
+        ],
+        "rust": [
+          "str::contains"
+        ],
+        "js": [
+          "String.prototype.includes"
+        ],
+        "gleam": [
+          "string.contains"
+        ],
+        "grain": [
+          "String.contains"
+        ]
+      }
+    },
+    "Text.isSubstring": {
+      "conceptId": "str.contains",
+      "summary": "Test whether a substring occurs anywhere in a string",
+      "aliases": [
+        "contains",
+        "includes",
+        "isInfixOf"
+      ],
+      "equivalents": {
+        "sml": [
+          "String.isSubstring"
+        ],
+        "haskell": [
+          "isInfixOf"
+        ],
+        "rust": [
+          "str::contains"
+        ],
+        "js": [
+          "String.prototype.includes"
+        ],
+        "gleam": [
+          "string.contains"
+        ],
+        "grain": [
+          "String.contains"
+        ]
+      }
+    },
+    "String.split": {
+      "conceptId": "str.split",
+      "summary": "Split a string on a literal delimiter substring",
+      "aliases": [],
+      "equivalents": {
+        "rust": [
+          "str::split"
+        ],
+        "js": [
+          "String.prototype.split"
+        ],
+        "python": [
+          "str.split"
+        ],
+        "gleam": [
+          "string.split"
+        ],
+        "grain": [
+          "String.split"
+        ]
+      }
+    },
+    "Text.split": {
+      "conceptId": "str.split",
+      "summary": "Split a string on a literal delimiter substring",
+      "aliases": [],
+      "equivalents": {
+        "rust": [
+          "str::split"
+        ],
+        "js": [
+          "String.prototype.split"
+        ],
+        "python": [
+          "str.split"
+        ],
+        "gleam": [
+          "string.split"
+        ],
+        "grain": [
+          "String.split"
+        ]
+      }
+    },
+    "String.lines": {
+      "conceptId": "str.lines",
+      "summary": "Split text into lines on LF / CRLF",
+      "aliases": [
+        "splitlines"
+      ],
+      "equivalents": {
+        "haskell": [
+          "lines"
+        ],
+        "rust": [
+          "str::lines"
+        ],
+        "python": [
+          "str.splitlines"
+        ]
+      }
+    },
+    "Text.lines": {
+      "conceptId": "str.lines",
+      "summary": "Split text into lines on LF / CRLF",
+      "aliases": [
+        "splitlines"
+      ],
+      "equivalents": {
+        "haskell": [
+          "lines"
+        ],
+        "rust": [
+          "str::lines"
+        ],
+        "python": [
+          "str.splitlines"
+        ]
+      }
+    },
+    "String.trimSpace": {
+      "conceptId": "str.trim_space",
+      "summary": "Remove leading and trailing ASCII whitespace",
+      "aliases": [
+        "strip",
+        "trim"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "String.trim"
+        ],
+        "rust": [
+          "str::trim"
+        ],
+        "js": [
+          "String.prototype.trim"
+        ],
+        "python": [
+          "str.strip"
+        ],
+        "gleam": [
+          "string.trim"
+        ],
+        "grain": [
+          "String.trim"
+        ]
+      }
+    },
+    "Text.trimSpace": {
+      "conceptId": "str.trim_space",
+      "summary": "Remove leading and trailing ASCII whitespace",
+      "aliases": [
+        "strip",
+        "trim"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "String.trim"
+        ],
+        "rust": [
+          "str::trim"
+        ],
+        "js": [
+          "String.prototype.trim"
+        ],
+        "python": [
+          "str.strip"
+        ],
+        "gleam": [
+          "string.trim"
+        ],
+        "grain": [
+          "String.trim"
+        ]
+      }
+    },
+    "String.replace": {
+      "conceptId": "str.replace",
+      "summary": "Replace all occurrences of a substring",
+      "aliases": [
+        "replaceAll"
+      ],
+      "equivalents": {
+        "rust": [
+          "str::replace"
+        ],
+        "js": [
+          "String.prototype.replaceAll"
+        ],
+        "python": [
+          "str.replace"
+        ],
+        "gleam": [
+          "string.replace"
+        ],
+        "grain": [
+          "String.replaceAll"
+        ]
+      }
+    },
+    "Text.replace": {
+      "conceptId": "str.replace",
+      "summary": "Replace all occurrences of a substring",
+      "aliases": [
+        "replaceAll"
+      ],
+      "equivalents": {
+        "rust": [
+          "str::replace"
+        ],
+        "js": [
+          "String.prototype.replaceAll"
+        ],
+        "python": [
+          "str.replace"
+        ],
+        "gleam": [
+          "string.replace"
+        ],
+        "grain": [
+          "String.replaceAll"
+        ]
+      }
+    },
+    "String.size": {
+      "conceptId": "str.size",
+      "summary": "Return the length of a string",
+      "aliases": [
+        "len",
+        "length"
+      ],
+      "equivalents": {
+        "sml": [
+          "String.size"
+        ],
+        "ocaml": [
+          "String.length"
+        ],
+        "rust": [
+          "str::len"
+        ],
+        "python": [
+          "len"
+        ],
+        "gleam": [
+          "string.length"
+        ],
+        "grain": [
+          "String.length"
+        ]
+      }
+    },
+    "String.size32": {
+      "conceptId": "str.size",
+      "summary": "Return the length of a string",
+      "aliases": [
+        "len",
+        "length",
+        "size"
+      ],
+      "equivalents": {
+        "sml": [
+          "String.size"
+        ],
+        "ocaml": [
+          "String.length"
+        ],
+        "rust": [
+          "str::len"
+        ],
+        "python": [
+          "len"
+        ],
+        "gleam": [
+          "string.length"
+        ],
+        "grain": [
+          "String.length"
+        ]
+      }
+    },
+    "Text.size": {
+      "conceptId": "str.size",
+      "summary": "Return the length of a string",
+      "aliases": [
+        "len",
+        "length"
+      ],
+      "equivalents": {
+        "sml": [
+          "String.size"
+        ],
+        "ocaml": [
+          "String.length"
+        ],
+        "rust": [
+          "str::len"
+        ],
+        "python": [
+          "len"
+        ],
+        "gleam": [
+          "string.length"
+        ],
+        "grain": [
+          "String.length"
+        ]
+      }
+    },
+    "Text.size32": {
+      "conceptId": "str.size",
+      "summary": "Return the length of a string",
+      "aliases": [
+        "len",
+        "length",
+        "size"
+      ],
+      "equivalents": {
+        "sml": [
+          "String.size"
+        ],
+        "ocaml": [
+          "String.length"
+        ],
+        "rust": [
+          "str::len"
+        ],
+        "python": [
+          "len"
+        ],
+        "gleam": [
+          "string.length"
+        ],
+        "grain": [
+          "String.length"
+        ]
+      }
+    },
+    "String.stripPrefix": {
+      "conceptId": "str.strip_prefix",
+      "summary": "Remove a leading prefix if present",
+      "aliases": [
+        "removeprefix",
+        "strip_prefix"
+      ],
+      "equivalents": {
+        "haskell": [
+          "stripPrefix"
+        ],
+        "rust": [
+          "str::strip_prefix"
+        ],
+        "python": [
+          "str.removeprefix"
+        ]
+      }
+    },
+    "Text.stripPrefix": {
+      "conceptId": "str.strip_prefix",
+      "summary": "Remove a leading prefix if present",
+      "aliases": [
+        "removeprefix",
+        "strip_prefix"
+      ],
+      "equivalents": {
+        "haskell": [
+          "stripPrefix"
+        ],
+        "rust": [
+          "str::strip_prefix"
+        ],
+        "python": [
+          "str.removeprefix"
+        ]
+      }
+    },
+    "String.stripSuffix": {
+      "conceptId": "str.strip_suffix",
+      "summary": "Remove a trailing suffix if present",
+      "aliases": [
+        "removesuffix",
+        "strip_suffix"
+      ],
+      "equivalents": {
+        "rust": [
+          "str::strip_suffix"
+        ],
+        "python": [
+          "str.removesuffix"
+        ]
+      }
+    },
+    "Text.stripSuffix": {
+      "conceptId": "str.strip_suffix",
+      "summary": "Remove a trailing suffix if present",
+      "aliases": [
+        "removesuffix",
+        "strip_suffix"
+      ],
+      "equivalents": {
+        "rust": [
+          "str::strip_suffix"
+        ],
+        "python": [
+          "str.removesuffix"
+        ]
+      }
+    }
+  }
+}

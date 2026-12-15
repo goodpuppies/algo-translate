@@ -1,0 +1,66 @@
+{
+  "category": "queue_heap",
+  "concepts": [
+    {
+      "id": "queue.push",
+      "summary": "Enqueue an element at the back of a FIFO queue",
+      "category": "queue_heap",
+      "signature": "(Queue<A>, A) -> Queue<A>",
+      "langs": {
+        "workman": [{ "symbol": "Queue.push" }],
+        "rust": [{ "symbol": "VecDeque::push_back" }],
+        "python": [{ "symbol": "collections.deque.append", "lib": "collections" }],
+        "grain": [{ "symbol": "Queue.push" }],
+        "ocaml": [{ "symbol": "Queue.add" }, { "symbol": "Queue.push" }]
+      }
+    },
+    {
+      "id": "queue.pop",
+      "summary": "Dequeue the front element from a FIFO queue",
+      "category": "queue_heap",
+      "signature": "Queue<A> -> Option<(A, Queue<A>)>",
+      "langs": {
+        "workman": [{ "symbol": "Queue.pop" }],
+        "rust": [{ "symbol": "VecDeque::pop_front" }],
+        "python": [{ "symbol": "collections.deque.popleft", "lib": "collections" }],
+        "js": [{ "symbol": "Array.prototype.shift" }],
+        "grain": [{ "symbol": "Queue.pop" }]
+      }
+    },
+    {
+      "id": "heap.push",
+      "summary": "Insert an element into a priority queue / heap",
+      "category": "queue_heap",
+      "signature": "(Heap<A>, A) -> Heap<A>",
+      "langs": {
+        "workman": [{ "symbol": "Heap.push" }],
+        "rust": [{ "symbol": "BinaryHeap::push" }],
+        "python": [{ "symbol": "heapq.heappush", "lib": "heapq" }],
+        "grain": [{ "symbol": "PriorityQueue.push" }]
+      }
+    },
+    {
+      "id": "heap.pop",
+      "summary": "Remove and return the highest-priority element from a heap",
+      "category": "queue_heap",
+      "signature": "Heap<A> -> Option<(A, Heap<A>)>",
+      "langs": {
+        "workman": [{ "symbol": "Heap.pop" }],
+        "rust": [{ "symbol": "BinaryHeap::pop" }],
+        "python": [{ "symbol": "heapq.heappop", "lib": "heapq" }],
+        "grain": [{ "symbol": "PriorityQueue.pop" }]
+      }
+    },
+    {
+      "id": "heap.peek",
+      "summary": "Inspect the minimum/top element of a heap without removing it",
+      "category": "queue_heap",
+      "signature": "Heap<A> -> Option<A>",
+      "langs": {
+        "workman": [{ "symbol": "Heap.peek" }],
+        "rust": [{ "symbol": "BinaryHeap::peek" }],
+        "grain": [{ "symbol": "PriorityQueue.peek" }]
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "category": "math",
+  "concepts": [
+    {
+      "id": "int.parse",
+      "summary": "Parse an integer from a decimal string",
+      "category": "math",
+      "signature": "String -> Result<Int, E>",
+      "langs": {
+        "workman": [{ "symbol": "Int32.fromString" }, { "symbol": "Int64.fromString" }],
+        "sml": [{ "symbol": "Int.fromString" }],
+        "ocaml": [{ "symbol": "int_of_string_opt" }],
+        "rust": [{ "symbol": "str::parse" }],
+        "js": [{ "symbol": "parseInt" }],
+        "python": [{ "symbol": "int", "lib": "builtins" }],
+        "gleam": [{ "symbol": "int.parse" }]
+      }
+    },
+    {
+      "id": "int.gcd",
+      "summary": "Compute the greatest common divisor of two integers",
+      "category": "math",
+      "signature": "(Int, Int) -> Int",
+      "langs": {
+        "workman": [{ "symbol": "Int32.gcd" }, { "symbol": "Int64.gcd" }],
+        "haskell": [{ "symbol": "gcd", "lib": "Prelude" }],
+        "python": [{ "symbol": "math.gcd", "lib": "math" }],
+        "cpp": [{ "symbol": "std::gcd", "lib": "<numeric>" }]
+      }
+    },
+    {
+      "id": "int.lcm",
+      "summary": "Compute the least common multiple of two integers",
+      "category": "math",
+      "signature": "(Int, Int) -> Int",
+      "langs": {
+        "workman": [{ "symbol": "Int32.lcm" }, { "symbol": "Int64.lcm" }],
+        "haskell": [{ "symbol": "lcm", "lib": "Prelude" }],
+        "python": [{ "symbol": "math.lcm", "lib": "math" }],
+        "cpp": [{ "symbol": "std::lcm", "lib": "<numeric>" }]
+      }
+    },
+    {
+      "id": "int.clamp",
+      "summary": "Clamp a number to an inclusive [low, high] range",
+      "category": "math",
+      "signature": "(Int, Int, Int) -> Int",
+      "langs": {
+        "workman": [{ "symbol": "Int32.clamp" }, { "symbol": "Int64.clamp" }],
+        "rust": [{ "symbol": "Ord::clamp" }],
+        "cpp": [{ "symbol": "std::clamp", "lib": "<algorithm>" }],
+        "gleam": [{ "symbol": "int.clamp" }]
+      }
+    },
+    {
+      "id": "int.range",
+      "summary": "Generate an ascending range of integers",
+      "category": "math",
+      "signature": "(Int, Int) -> Seq<Int>",
+      "hoogleTranslateId": 8,
+      "langs": {
+        "workman": [{ "symbol": "Int32.range" }, { "symbol": "Int64.range" }],
+        "python": [{ "symbol": "range", "lib": "builtins" }],
+        "gleam": [{ "symbol": "list.range" }],
+        "cpp": [{ "symbol": "std::iota", "lib": "<numeric>" }]
+      }
+    }
+  ]
+}

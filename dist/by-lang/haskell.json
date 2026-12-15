@@ -1,0 +1,1991 @@
+{
+  "target": "haskell",
+  "generatedAt": "2026-12-15T10:11:05.429Z",
+  "conceptCount": 49,
+  "bySymbol": {
+    "member": {
+      "conceptId": "map.has",
+      "summary": "Test whether a key is present in a map",
+      "aliases": [
+        "contains",
+        "contains_key",
+        "has",
+        "has_key",
+        "mem"
+      ],
+      "equivalents": {
+        "workman": [
+          "Map.has"
+        ],
+        "ocaml": [
+          "Map.S.mem"
+        ],
+        "rust": [
+          "BTreeMap::contains_key"
+        ],
+        "js": [
+          "Map.prototype.has"
+        ],
+        "gleam": [
+          "dict.has_key"
+        ],
+        "grain": [
+          "Map.contains"
+        ]
+      }
+    },
+    "insert": {
+      "conceptId": "map.set",
+      "summary": "Insert or overwrite a key-value entry in a map",
+      "aliases": [
+        "add",
+        "set"
+      ],
+      "equivalents": {
+        "workman": [
+          "Map.set"
+        ],
+        "ocaml": [
+          "Map.S.add"
+        ],
+        "rust": [
+          "BTreeMap::insert"
+        ],
+        "js": [
+          "Map.prototype.set"
+        ],
+        "gleam": [
+          "dict.insert"
+        ],
+        "grain": [
+          "Map.set"
+        ]
+      }
+    },
+    "delete": {
+      "conceptId": "map.remove",
+      "summary": "Remove a key from a map",
+      "aliases": [
+        "remove"
+      ],
+      "equivalents": {
+        "workman": [
+          "Map.remove"
+        ],
+        "ocaml": [
+          "Map.S.remove"
+        ],
+        "rust": [
+          "BTreeMap::remove"
+        ],
+        "js": [
+          "Map.prototype.delete"
+        ],
+        "gleam": [
+          "dict.delete"
+        ],
+        "grain": [
+          "Map.remove"
+        ]
+      }
+    },
+    "alter": {
+      "conceptId": "map.update",
+      "summary": "Insert, modify, or delete a key's value via Option -> Option",
+      "aliases": [
+        "update",
+        "upsert"
+      ],
+      "equivalents": {
+        "workman": [
+          "Map.update"
+        ],
+        "ocaml": [
+          "Map.S.update"
+        ],
+        "gleam": [
+          "dict.upsert"
+        ],
+        "grain": [
+          "Map.update"
+        ]
+      }
+    },
+    "union": {
+      "conceptId": "map.union",
+      "summary": "Merge two maps together",
+      "aliases": [
+        "merge"
+      ],
+      "equivalents": {
+        "workman": [
+          "Map.union"
+        ],
+        "gleam": [
+          "dict.merge"
+        ]
+      }
+    },
+    "difference": {
+      "conceptId": "set.diff",
+      "summary": "Return elements in the first set that are not in the second",
+      "aliases": [
+        "diff"
+      ],
+      "equivalents": {
+        "workman": [
+          "Set.diff"
+        ],
+        "ocaml": [
+          "Set.S.diff"
+        ],
+        "rust": [
+          "BTreeSet::difference"
+        ],
+        "python": [
+          "set.difference"
+        ],
+        "gleam": [
+          "set.difference"
+        ]
+      }
+    },
+    "intersection": {
+      "conceptId": "set.intersect",
+      "summary": "Return elements present in both sets",
+      "aliases": [
+        "inter",
+        "intersect"
+      ],
+      "equivalents": {
+        "workman": [
+          "Set.intersect"
+        ],
+        "ocaml": [
+          "Set.S.inter"
+        ],
+        "rust": [
+          "BTreeSet::intersection"
+        ],
+        "python": [
+          "set.intersection"
+        ],
+        "gleam": [
+          "set.intersection"
+        ]
+      }
+    },
+    "gcd": {
+      "conceptId": "int.gcd",
+      "summary": "Compute the greatest common divisor of two integers",
+      "aliases": [],
+      "equivalents": {
+        "workman": [
+          "Int32.gcd",
+          "Int64.gcd"
+        ],
+        "python": [
+          "math.gcd"
+        ],
+        "cpp": [
+          "std::gcd"
+        ]
+      }
+    },
+    "lcm": {
+      "conceptId": "int.lcm",
+      "summary": "Compute the least common multiple of two integers",
+      "aliases": [],
+      "equivalents": {
+        "workman": [
+          "Int32.lcm",
+          "Int64.lcm"
+        ],
+        "python": [
+          "math.lcm"
+        ],
+        "cpp": [
+          "std::lcm"
+        ]
+      }
+    },
+    "range": {
+      "conceptId": "int.range",
+      "summary": "Generate an ascending range of integers",
+      "aliases": [
+        "iota",
+        "until"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.range",
+          "Int64.range"
+        ],
+        "python": [
+          "range"
+        ],
+        "gleam": [
+          "list.range"
+        ],
+        "cpp": [
+          "std::iota"
+        ],
+        "clojure": [
+          "range"
+        ],
+        "d": [
+          "iota"
+        ],
+        "js": [
+          "range"
+        ],
+        "julia": [
+          "range"
+        ],
+        "racket": [
+          "range"
+        ],
+        "scala": [
+          "until"
+        ]
+      }
+    },
+    "fromMaybe": {
+      "conceptId": "opt.get_or",
+      "summary": "Extract the value from Some or return a fallback",
+      "aliases": [
+        "defaultValue",
+        "getOpt",
+        "getOr",
+        "unwrap",
+        "unwrap_or",
+        "unwrapWithDefault",
+        "value"
+      ],
+      "equivalents": {
+        "workman": [
+          "Option.getOr"
+        ],
+        "sml": [
+          "Option.getOpt"
+        ],
+        "ocaml": [
+          "Option.value"
+        ],
+        "rust": [
+          "Option::unwrap_or"
+        ],
+        "gleam": [
+          "option.unwrap"
+        ],
+        "grain": [
+          "Option.unwrapWithDefault"
+        ],
+        "fsharp": [
+          "Option.defaultValue"
+        ]
+      }
+    },
+    "map": {
+      "conceptId": "seq.map",
+      "summary": "Transform every element of a sequence with a function",
+      "aliases": [
+        "transform"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.map",
+          "Vector.map"
+        ],
+        "sml": [
+          "List.map",
+          "Vector.map"
+        ],
+        "ocaml": [
+          "List.map"
+        ],
+        "rust": [
+          "Iterator::map"
+        ],
+        "js": [
+          "Array.prototype.map"
+        ],
+        "python": [
+          "map"
+        ],
+        "gleam": [
+          "list.map"
+        ],
+        "grain": [
+          "List.map"
+        ],
+        "fsharp": [
+          "List.map"
+        ],
+        "cpp": [
+          "std::transform"
+        ],
+        "clojure": [
+          "map"
+        ],
+        "common_lisp": [
+          "map"
+        ],
+        "d": [
+          "map"
+        ],
+        "elixir": [
+          "map"
+        ],
+        "java": [
+          "map"
+        ],
+        "julia": [
+          "map"
+        ],
+        "kotlin": [
+          "map"
+        ],
+        "racket": [
+          "map"
+        ],
+        "ruby": [
+          "map"
+        ],
+        "scala": [
+          "map"
+        ]
+      }
+    },
+    "filter": {
+      "conceptId": "seq.filter",
+      "summary": "Keep only elements satisfying a predicate",
+      "aliases": [
+        "copy_if",
+        "Where"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.filter"
+        ],
+        "sml": [
+          "List.filter"
+        ],
+        "ocaml": [
+          "List.filter"
+        ],
+        "rust": [
+          "Iterator::filter"
+        ],
+        "js": [
+          "Array.prototype.filter"
+        ],
+        "python": [
+          "filter"
+        ],
+        "gleam": [
+          "list.filter"
+        ],
+        "grain": [
+          "List.filter"
+        ],
+        "fsharp": [
+          "List.filter"
+        ],
+        "cpp": [
+          "std::copy_if",
+          "filter"
+        ],
+        "csharp": [
+          "Where"
+        ],
+        "clojure": [
+          "filter"
+        ],
+        "d": [
+          "filter"
+        ],
+        "elixir": [
+          "filter"
+        ],
+        "java": [
+          "filter"
+        ],
+        "julia": [
+          "filter"
+        ],
+        "kotlin": [
+          "filter"
+        ],
+        "racket": [
+          "filter"
+        ],
+        "ruby": [
+          "filter"
+        ],
+        "scala": [
+          "filter"
+        ]
+      }
+    },
+    "mapMaybe": {
+      "conceptId": "seq.filter_map",
+      "summary": "Map each element to an Option and keep only the Some results",
+      "aliases": [
+        "choose",
+        "collect",
+        "compactMap",
+        "filter_map",
+        "filterMap",
+        "mapNotNull",
+        "mapPartial"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.filterMap",
+          "Primitive.filterMap"
+        ],
+        "sml": [
+          "List.mapPartial"
+        ],
+        "ocaml": [
+          "List.filter_map"
+        ],
+        "rust": [
+          "Iterator::filter_map"
+        ],
+        "gleam": [
+          "list.filter_map"
+        ],
+        "grain": [
+          "List.filterMap"
+        ],
+        "fsharp": [
+          "List.choose"
+        ],
+        "swift": [
+          "Sequence.compactMap"
+        ],
+        "kotlin": [
+          "Iterable.mapNotNull"
+        ],
+        "scala": [
+          "Iterable.collect"
+        ]
+      }
+    },
+    "concatMap": {
+      "conceptId": "seq.flat_map",
+      "summary": "Map each element to a sequence and flatten the results",
+      "aliases": [
+        "collect",
+        "concat",
+        "concat_map",
+        "flat_map",
+        "flatMap"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.concatMap",
+          "Primitive.concatMap"
+        ],
+        "sml": [
+          "List.concat"
+        ],
+        "ocaml": [
+          "List.concat_map"
+        ],
+        "rust": [
+          "Iterator::flat_map"
+        ],
+        "js": [
+          "Array.prototype.flatMap"
+        ],
+        "gleam": [
+          "list.flat_map"
+        ],
+        "grain": [
+          "List.flatMap"
+        ],
+        "fsharp": [
+          "List.collect"
+        ],
+        "scala": [
+          "Iterable.flatMap"
+        ],
+        "kotlin": [
+          "Iterable.flatMap"
+        ]
+      }
+    },
+    "foldl": {
+      "conceptId": "seq.fold_left",
+      "summary": "Reduce a sequence from left to right with an accumulator",
+      "aliases": [
+        "accumulate",
+        "Aggregate",
+        "fold",
+        "fold_left",
+        "fold_left_first",
+        "fold_right",
+        "fold_right_last",
+        "foldLeft",
+        "inject",
+        "reduce"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.foldLeft",
+          "Vector.foldLeft"
+        ],
+        "sml": [
+          "List.foldl",
+          "Vector.foldl"
+        ],
+        "ocaml": [
+          "List.fold_left"
+        ],
+        "rust": [
+          "Iterator::fold"
+        ],
+        "js": [
+          "Array.prototype.reduce"
+        ],
+        "python": [
+          "functools.reduce"
+        ],
+        "gleam": [
+          "list.fold"
+        ],
+        "grain": [
+          "List.reduce"
+        ],
+        "fsharp": [
+          "List.fold"
+        ],
+        "csharp": [
+          "Aggregate"
+        ],
+        "cpp": [
+          "accumulate",
+          "fold_left",
+          "fold_left_first",
+          "fold_right",
+          "fold_right_last",
+          "reduce"
+        ],
+        "clojure": [
+          "reduce"
+        ],
+        "common_lisp": [
+          "reduce"
+        ],
+        "d": [
+          "reduce",
+          "fold"
+        ],
+        "elixir": [
+          "reduce"
+        ],
+        "java": [
+          "reduce"
+        ],
+        "julia": [
+          "reduce"
+        ],
+        "kotlin": [
+          "reduce",
+          "fold"
+        ],
+        "racket": [
+          "foldl"
+        ],
+        "ruby": [
+          "reduce",
+          "inject"
+        ],
+        "scala": [
+          "fold",
+          "reduce"
+        ]
+      }
+    },
+    "foldl'": {
+      "conceptId": "seq.fold_left",
+      "summary": "Reduce a sequence from left to right with an accumulator",
+      "aliases": [
+        "accumulate",
+        "Aggregate",
+        "fold",
+        "fold_left",
+        "fold_left_first",
+        "fold_right",
+        "fold_right_last",
+        "foldl",
+        "foldLeft",
+        "inject",
+        "reduce"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.foldLeft",
+          "Vector.foldLeft"
+        ],
+        "sml": [
+          "List.foldl",
+          "Vector.foldl"
+        ],
+        "ocaml": [
+          "List.fold_left"
+        ],
+        "rust": [
+          "Iterator::fold"
+        ],
+        "js": [
+          "Array.prototype.reduce"
+        ],
+        "python": [
+          "functools.reduce"
+        ],
+        "gleam": [
+          "list.fold"
+        ],
+        "grain": [
+          "List.reduce"
+        ],
+        "fsharp": [
+          "List.fold"
+        ],
+        "csharp": [
+          "Aggregate"
+        ],
+        "cpp": [
+          "accumulate",
+          "fold_left",
+          "fold_left_first",
+          "fold_right",
+          "fold_right_last",
+          "reduce"
+        ],
+        "clojure": [
+          "reduce"
+        ],
+        "common_lisp": [
+          "reduce"
+        ],
+        "d": [
+          "reduce",
+          "fold"
+        ],
+        "elixir": [
+          "reduce"
+        ],
+        "java": [
+          "reduce"
+        ],
+        "julia": [
+          "reduce"
+        ],
+        "kotlin": [
+          "reduce",
+          "fold"
+        ],
+        "racket": [
+          "foldl"
+        ],
+        "ruby": [
+          "reduce",
+          "inject"
+        ],
+        "scala": [
+          "fold",
+          "reduce"
+        ]
+      }
+    },
+    "foldr": {
+      "conceptId": "seq.fold_right",
+      "summary": "Reduce a sequence from right to left with an accumulator",
+      "aliases": [
+        "fold_right",
+        "foldBack",
+        "foldRight",
+        "reduceRight",
+        "rfold"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.foldRight",
+          "Vector.foldRight"
+        ],
+        "sml": [
+          "List.foldr",
+          "Vector.foldr"
+        ],
+        "ocaml": [
+          "List.fold_right"
+        ],
+        "rust": [
+          "DoubleEndedIterator::rfold"
+        ],
+        "js": [
+          "Array.prototype.reduceRight"
+        ],
+        "gleam": [
+          "list.fold_right"
+        ],
+        "grain": [
+          "List.reduceRight"
+        ],
+        "fsharp": [
+          "List.foldBack"
+        ]
+      }
+    },
+    "mapM_": {
+      "conceptId": "seq.for_each",
+      "summary": "Apply a side-effecting function to every element",
+      "aliases": [
+        "app",
+        "each",
+        "for_each",
+        "forEach",
+        "iter"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.forEach",
+          "Vector.forEach"
+        ],
+        "sml": [
+          "List.app",
+          "Vector.app"
+        ],
+        "ocaml": [
+          "List.iter"
+        ],
+        "rust": [
+          "Iterator::for_each"
+        ],
+        "js": [
+          "Array.prototype.forEach"
+        ],
+        "gleam": [
+          "list.each"
+        ],
+        "grain": [
+          "List.forEach"
+        ],
+        "fsharp": [
+          "List.iter"
+        ]
+      }
+    },
+    "null": {
+      "conceptId": "seq.is_empty",
+      "summary": "Test whether a sequence has no elements",
+      "aliases": [
+        "is_empty",
+        "isEmpty"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.isEmpty"
+        ],
+        "sml": [
+          "List.null"
+        ],
+        "ocaml": [
+          "List.is_empty"
+        ],
+        "rust": [
+          "Vec::is_empty"
+        ],
+        "gleam": [
+          "list.is_empty"
+        ],
+        "grain": [
+          "List.isEmpty"
+        ],
+        "fsharp": [
+          "List.isEmpty"
+        ]
+      }
+    },
+    "head": {
+      "conceptId": "seq.head",
+      "summary": "Return the first element of a sequence",
+      "aliases": [
+        "first",
+        "hd"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.head"
+        ],
+        "sml": [
+          "List.hd"
+        ],
+        "ocaml": [
+          "List.hd"
+        ],
+        "rust": [
+          "slice::first"
+        ],
+        "gleam": [
+          "list.first"
+        ],
+        "grain": [
+          "List.head"
+        ],
+        "fsharp": [
+          "List.head"
+        ]
+      }
+    },
+    "tail": {
+      "conceptId": "seq.tail",
+      "summary": "Return all elements after the first",
+      "aliases": [
+        "rest",
+        "tl"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.tail"
+        ],
+        "sml": [
+          "List.tl"
+        ],
+        "ocaml": [
+          "List.tl"
+        ],
+        "gleam": [
+          "list.rest"
+        ],
+        "grain": [
+          "List.tail"
+        ],
+        "fsharp": [
+          "List.tail"
+        ]
+      }
+    },
+    "reverse": {
+      "conceptId": "seq.reverse",
+      "summary": "Reverse the order of elements in a sequence",
+      "aliases": [
+        "rev",
+        "reversed"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.reverse"
+        ],
+        "sml": [
+          "List.rev"
+        ],
+        "ocaml": [
+          "List.rev"
+        ],
+        "rust": [
+          "Iterator::rev"
+        ],
+        "js": [
+          "Array.prototype.reverse"
+        ],
+        "python": [
+          "reversed",
+          "reverse"
+        ],
+        "gleam": [
+          "list.reverse"
+        ],
+        "grain": [
+          "List.reverse"
+        ],
+        "csharp": [
+          "Reverse"
+        ],
+        "cpp": [
+          "reverse"
+        ],
+        "julia": [
+          "reverse"
+        ]
+      }
+    },
+    "concat": {
+      "conceptId": "seq.concat",
+      "summary": "Flatten a sequence of sequences into one sequence",
+      "aliases": [
+        "filter",
+        "flat",
+        "flatten",
+        "from_iterable",
+        "join",
+        "joinTo",
+        "mkString"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.concat",
+          "Vector.concat"
+        ],
+        "sml": [
+          "List.concat",
+          "Vector.concat"
+        ],
+        "ocaml": [
+          "List.concat",
+          "List.flatten"
+        ],
+        "rust": [
+          "Iterator::flatten",
+          "join",
+          "concat"
+        ],
+        "js": [
+          "Array.prototype.flat",
+          "join"
+        ],
+        "python": [
+          "itertools.chain.from_iterable",
+          "join"
+        ],
+        "gleam": [
+          "list.flatten"
+        ],
+        "grain": [
+          "List.flatten"
+        ],
+        "erlang": [
+          "filter"
+        ],
+        "csharp": [
+          "join"
+        ],
+        "cpp": [
+          "join"
+        ],
+        "clojure": [
+          "join"
+        ],
+        "d": [
+          "join"
+        ],
+        "julia": [
+          "join"
+        ],
+        "kotlin": [
+          "joinTo"
+        ],
+        "racket": [
+          "join"
+        ],
+        "ruby": [
+          "join"
+        ],
+        "scala": [
+          "flatten",
+          "mkString"
+        ]
+      }
+    },
+    "length": {
+      "conceptId": "seq.length",
+      "summary": "Return the number of elements in a sequence",
+      "aliases": [
+        "len",
+        "length32"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.length",
+          "List.length32",
+          "Vector.length"
+        ],
+        "sml": [
+          "List.length",
+          "Vector.length"
+        ],
+        "ocaml": [
+          "List.length"
+        ],
+        "rust": [
+          "Vec::len"
+        ],
+        "python": [
+          "len"
+        ],
+        "gleam": [
+          "list.length"
+        ],
+        "grain": [
+          "List.length"
+        ]
+      }
+    },
+    "take": {
+      "conceptId": "seq.take",
+      "summary": "Take the first n elements of a sequence",
+      "aliases": [
+        "take32"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.take",
+          "List.take32"
+        ],
+        "sml": [
+          "List.take"
+        ],
+        "rust": [
+          "Iterator::take"
+        ],
+        "gleam": [
+          "list.take"
+        ],
+        "grain": [
+          "List.take"
+        ],
+        "cpp": [
+          "take"
+        ],
+        "js": [
+          "take"
+        ],
+        "julia": [
+          "take"
+        ],
+        "scala": [
+          "take"
+        ]
+      }
+    },
+    "drop": {
+      "conceptId": "seq.drop",
+      "summary": "Drop the first n elements of a sequence",
+      "aliases": [
+        "drop32",
+        "skip"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.drop",
+          "List.drop32"
+        ],
+        "sml": [
+          "List.drop"
+        ],
+        "rust": [
+          "Iterator::skip"
+        ],
+        "gleam": [
+          "list.drop"
+        ],
+        "grain": [
+          "List.drop"
+        ],
+        "cpp": [
+          "drop"
+        ],
+        "js": [
+          "drop"
+        ],
+        "julia": [
+          "drop"
+        ],
+        "scala": [
+          "drop"
+        ]
+      }
+    },
+    "takeWhile": {
+      "conceptId": "seq.take_while",
+      "summary": "Take the longest leading prefix satisfying a predicate",
+      "aliases": [
+        "take_while"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.takeWhile"
+        ],
+        "rust": [
+          "Iterator::take_while"
+        ],
+        "python": [
+          "itertools.takewhile"
+        ],
+        "gleam": [
+          "list.take_while"
+        ],
+        "grain": [
+          "List.takeWhile"
+        ]
+      }
+    },
+    "dropWhile": {
+      "conceptId": "seq.drop_while",
+      "summary": "Drop the longest leading prefix satisfying a predicate",
+      "aliases": [
+        "drop_while",
+        "skip_while"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.dropWhile"
+        ],
+        "rust": [
+          "Iterator::skip_while"
+        ],
+        "python": [
+          "itertools.dropwhile"
+        ],
+        "gleam": [
+          "list.drop_while"
+        ],
+        "grain": [
+          "List.dropWhile"
+        ]
+      }
+    },
+    "partition": {
+      "conceptId": "seq.partition",
+      "summary": "Split elements into matching and non-matching lists",
+      "aliases": [
+        "part",
+        "partition_copy",
+        "split_with"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.partition"
+        ],
+        "sml": [
+          "List.partition"
+        ],
+        "ocaml": [
+          "List.partition"
+        ],
+        "rust": [
+          "Iterator::partition"
+        ],
+        "gleam": [
+          "list.partition"
+        ],
+        "grain": [
+          "List.part"
+        ],
+        "cpp": [
+          "partition_copy"
+        ],
+        "elixir": [
+          "split_with"
+        ],
+        "julia": [
+          "partition"
+        ],
+        "kotlin": [
+          "partition"
+        ],
+        "python": [
+          "partition"
+        ],
+        "racket": [
+          "partition"
+        ],
+        "ruby": [
+          "partition"
+        ],
+        "scala": [
+          "partition"
+        ]
+      }
+    },
+    "any": {
+      "conceptId": "seq.exists",
+      "summary": "Return true if any element satisfies a predicate",
+      "aliases": [
+        "any_of",
+        "any?",
+        "exists",
+        "memf",
+        "some"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.exists",
+          "Vector.exists"
+        ],
+        "sml": [
+          "List.exists",
+          "Vector.exists"
+        ],
+        "ocaml": [
+          "List.exists"
+        ],
+        "rust": [
+          "Iterator::any"
+        ],
+        "js": [
+          "Array.prototype.some",
+          "any"
+        ],
+        "python": [
+          "any"
+        ],
+        "gleam": [
+          "list.any"
+        ],
+        "grain": [
+          "List.some"
+        ],
+        "cpp": [
+          "any_of"
+        ],
+        "clojure": [
+          "some"
+        ],
+        "d": [
+          "any"
+        ],
+        "elixir": [
+          "any?"
+        ],
+        "julia": [
+          "any"
+        ],
+        "kotlin": [
+          "any"
+        ],
+        "racket": [
+          "memf"
+        ],
+        "ruby": [
+          "any?"
+        ],
+        "scala": [
+          "exists"
+        ]
+      }
+    },
+    "all": {
+      "conceptId": "seq.all",
+      "summary": "Return true if every element satisfies a predicate",
+      "aliases": [
+        "all_of",
+        "all?",
+        "allMatch",
+        "any",
+        "every",
+        "every?",
+        "foldl",
+        "for_all",
+        "forall",
+        "map",
+        "max",
+        "min"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.all",
+          "Vector.all"
+        ],
+        "sml": [
+          "List.all",
+          "Vector.all"
+        ],
+        "ocaml": [
+          "List.for_all"
+        ],
+        "rust": [
+          "Iterator::all"
+        ],
+        "js": [
+          "Array.prototype.every",
+          "all"
+        ],
+        "python": [
+          "all"
+        ],
+        "gleam": [
+          "list.all"
+        ],
+        "grain": [
+          "List.every"
+        ],
+        "erlang": [
+          "foldl",
+          "map",
+          "any",
+          "all",
+          "max",
+          "min"
+        ],
+        "csharp": [
+          "All"
+        ],
+        "cpp": [
+          "all_of"
+        ],
+        "clojure": [
+          "every?"
+        ],
+        "common_lisp": [
+          "every"
+        ],
+        "d": [
+          "all"
+        ],
+        "elixir": [
+          "all?"
+        ],
+        "java": [
+          "allMatch"
+        ],
+        "julia": [
+          "all"
+        ],
+        "kotlin": [
+          "all"
+        ],
+        "ruby": [
+          "all"
+        ],
+        "scala": [
+          "forall"
+        ]
+      }
+    },
+    "sortBy": {
+      "conceptId": "seq.sort_by",
+      "summary": "Sort elements according to a comparator function",
+      "aliases": [
+        "sort",
+        "sort_by",
+        "sorted",
+        "toSorted"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.sortBy"
+        ],
+        "ocaml": [
+          "List.sort"
+        ],
+        "rust": [
+          "slice::sort_by"
+        ],
+        "js": [
+          "Array.prototype.sort",
+          "Array.prototype.toSorted"
+        ],
+        "python": [
+          "sorted"
+        ],
+        "gleam": [
+          "list.sort"
+        ],
+        "grain": [
+          "List.sort"
+        ]
+      }
+    },
+    "zipWith": {
+      "conceptId": "seq.zip_with",
+      "summary": "Combine corresponding elements of two sequences",
+      "aliases": [
+        "map",
+        "map2",
+        "transform",
+        "zip_transform"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.zipWith",
+          "ListPair.map"
+        ],
+        "sml": [
+          "ListPair.map"
+        ],
+        "ocaml": [
+          "List.map2"
+        ],
+        "gleam": [
+          "list.map2"
+        ],
+        "cpp": [
+          "transform",
+          "zip_transform"
+        ],
+        "clojure": [
+          "map"
+        ],
+        "js": [
+          "map"
+        ],
+        "racket": [
+          "map"
+        ]
+      }
+    },
+    "indexed": {
+      "conceptId": "seq.enumerate",
+      "summary": "Pair each element with its 0-based index",
+      "aliases": [
+        "addIndex",
+        "enumerate",
+        "index_map",
+        "map-indexed",
+        "Select",
+        "with_index",
+        "withIndex",
+        "zipWithIndex"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.enumerate"
+        ],
+        "rust": [
+          "Iterator::enumerate"
+        ],
+        "python": [
+          "enumerate"
+        ],
+        "gleam": [
+          "list.index_map"
+        ],
+        "scala": [
+          "Iterable.zipWithIndex"
+        ],
+        "csharp": [
+          "Select"
+        ],
+        "cpp": [
+          "enumerate"
+        ],
+        "clojure": [
+          "map-indexed"
+        ],
+        "d": [
+          "enumerate"
+        ],
+        "elixir": [
+          "with_index"
+        ],
+        "js": [
+          "addIndex"
+        ],
+        "julia": [
+          "enumerate"
+        ],
+        "kotlin": [
+          "withIndex"
+        ],
+        "racket": [
+          "enumerate",
+          "indexed"
+        ],
+        "ruby": [
+          "with_index"
+        ]
+      }
+    },
+    "chunksOf": {
+      "conceptId": "seq.chunks",
+      "summary": "Split a sequence into contiguous chunks of size n",
+      "aliases": [
+        "chunk",
+        "chunked",
+        "chunks",
+        "grouped",
+        "partition",
+        "sized_chunk",
+        "splitEvery"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.chunks"
+        ],
+        "rust": [
+          "slice::chunks"
+        ],
+        "gleam": [
+          "list.sized_chunk"
+        ],
+        "scala": [
+          "Iterable.grouped"
+        ],
+        "cpp": [
+          "chunk"
+        ],
+        "clojure": [
+          "partition"
+        ],
+        "d": [
+          "chunks"
+        ],
+        "js": [
+          "splitEvery"
+        ],
+        "kotlin": [
+          "chunked"
+        ]
+      }
+    },
+    "transpose": {
+      "conceptId": "seq.transpose",
+      "summary": "Transpose rows and columns of a 2D sequence",
+      "aliases": [
+        "transposed",
+        "zip(*)"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.transpose"
+        ],
+        "gleam": [
+          "list.transpose"
+        ],
+        "scala": [
+          "Iterable.transpose"
+        ],
+        "clojure": [
+          "transpose"
+        ],
+        "d": [
+          "transposed"
+        ],
+        "elixir": [
+          "transpose"
+        ],
+        "julia": [
+          "transpose"
+        ],
+        "python": [
+          "zip(*)",
+          "transpose"
+        ],
+        "ruby": [
+          "transpose"
+        ]
+      }
+    },
+    "count": {
+      "conceptId": "seq.count",
+      "summary": "Count elements matching a predicate",
+      "aliases": [
+        "Counter",
+        "counts",
+        "frequencies",
+        "value_counts"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.count"
+        ],
+        "rust": [
+          "Iterator::count",
+          "counts"
+        ],
+        "gleam": [
+          "list.count"
+        ],
+        "grain": [
+          "List.count"
+        ],
+        "clojure": [
+          "frequencies"
+        ],
+        "js": [
+          "count"
+        ],
+        "python": [
+          "Counter",
+          "value_counts"
+        ],
+        "racket": [
+          "frequencies"
+        ]
+      }
+    },
+    "findIndex": {
+      "conceptId": "seq.find_index",
+      "summary": "Find the 0-based index of the first matching element",
+      "aliases": [
+        "find_index",
+        "position"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.findIndex"
+        ],
+        "ocaml": [
+          "List.find_index"
+        ],
+        "rust": [
+          "Iterator::position"
+        ],
+        "js": [
+          "Array.prototype.findIndex"
+        ],
+        "grain": [
+          "List.findIndex"
+        ]
+      }
+    },
+    "scanl": {
+      "conceptId": "seq.scan_left",
+      "summary": "Produce running prefix fold values from left to right",
+      "aliases": [
+        "accumulate",
+        "cumsum",
+        "cumulativeFold",
+        "inclusive_scan",
+        "partial_sum",
+        "reductions",
+        "runningFold",
+        "runningReduce",
+        "scan",
+        "scanLeft"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.scanLeft"
+        ],
+        "rust": [
+          "Iterator::scan"
+        ],
+        "python": [
+          "itertools.accumulate",
+          "cumsum"
+        ],
+        "gleam": [
+          "list.scan"
+        ],
+        "cpp": [
+          "inclusive_scan",
+          "partial_sum"
+        ],
+        "clojure": [
+          "reductions"
+        ],
+        "d": [
+          "cumulativeFold"
+        ],
+        "elixir": [
+          "scan"
+        ],
+        "js": [
+          "scan"
+        ],
+        "kotlin": [
+          "runningReduce",
+          "runningFold"
+        ],
+        "scala": [
+          "scan"
+        ]
+      }
+    },
+    "scanl1": {
+      "conceptId": "seq.scan_left",
+      "summary": "Produce running prefix fold values from left to right",
+      "aliases": [
+        "accumulate",
+        "cumsum",
+        "cumulativeFold",
+        "inclusive_scan",
+        "partial_sum",
+        "reductions",
+        "runningFold",
+        "runningReduce",
+        "scan",
+        "scanLeft"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.scanLeft"
+        ],
+        "rust": [
+          "Iterator::scan"
+        ],
+        "python": [
+          "itertools.accumulate",
+          "cumsum"
+        ],
+        "gleam": [
+          "list.scan"
+        ],
+        "cpp": [
+          "inclusive_scan",
+          "partial_sum"
+        ],
+        "clojure": [
+          "reductions"
+        ],
+        "d": [
+          "cumulativeFold"
+        ],
+        "elixir": [
+          "scan"
+        ],
+        "js": [
+          "scan"
+        ],
+        "kotlin": [
+          "runningReduce",
+          "runningFold"
+        ],
+        "scala": [
+          "scan"
+        ]
+      }
+    },
+    "intersperse": {
+      "conceptId": "seq.intersperse",
+      "summary": "Insert a separator between adjacent elements",
+      "aliases": [
+        "add-between"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.intersperse"
+        ],
+        "gleam": [
+          "list.intersperse"
+        ],
+        "elixir": [
+          "intersperse"
+        ],
+        "js": [
+          "intersperse"
+        ],
+        "racket": [
+          "intersperse",
+          "add-between"
+        ],
+        "rust": [
+          "intersperse"
+        ]
+      }
+    },
+    "replicate": {
+      "conceptId": "seq.repeat",
+      "summary": "Create a sequence containing n copies of a value",
+      "aliases": [
+        "init",
+        "repeat",
+        "repeat_n",
+        "repeat32",
+        "tabulate"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.repeat",
+          "List.repeat32"
+        ],
+        "gleam": [
+          "list.repeat"
+        ],
+        "grain": [
+          "List.init"
+        ],
+        "csharp": [
+          "repeat"
+        ],
+        "cpp": [
+          "repeat_n"
+        ],
+        "js": [
+          "repeat"
+        ],
+        "julia": [
+          "repeat"
+        ],
+        "scala": [
+          "tabulate"
+        ]
+      }
+    },
+    "intercalate": {
+      "conceptId": "str.join",
+      "summary": "Join a list of strings with a separator",
+      "aliases": [
+        "concat",
+        "concatWith",
+        "join"
+      ],
+      "equivalents": {
+        "workman": [
+          "String.concatWith"
+        ],
+        "sml": [
+          "String.concatWith"
+        ],
+        "ocaml": [
+          "String.concat"
+        ],
+        "rust": [
+          "slice::join"
+        ],
+        "js": [
+          "Array.prototype.join"
+        ],
+        "python": [
+          "str.join"
+        ],
+        "gleam": [
+          "string.join"
+        ],
+        "grain": [
+          "Array.join"
+        ]
+      }
+    },
+    "isPrefixOf": {
+      "conceptId": "str.starts_with",
+      "summary": "Test whether a string begins with a prefix",
+      "aliases": [
+        "isPrefix",
+        "starts_with",
+        "startswith",
+        "startsWith"
+      ],
+      "equivalents": {
+        "workman": [
+          "String.isPrefix",
+          "Text.isPrefix"
+        ],
+        "sml": [
+          "String.isPrefix"
+        ],
+        "ocaml": [
+          "String.starts_with"
+        ],
+        "rust": [
+          "str::starts_with"
+        ],
+        "js": [
+          "String.prototype.startsWith"
+        ],
+        "python": [
+          "str.startswith"
+        ],
+        "gleam": [
+          "string.starts_with"
+        ],
+        "grain": [
+          "String.startsWith"
+        ]
+      }
+    },
+    "isSuffixOf": {
+      "conceptId": "str.ends_with",
+      "summary": "Test whether a string ends with a suffix",
+      "aliases": [
+        "ends_with",
+        "endswith",
+        "endsWith",
+        "isSuffix"
+      ],
+      "equivalents": {
+        "workman": [
+          "String.isSuffix",
+          "Text.isSuffix"
+        ],
+        "sml": [
+          "String.isSuffix"
+        ],
+        "ocaml": [
+          "String.ends_with"
+        ],
+        "rust": [
+          "str::ends_with"
+        ],
+        "js": [
+          "String.prototype.endsWith"
+        ],
+        "python": [
+          "str.endswith"
+        ],
+        "gleam": [
+          "string.ends_with"
+        ],
+        "grain": [
+          "String.endsWith"
+        ]
+      }
+    },
+    "isInfixOf": {
+      "conceptId": "str.contains",
+      "summary": "Test whether a substring occurs anywhere in a string",
+      "aliases": [
+        "contains",
+        "includes",
+        "isSubstring"
+      ],
+      "equivalents": {
+        "workman": [
+          "String.isSubstring",
+          "Text.isSubstring"
+        ],
+        "sml": [
+          "String.isSubstring"
+        ],
+        "rust": [
+          "str::contains"
+        ],
+        "js": [
+          "String.prototype.includes"
+        ],
+        "gleam": [
+          "string.contains"
+        ],
+        "grain": [
+          "String.contains"
+        ]
+      }
+    },
+    "lines": {
+      "conceptId": "str.lines",
+      "summary": "Split text into lines on LF / CRLF",
+      "aliases": [
+        "splitlines"
+      ],
+      "equivalents": {
+        "workman": [
+          "String.lines",
+          "Text.lines"
+        ],
+        "rust": [
+          "str::lines"
+        ],
+        "python": [
+          "str.splitlines"
+        ]
+      }
+    },
+    "stripPrefix": {
+      "conceptId": "str.strip_prefix",
+      "summary": "Remove a leading prefix if present",
+      "aliases": [
+        "removeprefix",
+        "strip_prefix"
+      ],
+      "equivalents": {
+        "workman": [
+          "String.stripPrefix",
+          "Text.stripPrefix"
+        ],
+        "rust": [
+          "str::strip_prefix"
+        ],
+        "python": [
+          "str.removeprefix"
+        ]
+      }
+    }
+  }
+}

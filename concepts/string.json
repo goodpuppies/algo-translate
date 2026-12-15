@@ -1,0 +1,164 @@
+{
+  "category": "string",
+  "concepts": [
+    {
+      "id": "str.join",
+      "summary": "Join a list of strings with a separator",
+      "category": "string",
+      "signature": "(Seq<String>, String) -> String",
+      "langs": {
+        "workman": [{ "symbol": "String.concatWith" }],
+        "sml": [{ "symbol": "String.concatWith" }],
+        "ocaml": [{ "symbol": "String.concat" }],
+        "haskell": [{ "symbol": "intercalate", "lib": "Data.List" }],
+        "rust": [{ "symbol": "slice::join" }],
+        "js": [{ "symbol": "Array.prototype.join" }],
+        "python": [{ "symbol": "str.join", "lib": "builtins" }],
+        "gleam": [{ "symbol": "string.join" }],
+        "grain": [{ "symbol": "Array.join" }]
+      }
+    },
+    {
+      "id": "str.starts_with",
+      "summary": "Test whether a string begins with a prefix",
+      "category": "string",
+      "signature": "(String, String) -> Result<Bool, E>",
+      "langs": {
+        "workman": [{ "symbol": "String.isPrefix" }, { "symbol": "Text.isPrefix" }],
+        "sml": [{ "symbol": "String.isPrefix" }],
+        "ocaml": [{ "symbol": "String.starts_with" }],
+        "haskell": [{ "symbol": "isPrefixOf", "lib": "Data.List" }],
+        "rust": [{ "symbol": "str::starts_with" }],
+        "js": [{ "symbol": "String.prototype.startsWith" }],
+        "python": [{ "symbol": "str.startswith", "lib": "builtins" }],
+        "gleam": [{ "symbol": "string.starts_with" }],
+        "grain": [{ "symbol": "String.startsWith" }]
+      }
+    },
+    {
+      "id": "str.ends_with",
+      "summary": "Test whether a string ends with a suffix",
+      "category": "string",
+      "signature": "(String, String) -> Result<Bool, E>",
+      "langs": {
+        "workman": [{ "symbol": "String.isSuffix" }, { "symbol": "Text.isSuffix" }],
+        "sml": [{ "symbol": "String.isSuffix" }],
+        "ocaml": [{ "symbol": "String.ends_with" }],
+        "haskell": [{ "symbol": "isSuffixOf", "lib": "Data.List" }],
+        "rust": [{ "symbol": "str::ends_with" }],
+        "js": [{ "symbol": "String.prototype.endsWith" }],
+        "python": [{ "symbol": "str.endswith", "lib": "builtins" }],
+        "gleam": [{ "symbol": "string.ends_with" }],
+        "grain": [{ "symbol": "String.endsWith" }]
+      }
+    },
+    {
+      "id": "str.contains",
+      "summary": "Test whether a substring occurs anywhere in a string",
+      "category": "string",
+      "signature": "(String, String) -> Result<Bool, E>",
+      "langs": {
+        "workman": [{ "symbol": "String.isSubstring" }, { "symbol": "Text.isSubstring" }],
+        "sml": [{ "symbol": "String.isSubstring" }],
+        "haskell": [{ "symbol": "isInfixOf", "lib": "Data.List" }],
+        "rust": [{ "symbol": "str::contains" }],
+        "js": [{ "symbol": "String.prototype.includes" }],
+        "gleam": [{ "symbol": "string.contains" }],
+        "grain": [{ "symbol": "String.contains" }]
+      }
+    },
+    {
+      "id": "str.split",
+      "summary": "Split a string on a literal delimiter substring",
+      "category": "string",
+      "signature": "(String, String) -> Result<Seq<String>, E>",
+      "langs": {
+        "workman": [{ "symbol": "String.split" }, { "symbol": "Text.split" }],
+        "rust": [{ "symbol": "str::split" }],
+        "js": [{ "symbol": "String.prototype.split" }],
+        "python": [{ "symbol": "str.split", "lib": "builtins" }],
+        "gleam": [{ "symbol": "string.split" }],
+        "grain": [{ "symbol": "String.split" }]
+      }
+    },
+    {
+      "id": "str.lines",
+      "summary": "Split text into lines on LF / CRLF",
+      "category": "string",
+      "signature": "String -> Result<Seq<String>, E>",
+      "langs": {
+        "workman": [{ "symbol": "String.lines" }, { "symbol": "Text.lines" }],
+        "haskell": [{ "symbol": "lines", "lib": "Data.String" }],
+        "rust": [{ "symbol": "str::lines" }],
+        "python": [{ "symbol": "str.splitlines", "lib": "builtins" }]
+      }
+    },
+    {
+      "id": "str.trim_space",
+      "summary": "Remove leading and trailing ASCII whitespace",
+      "category": "string",
+      "signature": "String -> Result<String, E>",
+      "langs": {
+        "workman": [{ "symbol": "String.trimSpace" }, { "symbol": "Text.trimSpace" }],
+        "ocaml": [{ "symbol": "String.trim" }],
+        "rust": [{ "symbol": "str::trim" }],
+        "js": [{ "symbol": "String.prototype.trim" }],
+        "python": [{ "symbol": "str.strip", "lib": "builtins" }],
+        "gleam": [{ "symbol": "string.trim" }],
+        "grain": [{ "symbol": "String.trim" }]
+      }
+    },
+    {
+      "id": "str.replace",
+      "summary": "Replace all occurrences of a substring",
+      "category": "string",
+      "signature": "(String, String, String) -> Result<String, E>",
+      "langs": {
+        "workman": [{ "symbol": "String.replace" }, { "symbol": "Text.replace" }],
+        "rust": [{ "symbol": "str::replace" }],
+        "js": [{ "symbol": "String.prototype.replaceAll" }],
+        "python": [{ "symbol": "str.replace", "lib": "builtins" }],
+        "gleam": [{ "symbol": "string.replace" }],
+        "grain": [{ "symbol": "String.replaceAll" }]
+      }
+    },
+    {
+      "id": "str.size",
+      "summary": "Return the length of a string",
+      "category": "string",
+      "signature": "String -> Result<Int, E>",
+      "langs": {
+        "workman": [{ "symbol": "String.size" }, { "symbol": "String.size32" }, { "symbol": "Text.size" }, { "symbol": "Text.size32" }],
+        "sml": [{ "symbol": "String.size" }],
+        "ocaml": [{ "symbol": "String.length" }],
+        "rust": [{ "symbol": "str::len" }],
+        "python": [{ "symbol": "len", "lib": "builtins" }],
+        "gleam": [{ "symbol": "string.length" }],
+        "grain": [{ "symbol": "String.length" }]
+      }
+    },
+    {
+      "id": "str.strip_prefix",
+      "summary": "Remove a leading prefix if present",
+      "category": "string",
+      "signature": "(String, String) -> Result<Option<String>, E>",
+      "langs": {
+        "workman": [{ "symbol": "String.stripPrefix" }, { "symbol": "Text.stripPrefix" }],
+        "haskell": [{ "symbol": "stripPrefix", "lib": "Data.List" }],
+        "rust": [{ "symbol": "str::strip_prefix" }],
+        "python": [{ "symbol": "str.removeprefix", "lib": "builtins" }]
+      }
+    },
+    {
+      "id": "str.strip_suffix",
+      "summary": "Remove a trailing suffix if present",
+      "category": "string",
+      "signature": "(String, String) -> Result<Option<String>, E>",
+      "langs": {
+        "workman": [{ "symbol": "String.stripSuffix" }, { "symbol": "Text.stripSuffix" }],
+        "rust": [{ "symbol": "str::strip_suffix" }],
+        "python": [{ "symbol": "str.removesuffix", "lib": "builtins" }]
+      }
+    }
+  ]
+}

@@ -1,0 +1,4127 @@
+{
+  "generatedAt": "2026-12-15T10:11:05.429Z",
+  "count": 68,
+  "concepts": [
+    {
+      "id": "map.has",
+      "summary": "Test whether a key is present in a map",
+      "category": "map_set",
+      "signature": "(Map<K, V>, K) -> Bool",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Map.has"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "Map.S.mem"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "member",
+            "lib": "Data.Map"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "BTreeMap::contains_key"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Map.prototype.has"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "dict.has_key"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "Map.contains"
+          }
+        ]
+      }
+    },
+    {
+      "id": "map.set",
+      "summary": "Insert or overwrite a key-value entry in a map",
+      "category": "map_set",
+      "signature": "(Map<K, V>, K, V) -> Map<K, V>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Map.set"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "Map.S.add"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "insert",
+            "lib": "Data.Map"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "BTreeMap::insert"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Map.prototype.set"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "dict.insert"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "Map.set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "map.remove",
+      "summary": "Remove a key from a map",
+      "category": "map_set",
+      "signature": "(Map<K, V>, K) -> Map<K, V>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Map.remove"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "Map.S.remove"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "delete",
+            "lib": "Data.Map"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "BTreeMap::remove"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Map.prototype.delete"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "dict.delete"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "Map.remove"
+          }
+        ]
+      }
+    },
+    {
+      "id": "map.update",
+      "summary": "Insert, modify, or delete a key's value via Option -> Option",
+      "category": "map_set",
+      "signature": "(Map<K, V>, K, Option<V> -> Option<V>) -> Map<K, V>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Map.update"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "Map.S.update"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "alter",
+            "lib": "Data.Map"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "dict.upsert"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "Map.update"
+          }
+        ]
+      }
+    },
+    {
+      "id": "map.union",
+      "summary": "Merge two maps together",
+      "category": "map_set",
+      "signature": "(Map<K, V>, Map<K, V>) -> Map<K, V>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Map.union"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "union",
+            "lib": "Data.Map"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "dict.merge"
+          }
+        ]
+      }
+    },
+    {
+      "id": "set.has",
+      "summary": "Test whether an element is a member of a set",
+      "category": "map_set",
+      "signature": "(Set<A>, A) -> Bool",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Set.has"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "Set.S.mem"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "member",
+            "lib": "Data.Set"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "BTreeSet::contains"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Set.prototype.has"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "set.contains"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "Set.contains"
+          }
+        ]
+      }
+    },
+    {
+      "id": "set.add",
+      "summary": "Insert an element into a set",
+      "category": "map_set",
+      "signature": "(Set<A>, A) -> Set<A>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Set.add"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "Set.S.add"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "insert",
+            "lib": "Data.Set"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "BTreeSet::insert"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Set.prototype.add"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "set.add",
+            "lib": "builtins"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "set.insert"
+          }
+        ]
+      }
+    },
+    {
+      "id": "set.diff",
+      "summary": "Return elements in the first set that are not in the second",
+      "category": "map_set",
+      "signature": "(Set<A>, Set<A>) -> Set<A>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Set.diff"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "Set.S.diff"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "difference",
+            "lib": "Data.Set"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "BTreeSet::difference"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "set.difference",
+            "lib": "builtins"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "set.difference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "set.intersect",
+      "summary": "Return elements present in both sets",
+      "category": "map_set",
+      "signature": "(Set<A>, Set<A>) -> Set<A>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Set.intersect"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "Set.S.inter"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "intersection",
+            "lib": "Data.Set"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "BTreeSet::intersection"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "set.intersection",
+            "lib": "builtins"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "set.intersection"
+          }
+        ]
+      }
+    },
+    {
+      "id": "int.parse",
+      "summary": "Parse an integer from a decimal string",
+      "category": "math",
+      "signature": "String -> Result<Int, E>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Int32.fromString"
+          },
+          {
+            "symbol": "Int64.fromString"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "Int.fromString"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "int_of_string_opt"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "str::parse"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "parseInt"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "int",
+            "lib": "builtins"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "int.parse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "int.gcd",
+      "summary": "Compute the greatest common divisor of two integers",
+      "category": "math",
+      "signature": "(Int, Int) -> Int",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Int32.gcd"
+          },
+          {
+            "symbol": "Int64.gcd"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "gcd",
+            "lib": "Prelude"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "math.gcd",
+            "lib": "math"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "std::gcd",
+            "lib": "<numeric>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "int.lcm",
+      "summary": "Compute the least common multiple of two integers",
+      "category": "math",
+      "signature": "(Int, Int) -> Int",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Int32.lcm"
+          },
+          {
+            "symbol": "Int64.lcm"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "lcm",
+            "lib": "Prelude"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "math.lcm",
+            "lib": "math"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "std::lcm",
+            "lib": "<numeric>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "int.clamp",
+      "summary": "Clamp a number to an inclusive [low, high] range",
+      "category": "math",
+      "signature": "(Int, Int, Int) -> Int",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Int32.clamp"
+          },
+          {
+            "symbol": "Int64.clamp"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Ord::clamp"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "std::clamp",
+            "lib": "<algorithm>"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "int.clamp"
+          }
+        ]
+      }
+    },
+    {
+      "id": "int.range",
+      "summary": "Generate an ascending range of integers",
+      "category": "math",
+      "signature": "(Int, Int) -> Seq<Int>",
+      "hoogleTranslateId": 8,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Int32.range"
+          },
+          {
+            "symbol": "Int64.range"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "range",
+            "lib": "builtins"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.range"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "std::iota",
+            "lib": "<numeric>"
+          }
+        ],
+        "clojure": [
+          {
+            "symbol": "range",
+            "lib": "core",
+            "doc": "https://clojuredocs.org/clojure.core/range"
+          }
+        ],
+        "d": [
+          {
+            "symbol": "iota",
+            "lib": "range",
+            "doc": "https://dlang.org/library/std/range/iota.html"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "range",
+            "lib": "Data.List.HT",
+            "doc": "https://hackage.haskell.org/package/utility-ht-0.0.15/docs/Data-List-HT.html#v:range"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "range",
+            "lib": "ramda",
+            "doc": "https://ramdajs.com/docs/#range"
+          }
+        ],
+        "julia": [
+          {
+            "symbol": "range",
+            "lib": "Base",
+            "doc": "https://docs.julialang.org/en/v1/base/math/#Base.range"
+          }
+        ],
+        "racket": [
+          {
+            "symbol": "range",
+            "lib": "base",
+            "doc": "https://docs.racket-lang.org/reference/pairs.html?q=enumerate#%28def._%28%28lib._racket%2Flist..rkt%29._range%29%29"
+          }
+        ],
+        "scala": [
+          {
+            "symbol": "until",
+            "lib": "Range",
+            "doc": "https://scala-lang.org/api/current/scala/collection/immutable/Range.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "opt.get_or",
+      "summary": "Extract the value from Some or return a fallback",
+      "category": "option_result",
+      "signature": "(Option<A>, A) -> A",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Option.getOr"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "Option.getOpt"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "Option.value"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "fromMaybe",
+            "lib": "Data.Maybe"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Option::unwrap_or"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "option.unwrap"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "Option.unwrapWithDefault"
+          }
+        ],
+        "fsharp": [
+          {
+            "symbol": "Option.defaultValue"
+          }
+        ]
+      }
+    },
+    {
+      "id": "opt.and_then",
+      "summary": "Chain an Option-returning function on a Some value",
+      "category": "option_result",
+      "signature": "(Option<A>, A -> Option<B>) -> Option<B>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Option.andThen"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "Option.bind"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Option::and_then"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "option.then"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "Option.flatMap"
+          }
+        ],
+        "fsharp": [
+          {
+            "symbol": "Option.bind"
+          }
+        ]
+      }
+    },
+    {
+      "id": "opt.join",
+      "summary": "Flatten a nested Option<Option<A>> into Option<A>",
+      "category": "option_result",
+      "signature": "Option<Option<A>> -> Option<A>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Option.join"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "Option.join"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "Option.join"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Option::flatten"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "option.flatten"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "Option.flatten"
+          }
+        ]
+      }
+    },
+    {
+      "id": "res.get_or",
+      "summary": "Extract the Ok value or return a fallback",
+      "category": "option_result",
+      "signature": "(Result<A, E>, A) -> A",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Result.getOr"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "Result.value"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Result::unwrap_or"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "result.unwrap"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "Result.unwrapWithDefault"
+          }
+        ],
+        "fsharp": [
+          {
+            "symbol": "Result.defaultValue"
+          }
+        ]
+      }
+    },
+    {
+      "id": "res.and_then",
+      "summary": "Chain a Result-returning function on an Ok value",
+      "category": "option_result",
+      "signature": "(Result<A, E>, A -> Result<B, E>) -> Result<B, E>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Result.andThen"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "Result.bind"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Result::and_then"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "result.try"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "Result.flatMap"
+          }
+        ],
+        "fsharp": [
+          {
+            "symbol": "Result.bind"
+          }
+        ]
+      }
+    },
+    {
+      "id": "queue.push",
+      "summary": "Enqueue an element at the back of a FIFO queue",
+      "category": "queue_heap",
+      "signature": "(Queue<A>, A) -> Queue<A>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Queue.push"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "VecDeque::push_back"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "collections.deque.append",
+            "lib": "collections"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "Queue.push"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "Queue.add"
+          },
+          {
+            "symbol": "Queue.push"
+          }
+        ]
+      }
+    },
+    {
+      "id": "queue.pop",
+      "summary": "Dequeue the front element from a FIFO queue",
+      "category": "queue_heap",
+      "signature": "Queue<A> -> Option<(A, Queue<A>)>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Queue.pop"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "VecDeque::pop_front"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "collections.deque.popleft",
+            "lib": "collections"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Array.prototype.shift"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "Queue.pop"
+          }
+        ]
+      }
+    },
+    {
+      "id": "heap.push",
+      "summary": "Insert an element into a priority queue / heap",
+      "category": "queue_heap",
+      "signature": "(Heap<A>, A) -> Heap<A>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Heap.push"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "BinaryHeap::push"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "heapq.heappush",
+            "lib": "heapq"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "PriorityQueue.push"
+          }
+        ]
+      }
+    },
+    {
+      "id": "heap.pop",
+      "summary": "Remove and return the highest-priority element from a heap",
+      "category": "queue_heap",
+      "signature": "Heap<A> -> Option<(A, Heap<A>)>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Heap.pop"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "BinaryHeap::pop"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "heapq.heappop",
+            "lib": "heapq"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "PriorityQueue.pop"
+          }
+        ]
+      }
+    },
+    {
+      "id": "heap.peek",
+      "summary": "Inspect the minimum/top element of a heap without removing it",
+      "category": "queue_heap",
+      "signature": "Heap<A> -> Option<A>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "Heap.peek"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "BinaryHeap::peek"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "PriorityQueue.peek"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.map",
+      "summary": "Transform every element of a sequence with a function",
+      "category": "seq",
+      "signature": "(Seq<A>, A -> B) -> Seq<B>",
+      "hoogleTranslateId": 2,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.map"
+          },
+          {
+            "symbol": "Vector.map"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "List.map"
+          },
+          {
+            "symbol": "Vector.map"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.map"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "map",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Iterator::map"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Array.prototype.map"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "map",
+            "lib": "builtins"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.map"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.map"
+          }
+        ],
+        "fsharp": [
+          {
+            "symbol": "List.map"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "std::transform",
+            "lib": "<algorithm>"
+          }
+        ],
+        "clojure": [
+          {
+            "symbol": "map",
+            "lib": "core",
+            "doc": "https://clojuredocs.org/clojure.core/map"
+          }
+        ],
+        "common_lisp": [
+          {
+            "symbol": "map",
+            "doc": "https://novaspec.org/cl/f_map"
+          }
+        ],
+        "d": [
+          {
+            "symbol": "map",
+            "lib": "algorithm.iteration",
+            "doc": "https://dlang.org/library/std/algorithm/iteration/map.html"
+          }
+        ],
+        "elixir": [
+          {
+            "symbol": "map",
+            "lib": "Enum",
+            "doc": "https://hexdocs.pm/elixir/Enum.html#map/2"
+          }
+        ],
+        "java": [
+          {
+            "symbol": "map",
+            "lib": "Streams",
+            "doc": "https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html#map-java.util.function.Function-"
+          }
+        ],
+        "julia": [
+          {
+            "symbol": "map",
+            "lib": "Base",
+            "doc": "https://docs.julialang.org/en/v1/base/collections/#Base.map"
+          }
+        ],
+        "kotlin": [
+          {
+            "symbol": "map",
+            "lib": "collections",
+            "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/map.html"
+          }
+        ],
+        "racket": [
+          {
+            "symbol": "map",
+            "lib": "base",
+            "doc": "https://docs.racket-lang.org/reference/pairs.html?q=map#%28def._%28%28lib._racket%2Fprivate%2Fmap..rkt%29._map%29%29"
+          }
+        ],
+        "ruby": [
+          {
+            "symbol": "map",
+            "lib": "Enumerable",
+            "doc": "https://apidock.com/ruby/Enumerable/map"
+          }
+        ],
+        "scala": [
+          {
+            "symbol": "map",
+            "lib": "various",
+            "doc": "https://scala-lang.org/api/current/scala/collection/IterableOps.html#map-5d3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.filter",
+      "summary": "Keep only elements satisfying a predicate",
+      "category": "seq",
+      "signature": "(Seq<A>, A -> Bool) -> Seq<A>",
+      "hoogleTranslateId": 3,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.filter"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "List.filter"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.filter"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "filter",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Iterator::filter"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Array.prototype.filter"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "filter",
+            "lib": "builtins"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.filter"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.filter"
+          }
+        ],
+        "fsharp": [
+          {
+            "symbol": "List.filter"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "std::copy_if",
+            "lib": "<algorithm>"
+          },
+          {
+            "symbol": "filter",
+            "lib": "range-v3",
+            "doc": "https://ericniebler.github.io/range-v3/index.html#tutorial-views"
+          }
+        ],
+        "csharp": [
+          {
+            "symbol": "Where",
+            "lib": "Enumerable",
+            "doc": "https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.where?view=netcore-3.1"
+          }
+        ],
+        "clojure": [
+          {
+            "symbol": "filter",
+            "lib": "core",
+            "doc": "https://clojuredocs.org/clojure.core/filter"
+          }
+        ],
+        "d": [
+          {
+            "symbol": "filter",
+            "lib": "algorithm",
+            "doc": "https://dlang.org/library/std/algorithm/iteration/filter.html"
+          }
+        ],
+        "elixir": [
+          {
+            "symbol": "filter",
+            "lib": "Enum",
+            "doc": "https://hexdocs.pm/elixir/Enum.html#filter/2"
+          }
+        ],
+        "java": [
+          {
+            "symbol": "filter",
+            "lib": "Streams",
+            "doc": "https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html#filter-java.util.function.Predicate-"
+          }
+        ],
+        "julia": [
+          {
+            "symbol": "filter",
+            "lib": "Base",
+            "doc": "https://docs.julialang.org/en/v1/base/collections/#Base.filter"
+          }
+        ],
+        "kotlin": [
+          {
+            "symbol": "filter",
+            "lib": "collections",
+            "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/filter.html"
+          }
+        ],
+        "racket": [
+          {
+            "symbol": "filter",
+            "lib": "base",
+            "doc": "https://docs.racket-lang.org/reference/pairs.html?q=filter#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._filter%29%29"
+          }
+        ],
+        "ruby": [
+          {
+            "symbol": "filter",
+            "lib": "Array",
+            "doc": "https://apidock.com/ruby/Array/filter"
+          }
+        ],
+        "scala": [
+          {
+            "symbol": "filter",
+            "lib": "various",
+            "doc": "https://scala-lang.org/api/current/scala/collection/ArrayOps.html#filter-c24"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.filter_map",
+      "summary": "Map each element to an Option and keep only the Some results",
+      "category": "seq",
+      "signature": "(Seq<A>, A -> Option<B>) -> Seq<B>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.filterMap"
+          },
+          {
+            "symbol": "Primitive.filterMap"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "List.mapPartial"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.filter_map"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "mapMaybe",
+            "lib": "Data.Maybe"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Iterator::filter_map"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.filter_map"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.filterMap"
+          }
+        ],
+        "fsharp": [
+          {
+            "symbol": "List.choose"
+          }
+        ],
+        "swift": [
+          {
+            "symbol": "Sequence.compactMap"
+          }
+        ],
+        "kotlin": [
+          {
+            "symbol": "Iterable.mapNotNull"
+          }
+        ],
+        "scala": [
+          {
+            "symbol": "Iterable.collect"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.flat_map",
+      "summary": "Map each element to a sequence and flatten the results",
+      "category": "seq",
+      "signature": "(Seq<A>, A -> Seq<B>) -> Seq<B>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.concatMap"
+          },
+          {
+            "symbol": "Primitive.concatMap"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "List.concat"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.concat_map"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "concatMap",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Iterator::flat_map"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Array.prototype.flatMap"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.flat_map"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.flatMap"
+          }
+        ],
+        "fsharp": [
+          {
+            "symbol": "List.collect"
+          }
+        ],
+        "scala": [
+          {
+            "symbol": "Iterable.flatMap"
+          }
+        ],
+        "kotlin": [
+          {
+            "symbol": "Iterable.flatMap"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.fold_left",
+      "summary": "Reduce a sequence from left to right with an accumulator",
+      "category": "seq",
+      "signature": "(Seq<A>, B, (A, B) -> B) -> B",
+      "hoogleTranslateId": 1,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.foldLeft"
+          },
+          {
+            "symbol": "Vector.foldLeft"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "List.foldl"
+          },
+          {
+            "symbol": "Vector.foldl"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.fold_left"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "foldl",
+            "lib": "Data.List"
+          },
+          {
+            "symbol": "foldl'",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Iterator::fold"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Array.prototype.reduce"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "functools.reduce",
+            "lib": "functools"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.fold"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.reduce"
+          }
+        ],
+        "fsharp": [
+          {
+            "symbol": "List.fold"
+          }
+        ],
+        "csharp": [
+          {
+            "symbol": "Aggregate",
+            "lib": "Enumerable",
+            "doc": "https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.aggregate"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "accumulate",
+            "lib": "<numeric>",
+            "doc": "https://en.cppreference.com/w/cpp/algorithm/accumulate"
+          },
+          {
+            "symbol": "fold_left",
+            "lib": "<algorithm>",
+            "doc": "https://en.cppreference.com/w/cpp/algorithm/ranges/fold_left"
+          },
+          {
+            "symbol": "fold_left_first",
+            "lib": "<algorithm>",
+            "doc": "https://en.cppreference.com/w/cpp/algorithm/ranges/fold_left_first"
+          },
+          {
+            "symbol": "fold_right",
+            "lib": "<algorithm>",
+            "doc": "https://en.cppreference.com/w/cpp/algorithm/ranges/fold_right"
+          },
+          {
+            "symbol": "fold_right_last",
+            "lib": "<algorithm>",
+            "doc": "https://en.cppreference.com/w/cpp/algorithm/ranges/fold_right_last"
+          },
+          {
+            "symbol": "reduce",
+            "lib": "<numeric>",
+            "doc": "https://en.cppreference.com/w/cpp/algorithm/reduce"
+          }
+        ],
+        "clojure": [
+          {
+            "symbol": "reduce",
+            "lib": "core",
+            "doc": "https://clojuredocs.org/clojure.core/reduce"
+          }
+        ],
+        "common_lisp": [
+          {
+            "symbol": "reduce",
+            "doc": "https://novaspec.org/cl/f_reduce"
+          }
+        ],
+        "d": [
+          {
+            "symbol": "reduce",
+            "lib": "algorithm.iteration",
+            "doc": "https://dlang.org/library/std/algorithm/iteration/reduce.html"
+          },
+          {
+            "symbol": "fold",
+            "lib": "algorithm.iteration",
+            "doc": "https://dlang.org/library/std/algorithm/iteration/fold.html"
+          }
+        ],
+        "elixir": [
+          {
+            "symbol": "reduce",
+            "lib": "Enum",
+            "doc": "https://hexdocs.pm/elixir/Enum.html#reduce/2"
+          }
+        ],
+        "java": [
+          {
+            "symbol": "reduce",
+            "lib": "Streams",
+            "doc": "https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html#reduce-java.util.function.BinaryOperator-"
+          }
+        ],
+        "julia": [
+          {
+            "symbol": "reduce",
+            "lib": "Base",
+            "doc": "https://docs.julialang.org/en/v1/base/collections/#Base.reduce-Tuple%7BAny,%20Any%7D"
+          }
+        ],
+        "kotlin": [
+          {
+            "symbol": "reduce",
+            "lib": "collections",
+            "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/reduce.html"
+          },
+          {
+            "symbol": "fold",
+            "lib": "collections",
+            "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/fold.html"
+          }
+        ],
+        "racket": [
+          {
+            "symbol": "foldl",
+            "lib": "base",
+            "doc": "https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldl%29%29"
+          }
+        ],
+        "ruby": [
+          {
+            "symbol": "reduce",
+            "lib": "Enumerable",
+            "doc": "https://apidock.com/ruby/Enumerable/reduce"
+          },
+          {
+            "symbol": "inject",
+            "lib": "Enumerable",
+            "doc": "https://apidock.com/ruby/Enumerable/inject"
+          }
+        ],
+        "scala": [
+          {
+            "symbol": "fold",
+            "lib": "various",
+            "doc": "https://scala-lang.org/api/current/scala/collection/IterableOnceOps.html#fold-fffff9e1"
+          },
+          {
+            "symbol": "reduce",
+            "lib": "various",
+            "doc": "https://scala-lang.org/api/current/scala/collection/IterableOnceOps.html#reduce-fffff3d4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.fold_right",
+      "summary": "Reduce a sequence from right to left with an accumulator",
+      "category": "seq",
+      "signature": "(Seq<A>, B, (A, B) -> B) -> B",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.foldRight"
+          },
+          {
+            "symbol": "Vector.foldRight"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "List.foldr"
+          },
+          {
+            "symbol": "Vector.foldr"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.fold_right"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "foldr",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "DoubleEndedIterator::rfold"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Array.prototype.reduceRight"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.fold_right"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.reduceRight"
+          }
+        ],
+        "fsharp": [
+          {
+            "symbol": "List.foldBack"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.for_each",
+      "summary": "Apply a side-effecting function to every element",
+      "category": "seq",
+      "signature": "(Seq<A>, A -> Void) -> Void",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.forEach"
+          },
+          {
+            "symbol": "Vector.forEach"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "List.app"
+          },
+          {
+            "symbol": "Vector.app"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.iter"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "mapM_",
+            "lib": "Control.Monad"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Iterator::for_each"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Array.prototype.forEach"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.each"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.forEach"
+          }
+        ],
+        "fsharp": [
+          {
+            "symbol": "List.iter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.is_empty",
+      "summary": "Test whether a sequence has no elements",
+      "category": "seq",
+      "signature": "Seq<A> -> Bool",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.isEmpty"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "List.null"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.is_empty"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "null",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Vec::is_empty"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.is_empty"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.isEmpty"
+          }
+        ],
+        "fsharp": [
+          {
+            "symbol": "List.isEmpty"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.head",
+      "summary": "Return the first element of a sequence",
+      "category": "seq",
+      "signature": "Seq<A> -> Result<A, E>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.head"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "List.hd"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.hd"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "head",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "slice::first"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.first"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.head"
+          }
+        ],
+        "fsharp": [
+          {
+            "symbol": "List.head"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.tail",
+      "summary": "Return all elements after the first",
+      "category": "seq",
+      "signature": "Seq<A> -> Result<Seq<A>, E>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.tail"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "List.tl"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.tl"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "tail",
+            "lib": "Data.List"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.rest"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.tail"
+          }
+        ],
+        "fsharp": [
+          {
+            "symbol": "List.tail"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.reverse",
+      "summary": "Reverse the order of elements in a sequence",
+      "category": "seq",
+      "signature": "Seq<A> -> Seq<A>",
+      "hoogleTranslateId": 4321,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.reverse"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "List.rev"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.rev"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "reverse",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Iterator::rev"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Array.prototype.reverse"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "reversed",
+            "lib": "builtins"
+          },
+          {
+            "symbol": "reverse",
+            "doc": "https://docs.python.org/3/library/stdtypes.html#mutable-sequence-types"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.reverse"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.reverse"
+          }
+        ],
+        "csharp": [
+          {
+            "symbol": "Reverse",
+            "lib": "Enumerable",
+            "doc": "https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.reverse"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "reverse",
+            "lib": "<ranges>",
+            "doc": "https://en.cppreference.com/w/cpp/algorithm/ranges/reverse"
+          }
+        ],
+        "julia": [
+          {
+            "symbol": "reverse",
+            "lib": "Base",
+            "doc": "https://docs.julialang.org/en/v1/base/arrays/#Base.reverse-Tuple%7BAbstractVector%7D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.concat",
+      "summary": "Flatten a sequence of sequences into one sequence",
+      "category": "seq",
+      "signature": "Seq<Seq<A>> -> Seq<A>",
+      "hoogleTranslateId": 21,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.concat"
+          },
+          {
+            "symbol": "Vector.concat"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "List.concat"
+          },
+          {
+            "symbol": "Vector.concat"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.concat"
+          },
+          {
+            "symbol": "List.flatten"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "concat",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Iterator::flatten"
+          },
+          {
+            "symbol": "join",
+            "lib": "vec",
+            "doc": "https://doc.rust-lang.org/std/vec/struct.Vec.html#method.join"
+          },
+          {
+            "symbol": "concat",
+            "lib": "vec",
+            "doc": "https://doc.rust-lang.org/std/vec/struct.Vec.html#method.concat"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Array.prototype.flat"
+          },
+          {
+            "symbol": "join",
+            "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "itertools.chain.from_iterable",
+            "lib": "itertools"
+          },
+          {
+            "symbol": "join",
+            "lib": "str",
+            "doc": "https://docs.python.org/3/library/stdtypes.html#str.join"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.flatten"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.flatten"
+          }
+        ],
+        "erlang": [
+          {
+            "symbol": "filter",
+            "lib": "lists",
+            "doc": "https://www.erlang.org/doc/apps/stdlib/lists.html#filter/2"
+          }
+        ],
+        "csharp": [
+          {
+            "symbol": "join",
+            "lib": "String",
+            "doc": "https://docs.microsoft.com/en-us/dotnet/api/system.string.join?view=netframework-4.8"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "join",
+            "lib": "<ranges>",
+            "doc": "https://en.cppreference.com/w/cpp/ranges/join_view"
+          }
+        ],
+        "clojure": [
+          {
+            "symbol": "join",
+            "lib": "string",
+            "doc": "https://clojuredocs.org/clojure.string/join"
+          }
+        ],
+        "d": [
+          {
+            "symbol": "join",
+            "lib": "array",
+            "doc": "https://dlang.org/library/std/array/join.html"
+          }
+        ],
+        "julia": [
+          {
+            "symbol": "join",
+            "lib": "Base",
+            "doc": "https://docs.julialang.org/en/v1/base/strings/#Base.join"
+          }
+        ],
+        "kotlin": [
+          {
+            "symbol": "joinTo",
+            "lib": "collections",
+            "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/join-to.html"
+          }
+        ],
+        "racket": [
+          {
+            "symbol": "join",
+            "lib": "base",
+            "doc": "https://docs.racket-lang.org/algebraic/class_base.html?q=some#%28def._%28%28lib._algebraic%2Fcontrol%2Fmonad..rkt%29._join%29%29"
+          }
+        ],
+        "ruby": [
+          {
+            "symbol": "join",
+            "lib": "various",
+            "doc": "https://apidock.com/ruby/Array/join"
+          }
+        ],
+        "scala": [
+          {
+            "symbol": "flatten",
+            "lib": "various",
+            "doc": "https://scala-lang.org/api/current/scala/collection/IterableOnceOps.html#flatten-5d3"
+          },
+          {
+            "symbol": "mkString",
+            "lib": "various",
+            "doc": "https://scala-lang.org/api/current/scala/collection/IterableOnceExtensionMethods.html#mkString-0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.length",
+      "summary": "Return the number of elements in a sequence",
+      "category": "seq",
+      "signature": "Seq<A> -> Int",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.length"
+          },
+          {
+            "symbol": "List.length32"
+          },
+          {
+            "symbol": "Vector.length"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "List.length"
+          },
+          {
+            "symbol": "Vector.length"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.length"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "length",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Vec::len"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "len",
+            "lib": "builtins"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.length"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.length"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.at",
+      "summary": "Index into a sequence at a 0-based position",
+      "category": "seq",
+      "signature": "(Seq<A>, Int) -> Result<A, E>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.at"
+          },
+          {
+            "symbol": "List.at32"
+          },
+          {
+            "symbol": "Vector.at"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "List.nth"
+          },
+          {
+            "symbol": "Vector.sub"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.nth_opt"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "slice::get"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Array.prototype.at"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.nth"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.take",
+      "summary": "Take the first n elements of a sequence",
+      "category": "seq",
+      "signature": "(Seq<A>, Int) -> Result<Seq<A>, E>",
+      "hoogleTranslateId": 35,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.take"
+          },
+          {
+            "symbol": "List.take32"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "List.take"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "take",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Iterator::take"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.take"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.take"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "take",
+            "lib": "<ranges>",
+            "doc": "https://en.cppreference.com/w/cpp/ranges/take_view"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "take",
+            "lib": "ramda",
+            "doc": "https://ramdajs.com/docs/#take"
+          }
+        ],
+        "julia": [
+          {
+            "symbol": "take",
+            "lib": "Base",
+            "doc": "https://docs.julialang.org/en/v1/base/iterators/#Base.Iterators.take"
+          }
+        ],
+        "scala": [
+          {
+            "symbol": "take",
+            "lib": "various",
+            "doc": "https://scala-lang.org/api/current/scala/collection/IterableOps.html#take-aba"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.drop",
+      "summary": "Drop the first n elements of a sequence",
+      "category": "seq",
+      "signature": "(Seq<A>, Int) -> Result<Seq<A>, E>",
+      "hoogleTranslateId": 34,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.drop"
+          },
+          {
+            "symbol": "List.drop32"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "List.drop"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "drop",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Iterator::skip"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.drop"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.drop"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "drop",
+            "lib": "<ranges>",
+            "doc": "https://en.cppreference.com/w/cpp/ranges/drop_view"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "drop",
+            "lib": "ramda",
+            "doc": "https://ramdajs.com/docs/#drop"
+          }
+        ],
+        "julia": [
+          {
+            "symbol": "drop",
+            "lib": "Base",
+            "doc": "https://docs.julialang.org/en/v1/base/iterators/#Base.Iterators.drop"
+          }
+        ],
+        "scala": [
+          {
+            "symbol": "drop",
+            "lib": "various",
+            "doc": "https://scala-lang.org/api/current/scala/collection/IterableOps.html#drop-aba"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.take_while",
+      "summary": "Take the longest leading prefix satisfying a predicate",
+      "category": "seq",
+      "signature": "(Seq<A>, A -> Bool) -> Seq<A>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.takeWhile"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "takeWhile",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Iterator::take_while"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "itertools.takewhile",
+            "lib": "itertools"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.take_while"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.takeWhile"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.drop_while",
+      "summary": "Drop the longest leading prefix satisfying a predicate",
+      "category": "seq",
+      "signature": "(Seq<A>, A -> Bool) -> Seq<A>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.dropWhile"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "dropWhile",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Iterator::skip_while"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "itertools.dropwhile",
+            "lib": "itertools"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.drop_while"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.dropWhile"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.partition",
+      "summary": "Split elements into matching and non-matching lists",
+      "category": "seq",
+      "signature": "(Seq<A>, A -> Bool) -> (Seq<A>, Seq<A>)",
+      "hoogleTranslateId": 10,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.partition"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "List.partition"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.partition"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "partition",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Iterator::partition"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.partition"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.part"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "partition_copy",
+            "lib": "<algorithm>",
+            "doc": "https://en.cppreference.com/w/cpp/algorithm/partition_copy"
+          }
+        ],
+        "elixir": [
+          {
+            "symbol": "split_with",
+            "lib": "Enum",
+            "doc": "https://hexdocs.pm/elixir/Enum.html#split_with/2"
+          }
+        ],
+        "julia": [
+          {
+            "symbol": "partition",
+            "lib": "Base",
+            "doc": "https://docs.julialang.org/en/v1/base/iterators/#Base.Iterators.partition"
+          }
+        ],
+        "kotlin": [
+          {
+            "symbol": "partition",
+            "lib": "collections",
+            "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/partition.html"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "partition",
+            "lib": "more-itertools",
+            "doc": "https://more-itertools.readthedocs.io/en/stable/api.html#more_itertools.partition"
+          }
+        ],
+        "racket": [
+          {
+            "symbol": "partition",
+            "lib": "base",
+            "doc": "https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._partition%29%29"
+          }
+        ],
+        "ruby": [
+          {
+            "symbol": "partition",
+            "lib": "Enumerable",
+            "doc": "https://apidock.com/ruby/Enumerable/partition"
+          }
+        ],
+        "scala": [
+          {
+            "symbol": "partition",
+            "lib": "various",
+            "doc": "https://scala-lang.org/api/current/scala/collection/Iterator.html#partition-243"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.exists",
+      "summary": "Return true if any element satisfies a predicate",
+      "category": "seq",
+      "signature": "(Seq<A>, A -> Bool) -> Bool",
+      "hoogleTranslateId": 20,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.exists"
+          },
+          {
+            "symbol": "Vector.exists"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "List.exists"
+          },
+          {
+            "symbol": "Vector.exists"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.exists"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "any",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Iterator::any"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Array.prototype.some"
+          },
+          {
+            "symbol": "any",
+            "lib": "ramda",
+            "doc": "https://ramdajs.com/docs/#any"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "any",
+            "lib": "builtins"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.any"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.some"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "any_of",
+            "lib": "<algorithm>",
+            "doc": "https://en.cppreference.com/w/cpp/algorithm/all_any_none_of"
+          }
+        ],
+        "clojure": [
+          {
+            "symbol": "some",
+            "lib": "core",
+            "doc": "https://clojuredocs.org/clojure.core/some"
+          }
+        ],
+        "d": [
+          {
+            "symbol": "any",
+            "lib": "algorithm.searching",
+            "doc": "https://dlang.org/library/std/algorithm/searching/any.html"
+          }
+        ],
+        "elixir": [
+          {
+            "symbol": "any?",
+            "lib": "Enum",
+            "doc": "https://hexdocs.pm/elixir/Enum.html#any?/2"
+          }
+        ],
+        "julia": [
+          {
+            "symbol": "any",
+            "lib": "Base",
+            "doc": "https://docs.julialang.org/en/v1/base/collections/#Base.any-Tuple%7BAny%7D"
+          }
+        ],
+        "kotlin": [
+          {
+            "symbol": "any",
+            "lib": "collections",
+            "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/any.html"
+          }
+        ],
+        "racket": [
+          {
+            "symbol": "memf",
+            "lib": "base",
+            "doc": "https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._memf%29%29"
+          }
+        ],
+        "ruby": [
+          {
+            "symbol": "any?",
+            "lib": "Enumerable",
+            "doc": "https://apidock.com/ruby/Enumerable/any%3F"
+          }
+        ],
+        "scala": [
+          {
+            "symbol": "exists",
+            "lib": "various",
+            "doc": "https://scala-lang.org/api/current/scala/collection/IterableOnceOps.html#exists-fffff66f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.all",
+      "summary": "Return true if every element satisfies a predicate",
+      "category": "seq",
+      "signature": "(Seq<A>, A -> Bool) -> Bool",
+      "hoogleTranslateId": 31,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.all"
+          },
+          {
+            "symbol": "Vector.all"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "List.all"
+          },
+          {
+            "symbol": "Vector.all"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.for_all"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "all",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Iterator::all"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Array.prototype.every"
+          },
+          {
+            "symbol": "all",
+            "lib": "ramda",
+            "doc": "https://ramdajs.com/docs/#all"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "all",
+            "lib": "builtins"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.all"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.every"
+          }
+        ],
+        "erlang": [
+          {
+            "symbol": "foldl",
+            "lib": "lists",
+            "doc": "https://www.erlang.org/doc/apps/stdlib/lists.html#foldl/3"
+          },
+          {
+            "symbol": "map",
+            "lib": "lists",
+            "doc": "https://www.erlang.org/doc/apps/stdlib/lists.html#map/2"
+          },
+          {
+            "symbol": "any",
+            "lib": "lists",
+            "doc": "https://www.erlang.org/doc/apps/stdlib/lists.html#any/2"
+          },
+          {
+            "symbol": "all",
+            "lib": "lists",
+            "doc": "https://www.erlang.org/doc/apps/stdlib/lists.html#all/2"
+          },
+          {
+            "symbol": "max",
+            "lib": "lists",
+            "doc": "https://www.erlang.org/doc/apps/stdlib/lists.html#max/1"
+          },
+          {
+            "symbol": "min",
+            "lib": "lists",
+            "doc": "https://www.erlang.org/doc/apps/stdlib/lists.html#min/1"
+          }
+        ],
+        "csharp": [
+          {
+            "symbol": "All",
+            "lib": "Linq",
+            "doc": "https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.all?view=netcore-3.1"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "all_of",
+            "lib": "<algorithm>",
+            "doc": "https://en.cppreference.com/w/cpp/algorithm/all_any_none_of"
+          }
+        ],
+        "clojure": [
+          {
+            "symbol": "every?",
+            "lib": "core",
+            "doc": "https://clojuredocs.org/clojure.core/every_q"
+          }
+        ],
+        "common_lisp": [
+          {
+            "symbol": "every",
+            "doc": "https://novaspec.org/cl/f_every"
+          }
+        ],
+        "d": [
+          {
+            "symbol": "all",
+            "lib": "std.algorithm",
+            "doc": "https://dlang.org/library/std/algorithm/searching/all.all.html"
+          }
+        ],
+        "elixir": [
+          {
+            "symbol": "all?",
+            "lib": "Enum",
+            "doc": "https://hexdocs.pm/elixir/Enum.html#all?/2"
+          }
+        ],
+        "java": [
+          {
+            "symbol": "allMatch",
+            "lib": "Streams",
+            "doc": "https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html#allMatch-java.util.function.Predicate-"
+          }
+        ],
+        "julia": [
+          {
+            "symbol": "all",
+            "lib": "Base",
+            "doc": "https://docs.julialang.org/en/v1/base/collections/#Base.all-Tuple%7BAny%7D"
+          }
+        ],
+        "kotlin": [
+          {
+            "symbol": "all",
+            "lib": "sequences",
+            "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.sequences/all.html"
+          }
+        ],
+        "ruby": [
+          {
+            "symbol": "all",
+            "lib": "Enumerable",
+            "doc": "https://apidock.com/ruby/Enumerable/all%3F"
+          }
+        ],
+        "scala": [
+          {
+            "symbol": "forall",
+            "lib": "various",
+            "doc": "https://scala-lang.org/api/current/scala/collection/IterableOnceOps.html#forall-fffff66f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.sort_by",
+      "summary": "Sort elements according to a comparator function",
+      "category": "seq",
+      "signature": "(Seq<A>, (A, A) -> Order) -> Seq<A>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.sortBy"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.sort"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "sortBy",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "slice::sort_by"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Array.prototype.sort"
+          },
+          {
+            "symbol": "Array.prototype.toSorted"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "sorted",
+            "lib": "builtins"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.sort"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.sort"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.zip_with",
+      "summary": "Combine corresponding elements of two sequences",
+      "category": "seq",
+      "signature": "(Seq<A>, Seq<B>, (A, B) -> C) -> Seq<C>",
+      "hoogleTranslateId": 30,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.zipWith"
+          },
+          {
+            "symbol": "ListPair.map"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "ListPair.map"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.map2"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "zipWith",
+            "lib": "Data.List"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.map2"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "transform",
+            "lib": "<algorithm>",
+            "doc": "https://en.cppreference.com/w/cpp/algorithm/transform"
+          },
+          {
+            "symbol": "zip_transform",
+            "lib": "<ranges>",
+            "doc": "https://en.cppreference.com/w/cpp/ranges/zip_transform_view.html"
+          }
+        ],
+        "clojure": [
+          {
+            "symbol": "map",
+            "lib": "core",
+            "doc": "https://clojuredocs.org/clojure.core/map"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "map",
+            "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+          }
+        ],
+        "racket": [
+          {
+            "symbol": "map",
+            "lib": "base",
+            "doc": "https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fmap..rkt%29._map%29%29"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.enumerate",
+      "summary": "Pair each element with its 0-based index",
+      "category": "seq",
+      "signature": "Seq<A> -> Seq<(Int, A)>",
+      "hoogleTranslateId": 9,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.enumerate"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Iterator::enumerate"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "enumerate",
+            "lib": "builtins"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.index_map"
+          }
+        ],
+        "scala": [
+          {
+            "symbol": "Iterable.zipWithIndex"
+          }
+        ],
+        "csharp": [
+          {
+            "symbol": "Select",
+            "lib": "Enumerable",
+            "doc": "https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.select"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "enumerate",
+            "lib": "<ranges>",
+            "doc": "https://en.cppreference.com/w/cpp/ranges/enumerate_view"
+          }
+        ],
+        "clojure": [
+          {
+            "symbol": "map-indexed",
+            "lib": "core",
+            "doc": "https://clojuredocs.org/clojure.core/map-indexed"
+          }
+        ],
+        "d": [
+          {
+            "symbol": "enumerate",
+            "lib": "range",
+            "doc": "https://dlang.org/library/std/range/enumerate.html"
+          }
+        ],
+        "elixir": [
+          {
+            "symbol": "with_index",
+            "lib": "Enum",
+            "doc": "https://hexdocs.pm/elixir/Enum.html#with_index/2"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "indexed",
+            "lib": "Data.List.Index",
+            "doc": "https://hackage.haskell.org/package/ilist-0.4.0.0/docs/Data-List-Index.html#v:indexed"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "addIndex",
+            "lib": "ramda",
+            "doc": "https://ramdajs.com/docs/#addIndex"
+          }
+        ],
+        "julia": [
+          {
+            "symbol": "enumerate",
+            "lib": "Base",
+            "doc": "https://docs.julialang.org/en/v1/base/iterators/#Base.Iterators.enumerate"
+          }
+        ],
+        "kotlin": [
+          {
+            "symbol": "withIndex",
+            "lib": "collections",
+            "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/with-index.html"
+          }
+        ],
+        "racket": [
+          {
+            "symbol": "enumerate",
+            "lib": "list-utils",
+            "doc": "https://docs.racket-lang.org/list-utils/index.html?q=freq#%28def._%28%28lib._list-utils%2Fmain..rkt%29._enumerate%29%29"
+          },
+          {
+            "symbol": "indexed",
+            "lib": "data-collections",
+            "doc": "https://docs.racket-lang.org/collections/collections-api.html?q=chunk-while#%28def._%28%28lib._data%2Fcollection..rkt%29._indexed%29%29"
+          }
+        ],
+        "ruby": [
+          {
+            "symbol": "with_index",
+            "lib": "Enumerable",
+            "doc": "https://apidock.com/ruby/Enumerator/with_index"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.chunks",
+      "summary": "Split a sequence into contiguous chunks of size n",
+      "category": "seq",
+      "signature": "(Seq<A>, Int) -> Result<Seq<Seq<A>>, E>",
+      "hoogleTranslateId": 11,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.chunks"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "chunksOf",
+            "lib": "Data.List.Split"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "slice::chunks"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.sized_chunk"
+          }
+        ],
+        "scala": [
+          {
+            "symbol": "Iterable.grouped"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "chunk",
+            "lib": "<ranges>",
+            "doc": "https://en.cppreference.com/w/cpp/ranges/chunk_view"
+          }
+        ],
+        "clojure": [
+          {
+            "symbol": "partition",
+            "lib": "core",
+            "doc": "https://clojuredocs.org/clojure.core/partition"
+          }
+        ],
+        "d": [
+          {
+            "symbol": "chunks",
+            "lib": "std.range",
+            "doc": "https://dlang.org/library/std/range/chunks.html#0"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "splitEvery",
+            "lib": "ramda",
+            "doc": "https://ramdajs.com/docs/#splitEvery"
+          }
+        ],
+        "kotlin": [
+          {
+            "symbol": "chunked",
+            "lib": "collections",
+            "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/chunked.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.windows",
+      "summary": "Produce contiguous sliding windows of length n",
+      "category": "seq",
+      "signature": "(Seq<A>, Int) -> Result<Seq<Seq<A>>, E>",
+      "hoogleTranslateId": 27,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.windows"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "slice::windows"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.window"
+          }
+        ],
+        "scala": [
+          {
+            "symbol": "Iterable.sliding"
+          }
+        ],
+        "kotlin": [
+          {
+            "symbol": "Iterable.windowed"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "slide",
+            "lib": "<ranges>",
+            "doc": "https://en.cppreference.com/w/cpp/ranges/slide_view"
+          }
+        ],
+        "d": [
+          {
+            "symbol": "slide",
+            "lib": "std.range",
+            "doc": "https://dlang.org/library/std/range/slide.html"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "aperture",
+            "lib": "ramda",
+            "doc": "https://ramdajs.com/docs/#aperture"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.transpose",
+      "summary": "Transpose rows and columns of a 2D sequence",
+      "category": "seq",
+      "signature": "Seq<Seq<A>> -> Seq<Seq<A>>",
+      "hoogleTranslateId": 22,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.transpose"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "transpose",
+            "lib": "Data.List"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.transpose"
+          }
+        ],
+        "scala": [
+          {
+            "symbol": "Iterable.transpose"
+          }
+        ],
+        "clojure": [
+          {
+            "symbol": "transpose",
+            "lib": "core.matrix",
+            "doc": "https://mikera.github.io/core.matrix/doc/clojure.core.matrix.html#var-transpose"
+          }
+        ],
+        "d": [
+          {
+            "symbol": "transposed",
+            "lib": "range",
+            "doc": "https://dlang.org/library/std/range/transposed.html"
+          }
+        ],
+        "elixir": [
+          {
+            "symbol": "transpose",
+            "lib": "Matrix",
+            "doc": "https://hexdocs.pm/matrix/Matrix.html#transpose/1"
+          }
+        ],
+        "julia": [
+          {
+            "symbol": "transpose",
+            "lib": "LinearAlgebra",
+            "doc": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/#Base.transpose"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "zip(*)",
+            "doc": "https://docs.python.org/3/library/functions.html#zip"
+          },
+          {
+            "symbol": "transpose",
+            "lib": "pandas",
+            "doc": "https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.transpose.html"
+          }
+        ],
+        "ruby": [
+          {
+            "symbol": "transpose",
+            "lib": "Array",
+            "doc": "https://apidock.com/ruby/Array/transpose"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.dedup_by",
+      "summary": "Collapse consecutive duplicate elements",
+      "category": "seq",
+      "signature": "(Seq<A>, (A, A) -> Bool) -> Seq<A>",
+      "hoogleTranslateId": 14,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.dedupBy"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Vec::dedup_by"
+          },
+          {
+            "symbol": "Vec::dedup"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "std::unique",
+            "lib": "<algorithm>"
+          },
+          {
+            "symbol": "adjacent_filter",
+            "lib": "range-v3",
+            "doc": "https://ericniebler.github.io/range-v3/structranges_1_1views_1_1adjacent__filter__fn.html"
+          }
+        ],
+        "d": [
+          {
+            "symbol": "uniq",
+            "lib": "algorithm.iteration",
+            "doc": "https://dlang.org/phobos/std_algorithm_iteration.html#uniq"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "uniq",
+            "lib": "ramda",
+            "doc": "https://ramdajs.com/docs/#uniq"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.count",
+      "summary": "Count elements matching a predicate",
+      "category": "seq",
+      "signature": "(Seq<A>, A -> Bool) -> Int",
+      "hoogleTranslateId": 19,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.count"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Iterator::count"
+          },
+          {
+            "symbol": "counts",
+            "lib": "itertools",
+            "doc": "https://docs.rs/itertools/latest/itertools/trait.Itertools.html#method.counts"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.count"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.count"
+          }
+        ],
+        "clojure": [
+          {
+            "symbol": "frequencies",
+            "lib": "core",
+            "doc": "https://clojuredocs.org/clojure.core/frequencies"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "count",
+            "lib": "Data.List.Unique",
+            "doc": "https://hackage.haskell.org/package/Unique-0.4.7.7/docs/Data-List-Unique.html#v:count"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "count",
+            "lib": "ramda",
+            "doc": "https://ramdajs.com/docs/#count"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "Counter",
+            "lib": "collections",
+            "doc": "https://docs.python.org/3/library/collections.html#collections.Counter"
+          },
+          {
+            "symbol": "value_counts",
+            "lib": "RAPIDS cuDF",
+            "doc": "https://docs.rapids.ai/api/cudf/stable/api.html#cudf.core.series.Series.value_counts"
+          }
+        ],
+        "racket": [
+          {
+            "symbol": "frequencies",
+            "lib": "list-utils",
+            "doc": "https://docs.racket-lang.org/list-utils/index.html?q=freq#%28def._%28%28lib._list-utils%2Fmain..rkt%29._frequencies%29%29"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.find_index",
+      "summary": "Find the 0-based index of the first matching element",
+      "category": "seq",
+      "signature": "(Seq<A>, A -> Bool) -> Option<Int>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.findIndex"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "List.find_index"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "findIndex",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Iterator::position"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Array.prototype.findIndex"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.findIndex"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.scan_left",
+      "summary": "Produce running prefix fold values from left to right",
+      "category": "seq",
+      "signature": "(Seq<A>, B, (A, B) -> B) -> Seq<B>",
+      "hoogleTranslateId": 4,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.scanLeft"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "scanl",
+            "lib": "Data.List"
+          },
+          {
+            "symbol": "scanl1",
+            "lib": "Data.List",
+            "doc": "https://hackage.haskell.org/package/base-4.12.0.0/docs/Prelude.html#v:scanl1"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "Iterator::scan"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "itertools.accumulate",
+            "lib": "itertools"
+          },
+          {
+            "symbol": "cumsum",
+            "lib": "RAPIDS cuDF",
+            "doc": "https://docs.rapids.ai/api/cudf/nightly/api.html#cudf.core.series.Series.cumsum"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.scan"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "inclusive_scan",
+            "lib": "<numeric>",
+            "doc": "https://en.cppreference.com/w/cpp/algorithm/inclusive_scan"
+          },
+          {
+            "symbol": "partial_sum",
+            "lib": "<numeric>",
+            "doc": "https://en.cppreference.com/w/cpp/algorithm/partial_sum"
+          }
+        ],
+        "clojure": [
+          {
+            "symbol": "reductions",
+            "lib": "core",
+            "doc": "https://clojuredocs.org/clojure.core/reductions"
+          }
+        ],
+        "d": [
+          {
+            "symbol": "cumulativeFold",
+            "lib": "algorithm.iteration",
+            "doc": "https://dlang.org/library/std/algorithm/iteration/cumulative_fold.html"
+          }
+        ],
+        "elixir": [
+          {
+            "symbol": "scan",
+            "lib": "Enum",
+            "doc": "https://hexdocs.pm/elixir/Enum.html#scan/2"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "scan",
+            "lib": "ramda",
+            "doc": "https://ramdajs.com/docs/#scan"
+          }
+        ],
+        "kotlin": [
+          {
+            "symbol": "runningReduce",
+            "lib": "collections",
+            "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/running-reduce.html"
+          },
+          {
+            "symbol": "runningFold",
+            "lib": "collections",
+            "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/running-fold.html"
+          }
+        ],
+        "scala": [
+          {
+            "symbol": "scan",
+            "lib": "various",
+            "doc": "https://scala-lang.org/api/current/scala/collection/IterableOps.html#scan-fffff9e1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.intersperse",
+      "summary": "Insert a separator between adjacent elements",
+      "category": "seq",
+      "signature": "(Seq<A>, A) -> Seq<A>",
+      "hoogleTranslateId": 12,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.intersperse"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "intersperse",
+            "lib": "Data.List"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.intersperse"
+          }
+        ],
+        "elixir": [
+          {
+            "symbol": "intersperse",
+            "lib": "Enum",
+            "doc": "https://hexdocs.pm/elixir/1.12/Enum.html#intersperse/2"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "intersperse",
+            "lib": "ramda",
+            "doc": "https://ramdajs.com/docs/#intersperse"
+          }
+        ],
+        "racket": [
+          {
+            "symbol": "intersperse",
+            "lib": "seq",
+            "doc": "https://docs.racket-lang.org/seq/index.html#%28def._%28%28lib._seq%2Fmain..rkt%29._intersperse%29%29"
+          },
+          {
+            "symbol": "add-between",
+            "doc": "https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._add-between%29%29"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "intersperse",
+            "lib": "itertools",
+            "doc": "https://docs.rs/itertools/latest/itertools/fn.intersperse.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seq.repeat",
+      "summary": "Create a sequence containing n copies of a value",
+      "category": "seq",
+      "signature": "(A, Int) -> Result<Seq<A>, E>",
+      "hoogleTranslateId": 25,
+      "langs": {
+        "workman": [
+          {
+            "symbol": "List.repeat"
+          },
+          {
+            "symbol": "List.repeat32"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "replicate",
+            "lib": "Data.List"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "list.repeat"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "List.init"
+          }
+        ],
+        "csharp": [
+          {
+            "symbol": "repeat",
+            "lib": "Enumerable",
+            "doc": "https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.repeat?view=netcore-3.1"
+          }
+        ],
+        "cpp": [
+          {
+            "symbol": "repeat_n",
+            "lib": "range-v3",
+            "doc": "https://ericniebler.github.io/range-v3/index.html#tutorial-views"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "repeat",
+            "lib": "ramda",
+            "doc": "https://ramdajs.com/docs/#repeat"
+          }
+        ],
+        "julia": [
+          {
+            "symbol": "repeat",
+            "lib": "Base",
+            "doc": "https://docs.julialang.org/en/v1/base/arrays/#Base.repeat"
+          }
+        ],
+        "scala": [
+          {
+            "symbol": "tabulate",
+            "lib": "various",
+            "doc": "https://scala-lang.org/api/current/scala/Array$.html#tabulate-fffffde9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "str.join",
+      "summary": "Join a list of strings with a separator",
+      "category": "string",
+      "signature": "(Seq<String>, String) -> String",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "String.concatWith"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "String.concatWith"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "String.concat"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "intercalate",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "slice::join"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "Array.prototype.join"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "str.join",
+            "lib": "builtins"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "string.join"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "Array.join"
+          }
+        ]
+      }
+    },
+    {
+      "id": "str.starts_with",
+      "summary": "Test whether a string begins with a prefix",
+      "category": "string",
+      "signature": "(String, String) -> Result<Bool, E>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "String.isPrefix"
+          },
+          {
+            "symbol": "Text.isPrefix"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "String.isPrefix"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "String.starts_with"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "isPrefixOf",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "str::starts_with"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "String.prototype.startsWith"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "str.startswith",
+            "lib": "builtins"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "string.starts_with"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "String.startsWith"
+          }
+        ]
+      }
+    },
+    {
+      "id": "str.ends_with",
+      "summary": "Test whether a string ends with a suffix",
+      "category": "string",
+      "signature": "(String, String) -> Result<Bool, E>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "String.isSuffix"
+          },
+          {
+            "symbol": "Text.isSuffix"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "String.isSuffix"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "String.ends_with"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "isSuffixOf",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "str::ends_with"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "String.prototype.endsWith"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "str.endswith",
+            "lib": "builtins"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "string.ends_with"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "String.endsWith"
+          }
+        ]
+      }
+    },
+    {
+      "id": "str.contains",
+      "summary": "Test whether a substring occurs anywhere in a string",
+      "category": "string",
+      "signature": "(String, String) -> Result<Bool, E>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "String.isSubstring"
+          },
+          {
+            "symbol": "Text.isSubstring"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "String.isSubstring"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "isInfixOf",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "str::contains"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "String.prototype.includes"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "string.contains"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "String.contains"
+          }
+        ]
+      }
+    },
+    {
+      "id": "str.split",
+      "summary": "Split a string on a literal delimiter substring",
+      "category": "string",
+      "signature": "(String, String) -> Result<Seq<String>, E>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "String.split"
+          },
+          {
+            "symbol": "Text.split"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "str::split"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "String.prototype.split"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "str.split",
+            "lib": "builtins"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "string.split"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "String.split"
+          }
+        ]
+      }
+    },
+    {
+      "id": "str.lines",
+      "summary": "Split text into lines on LF / CRLF",
+      "category": "string",
+      "signature": "String -> Result<Seq<String>, E>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "String.lines"
+          },
+          {
+            "symbol": "Text.lines"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "lines",
+            "lib": "Data.String"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "str::lines"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "str.splitlines",
+            "lib": "builtins"
+          }
+        ]
+      }
+    },
+    {
+      "id": "str.trim_space",
+      "summary": "Remove leading and trailing ASCII whitespace",
+      "category": "string",
+      "signature": "String -> Result<String, E>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "String.trimSpace"
+          },
+          {
+            "symbol": "Text.trimSpace"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "String.trim"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "str::trim"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "String.prototype.trim"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "str.strip",
+            "lib": "builtins"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "string.trim"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "String.trim"
+          }
+        ]
+      }
+    },
+    {
+      "id": "str.replace",
+      "summary": "Replace all occurrences of a substring",
+      "category": "string",
+      "signature": "(String, String, String) -> Result<String, E>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "String.replace"
+          },
+          {
+            "symbol": "Text.replace"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "str::replace"
+          }
+        ],
+        "js": [
+          {
+            "symbol": "String.prototype.replaceAll"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "str.replace",
+            "lib": "builtins"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "string.replace"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "String.replaceAll"
+          }
+        ]
+      }
+    },
+    {
+      "id": "str.size",
+      "summary": "Return the length of a string",
+      "category": "string",
+      "signature": "String -> Result<Int, E>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "String.size"
+          },
+          {
+            "symbol": "String.size32"
+          },
+          {
+            "symbol": "Text.size"
+          },
+          {
+            "symbol": "Text.size32"
+          }
+        ],
+        "sml": [
+          {
+            "symbol": "String.size"
+          }
+        ],
+        "ocaml": [
+          {
+            "symbol": "String.length"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "str::len"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "len",
+            "lib": "builtins"
+          }
+        ],
+        "gleam": [
+          {
+            "symbol": "string.length"
+          }
+        ],
+        "grain": [
+          {
+            "symbol": "String.length"
+          }
+        ]
+      }
+    },
+    {
+      "id": "str.strip_prefix",
+      "summary": "Remove a leading prefix if present",
+      "category": "string",
+      "signature": "(String, String) -> Result<Option<String>, E>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "String.stripPrefix"
+          },
+          {
+            "symbol": "Text.stripPrefix"
+          }
+        ],
+        "haskell": [
+          {
+            "symbol": "stripPrefix",
+            "lib": "Data.List"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "str::strip_prefix"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "str.removeprefix",
+            "lib": "builtins"
+          }
+        ]
+      }
+    },
+    {
+      "id": "str.strip_suffix",
+      "summary": "Remove a trailing suffix if present",
+      "category": "string",
+      "signature": "(String, String) -> Result<Option<String>, E>",
+      "langs": {
+        "workman": [
+          {
+            "symbol": "String.stripSuffix"
+          },
+          {
+            "symbol": "Text.stripSuffix"
+          }
+        ],
+        "rust": [
+          {
+            "symbol": "str::strip_suffix"
+          }
+        ],
+        "python": [
+          {
+            "symbol": "str.removesuffix",
+            "lib": "builtins"
+          }
+        ]
+      }
+    }
+  ]
+}

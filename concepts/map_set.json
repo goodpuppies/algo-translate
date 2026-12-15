@@ -1,0 +1,132 @@
+{
+  "category": "map_set",
+  "concepts": [
+    {
+      "id": "map.has",
+      "summary": "Test whether a key is present in a map",
+      "category": "map_set",
+      "signature": "(Map<K, V>, K) -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Map.has" }],
+        "ocaml": [{ "symbol": "Map.S.mem" }],
+        "haskell": [{ "symbol": "member", "lib": "Data.Map" }],
+        "rust": [{ "symbol": "BTreeMap::contains_key" }],
+        "js": [{ "symbol": "Map.prototype.has" }],
+        "gleam": [{ "symbol": "dict.has_key" }],
+        "grain": [{ "symbol": "Map.contains" }]
+      }
+    },
+    {
+      "id": "map.set",
+      "summary": "Insert or overwrite a key-value entry in a map",
+      "category": "map_set",
+      "signature": "(Map<K, V>, K, V) -> Map<K, V>",
+      "langs": {
+        "workman": [{ "symbol": "Map.set" }],
+        "ocaml": [{ "symbol": "Map.S.add" }],
+        "haskell": [{ "symbol": "insert", "lib": "Data.Map" }],
+        "rust": [{ "symbol": "BTreeMap::insert" }],
+        "js": [{ "symbol": "Map.prototype.set" }],
+        "gleam": [{ "symbol": "dict.insert" }],
+        "grain": [{ "symbol": "Map.set" }]
+      }
+    },
+    {
+      "id": "map.remove",
+      "summary": "Remove a key from a map",
+      "category": "map_set",
+      "signature": "(Map<K, V>, K) -> Map<K, V>",
+      "langs": {
+        "workman": [{ "symbol": "Map.remove" }],
+        "ocaml": [{ "symbol": "Map.S.remove" }],
+        "haskell": [{ "symbol": "delete", "lib": "Data.Map" }],
+        "rust": [{ "symbol": "BTreeMap::remove" }],
+        "js": [{ "symbol": "Map.prototype.delete" }],
+        "gleam": [{ "symbol": "dict.delete" }],
+        "grain": [{ "symbol": "Map.remove" }]
+      }
+    },
+    {
+      "id": "map.update",
+      "summary": "Insert, modify, or delete a key's value via Option -> Option",
+      "category": "map_set",
+      "signature": "(Map<K, V>, K, Option<V> -> Option<V>) -> Map<K, V>",
+      "langs": {
+        "workman": [{ "symbol": "Map.update" }],
+        "ocaml": [{ "symbol": "Map.S.update" }],
+        "haskell": [{ "symbol": "alter", "lib": "Data.Map" }],
+        "gleam": [{ "symbol": "dict.upsert" }],
+        "grain": [{ "symbol": "Map.update" }]
+      }
+    },
+    {
+      "id": "map.union",
+      "summary": "Merge two maps together",
+      "category": "map_set",
+      "signature": "(Map<K, V>, Map<K, V>) -> Map<K, V>",
+      "langs": {
+        "workman": [{ "symbol": "Map.union" }],
+        "haskell": [{ "symbol": "union", "lib": "Data.Map" }],
+        "gleam": [{ "symbol": "dict.merge" }]
+      }
+    },
+    {
+      "id": "set.has",
+      "summary": "Test whether an element is a member of a set",
+      "category": "map_set",
+      "signature": "(Set<A>, A) -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Set.has" }],
+        "ocaml": [{ "symbol": "Set.S.mem" }],
+        "haskell": [{ "symbol": "member", "lib": "Data.Set" }],
+        "rust": [{ "symbol": "BTreeSet::contains" }],
+        "js": [{ "symbol": "Set.prototype.has" }],
+        "gleam": [{ "symbol": "set.contains" }],
+        "grain": [{ "symbol": "Set.contains" }]
+      }
+    },
+    {
+      "id": "set.add",
+      "summary": "Insert an element into a set",
+      "category": "map_set",
+      "signature": "(Set<A>, A) -> Set<A>",
+      "langs": {
+        "workman": [{ "symbol": "Set.add" }],
+        "ocaml": [{ "symbol": "Set.S.add" }],
+        "haskell": [{ "symbol": "insert", "lib": "Data.Set" }],
+        "rust": [{ "symbol": "BTreeSet::insert" }],
+        "js": [{ "symbol": "Set.prototype.add" }],
+        "python": [{ "symbol": "set.add", "lib": "builtins" }],
+        "gleam": [{ "symbol": "set.insert" }]
+      }
+    },
+    {
+      "id": "set.diff",
+      "summary": "Return elements in the first set that are not in the second",
+      "category": "map_set",
+      "signature": "(Set<A>, Set<A>) -> Set<A>",
+      "langs": {
+        "workman": [{ "symbol": "Set.diff" }],
+        "ocaml": [{ "symbol": "Set.S.diff" }],
+        "haskell": [{ "symbol": "difference", "lib": "Data.Set" }],
+        "rust": [{ "symbol": "BTreeSet::difference" }],
+        "python": [{ "symbol": "set.difference", "lib": "builtins" }],
+        "gleam": [{ "symbol": "set.difference" }]
+      }
+    },
+    {
+      "id": "set.intersect",
+      "summary": "Return elements present in both sets",
+      "category": "map_set",
+      "signature": "(Set<A>, Set<A>) -> Set<A>",
+      "langs": {
+        "workman": [{ "symbol": "Set.intersect" }],
+        "ocaml": [{ "symbol": "Set.S.inter" }],
+        "haskell": [{ "symbol": "intersection", "lib": "Data.Set" }],
+        "rust": [{ "symbol": "BTreeSet::intersection" }],
+        "python": [{ "symbol": "set.intersection", "lib": "builtins" }],
+        "gleam": [{ "symbol": "set.intersection" }]
+      }
+    }
+  ]
+}

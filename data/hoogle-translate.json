@@ -1,0 +1,2666 @@
+{
+  "source": "https://github.com/codereport/hoogle-translate",
+  "license": "MIT",
+  "groups": {
+    "1": {
+      "csharp": [
+        {
+          "symbol": "Aggregate",
+          "lib": "Enumerable",
+          "doc": "https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.aggregate"
+        }
+      ],
+      "cpp": [
+        {
+          "symbol": "accumulate",
+          "lib": "<numeric>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/accumulate"
+        },
+        {
+          "symbol": "fold_left",
+          "lib": "<algorithm>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/ranges/fold_left"
+        },
+        {
+          "symbol": "fold_left_first",
+          "lib": "<algorithm>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/ranges/fold_left_first"
+        },
+        {
+          "symbol": "fold_right",
+          "lib": "<algorithm>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/ranges/fold_right"
+        },
+        {
+          "symbol": "fold_right_last",
+          "lib": "<algorithm>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/ranges/fold_right_last"
+        },
+        {
+          "symbol": "reduce",
+          "lib": "<numeric>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/reduce"
+        }
+      ],
+      "clojure": [
+        {
+          "symbol": "reduce",
+          "lib": "core",
+          "doc": "https://clojuredocs.org/clojure.core/reduce"
+        }
+      ],
+      "common_lisp": [
+        {
+          "symbol": "reduce",
+          "doc": "https://novaspec.org/cl/f_reduce"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "reduce",
+          "lib": "algorithm.iteration",
+          "doc": "https://dlang.org/library/std/algorithm/iteration/reduce.html"
+        },
+        {
+          "symbol": "fold",
+          "lib": "algorithm.iteration",
+          "doc": "https://dlang.org/library/std/algorithm/iteration/fold.html"
+        }
+      ],
+      "elixir": [
+        {
+          "symbol": "reduce",
+          "lib": "Enum",
+          "doc": "https://hexdocs.pm/elixir/Enum.html#reduce/2"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "foldl",
+          "lib": "Data.List",
+          "doc": "https://hackage.haskell.org/package/base-4.12.0.0/docs/Prelude.html#v:foldl"
+        }
+      ],
+      "java": [
+        {
+          "symbol": "reduce",
+          "lib": "Streams",
+          "doc": "https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html#reduce-java.util.function.BinaryOperator-"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "reduce",
+          "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "reduce",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/collections/#Base.reduce-Tuple%7BAny,%20Any%7D"
+        }
+      ],
+      "kotlin": [
+        {
+          "symbol": "reduce",
+          "lib": "collections",
+          "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/reduce.html"
+        },
+        {
+          "symbol": "fold",
+          "lib": "collections",
+          "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/fold.html"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "reduce",
+          "lib": "functools",
+          "doc": "https://docs.python.org/3/library/functools.html#functools.reduce"
+        }
+      ],
+      "racket": [
+        {
+          "symbol": "foldl",
+          "lib": "base",
+          "doc": "https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldl%29%29"
+        }
+      ],
+      "ruby": [
+        {
+          "symbol": "reduce",
+          "lib": "Enumerable",
+          "doc": "https://apidock.com/ruby/Enumerable/reduce"
+        },
+        {
+          "symbol": "inject",
+          "lib": "Enumerable",
+          "doc": "https://apidock.com/ruby/Enumerable/inject"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "fold",
+          "lib": "iter",
+          "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.fold"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "fold",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/collection/IterableOnceOps.html#fold-fffff9e1"
+        },
+        {
+          "symbol": "reduce",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/collection/IterableOnceOps.html#reduce-fffff3d4"
+        }
+      ]
+    },
+    "2": {
+      "cpp": [
+        {
+          "symbol": "transform",
+          "lib": "<algorithm>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/transform"
+        }
+      ],
+      "clojure": [
+        {
+          "symbol": "map",
+          "lib": "core",
+          "doc": "https://clojuredocs.org/clojure.core/map"
+        }
+      ],
+      "common_lisp": [
+        {
+          "symbol": "map",
+          "doc": "https://novaspec.org/cl/f_map"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "map",
+          "lib": "algorithm.iteration",
+          "doc": "https://dlang.org/library/std/algorithm/iteration/map.html"
+        }
+      ],
+      "elixir": [
+        {
+          "symbol": "map",
+          "lib": "Enum",
+          "doc": "https://hexdocs.pm/elixir/Enum.html#map/2"
+        }
+      ],
+      "gleam": [
+        {
+          "symbol": "map",
+          "lib": "list",
+          "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#map"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "map",
+          "lib": "Data.List",
+          "doc": "https://hackage.haskell.org/package/base-4.12.0.0/docs/Prelude.html#v:map"
+        }
+      ],
+      "java": [
+        {
+          "symbol": "map",
+          "lib": "Streams",
+          "doc": "https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html#map-java.util.function.Function-"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "map",
+          "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "map",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/collections/#Base.map"
+        }
+      ],
+      "kotlin": [
+        {
+          "symbol": "map",
+          "lib": "collections",
+          "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/map.html"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "map",
+          "doc": "https://docs.python.org/3/library/functions.html#map"
+        }
+      ],
+      "racket": [
+        {
+          "symbol": "map",
+          "lib": "base",
+          "doc": "https://docs.racket-lang.org/reference/pairs.html?q=map#%28def._%28%28lib._racket%2Fprivate%2Fmap..rkt%29._map%29%29"
+        }
+      ],
+      "ruby": [
+        {
+          "symbol": "map",
+          "lib": "Enumerable",
+          "doc": "https://apidock.com/ruby/Enumerable/map"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "map",
+          "lib": "iter",
+          "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.map"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "map",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/collection/IterableOps.html#map-5d3"
+        }
+      ]
+    },
+    "3": {
+      "csharp": [
+        {
+          "symbol": "Where",
+          "lib": "Enumerable",
+          "doc": "https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.where?view=netcore-3.1"
+        }
+      ],
+      "cpp": [
+        {
+          "symbol": "filter",
+          "lib": "range-v3",
+          "doc": "https://ericniebler.github.io/range-v3/index.html#tutorial-views"
+        },
+        {
+          "symbol": "copy_if",
+          "lib": "<algorithm>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/copy_if"
+        }
+      ],
+      "clojure": [
+        {
+          "symbol": "filter",
+          "lib": "core",
+          "doc": "https://clojuredocs.org/clojure.core/filter"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "filter",
+          "lib": "algorithm",
+          "doc": "https://dlang.org/library/std/algorithm/iteration/filter.html"
+        }
+      ],
+      "elixir": [
+        {
+          "symbol": "filter",
+          "lib": "Enum",
+          "doc": "https://hexdocs.pm/elixir/Enum.html#filter/2"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "filter",
+          "lib": "Data.List",
+          "doc": "https://hackage.haskell.org/package/base-4.12.0.0/docs/Prelude.html#v:filter"
+        }
+      ],
+      "java": [
+        {
+          "symbol": "filter",
+          "lib": "Streams",
+          "doc": "https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html#filter-java.util.function.Predicate-"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "filter",
+          "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "filter",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/collections/#Base.filter"
+        }
+      ],
+      "kotlin": [
+        {
+          "symbol": "filter",
+          "lib": "collections",
+          "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/filter.html"
+        }
+      ],
+      "ocaml": [
+        {
+          "symbol": "filter",
+          "lib": "List",
+          "doc": "https://ocaml.org/releases/4.10/htmlman/libref/List.html"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "filter",
+          "doc": "https://docs.python.org/3/library/functions.html#filter"
+        }
+      ],
+      "racket": [
+        {
+          "symbol": "filter",
+          "lib": "base",
+          "doc": "https://docs.racket-lang.org/reference/pairs.html?q=filter#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._filter%29%29"
+        }
+      ],
+      "ruby": [
+        {
+          "symbol": "filter",
+          "lib": "Array",
+          "doc": "https://apidock.com/ruby/Array/filter"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "filter",
+          "lib": "iter",
+          "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.filter"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "filter",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/collection/ArrayOps.html#filter-c24"
+        }
+      ]
+    },
+    "4": {
+      "cpp": [
+        {
+          "symbol": "inclusive_scan",
+          "lib": "<numeric>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/inclusive_scan"
+        },
+        {
+          "symbol": "partial_sum",
+          "lib": "<numeric>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/partial_sum"
+        }
+      ],
+      "clojure": [
+        {
+          "symbol": "reductions",
+          "lib": "core",
+          "doc": "https://clojuredocs.org/clojure.core/reductions"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "cumulativeFold",
+          "lib": "algorithm.iteration",
+          "doc": "https://dlang.org/library/std/algorithm/iteration/cumulative_fold.html"
+        }
+      ],
+      "elixir": [
+        {
+          "symbol": "scan",
+          "lib": "Enum",
+          "doc": "https://hexdocs.pm/elixir/Enum.html#scan/2"
+        }
+      ],
+      "gleam": [
+        {
+          "symbol": "scan",
+          "lib": "list",
+          "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#scan"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "scanl1",
+          "lib": "Data.List",
+          "doc": "https://hackage.haskell.org/package/base-4.12.0.0/docs/Prelude.html#v:scanl1"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "scan",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#scan"
+        }
+      ],
+      "kotlin": [
+        {
+          "symbol": "runningReduce",
+          "lib": "collections",
+          "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/running-reduce.html"
+        },
+        {
+          "symbol": "runningFold",
+          "lib": "collections",
+          "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/running-fold.html"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "accumulate",
+          "lib": "itertools",
+          "doc": "https://docs.python.org/3/library/itertools.html#itertools.accumulate"
+        },
+        {
+          "symbol": "cumsum",
+          "lib": "RAPIDS cuDF",
+          "doc": "https://docs.rapids.ai/api/cudf/nightly/api.html#cudf.core.series.Series.cumsum"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "scan",
+          "lib": "iter",
+          "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.scan"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "scan",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/collection/IterableOps.html#scan-fffff9e1"
+        }
+      ]
+    },
+    "5": {
+      "cpp": [
+        {
+          "symbol": "adjacent_difference",
+          "lib": "<numeric>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/adjacent_difference"
+        },
+        {
+          "symbol": "adjacent_transform",
+          "lib": "<ranges>",
+          "doc": "https://en.cppreference.com/w/cpp/ranges/adjacent_transform_view"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "mapAdjacent",
+          "lib": "Data.List.HT",
+          "doc": "https://hackage.haskell.org/package/utility-ht-0.0.15/docs/Data-List-HT.html#v:mapAdjacent"
+        }
+      ],
+      "kotlin": [
+        {
+          "symbol": "zipWithNext",
+          "lib": "collections",
+          "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/zip-with-next.html"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "pairwise",
+          "lib": "itertools",
+          "doc": "https://docs.python.org/3/library/itertools.html#itertools.pairwise"
+        }
+      ]
+    },
+    "6": {
+      "clojure": [
+        {
+          "symbol": "outer-product",
+          "lib": "core.matrix",
+          "doc": "https://mikera.github.io/core.matrix/doc/clojure.core.matrix.html#var-outer-product"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "outerProduct",
+          "lib": "Data.List.HT",
+          "doc": "https://hackage.haskell.org/package/utility-ht-0.0.15/docs/Data-List-HT.html#v:outerProduct"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "outer",
+          "lib": "NumPy",
+          "doc": "https://numpy.org/doc/stable/reference/generated/numpy.outer.html"
+        }
+      ]
+    },
+    "7": {
+      "cpp": [
+        {
+          "symbol": "inner_product",
+          "lib": "<numeric>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/inner_product"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "dotProduct",
+          "lib": "std.numeric",
+          "doc": "https://dlang.org/library/std/numeric/dot_product.html"
+        }
+      ]
+    },
+    "8": {
+      "cpp": [
+        {
+          "symbol": "iota",
+          "lib": "<numeric>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/iota"
+        }
+      ],
+      "clojure": [
+        {
+          "symbol": "range",
+          "lib": "core",
+          "doc": "https://clojuredocs.org/clojure.core/range"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "iota",
+          "lib": "range",
+          "doc": "https://dlang.org/library/std/range/iota.html"
+        }
+      ],
+      "gleam": [
+        {
+          "symbol": "range",
+          "lib": "list",
+          "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#range"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "range",
+          "lib": "Data.List.HT",
+          "doc": "https://hackage.haskell.org/package/utility-ht-0.0.15/docs/Data-List-HT.html#v:range"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "range",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#range"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "range",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/math/#Base.range"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "range",
+          "doc": "https://docs.python.org/3/library/functions.html#func-range"
+        }
+      ],
+      "racket": [
+        {
+          "symbol": "range",
+          "lib": "base",
+          "doc": "https://docs.racket-lang.org/reference/pairs.html?q=enumerate#%28def._%28%28lib._racket%2Flist..rkt%29._range%29%29"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "until",
+          "lib": "Range",
+          "doc": "https://scala-lang.org/api/current/scala/collection/immutable/Range.html"
+        }
+      ]
+    },
+    "9": {
+      "csharp": [
+        {
+          "symbol": "Select",
+          "lib": "Enumerable",
+          "doc": "https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.select"
+        }
+      ],
+      "cpp": [
+        {
+          "symbol": "enumerate",
+          "lib": "<ranges>",
+          "doc": "https://en.cppreference.com/w/cpp/ranges/enumerate_view"
+        }
+      ],
+      "clojure": [
+        {
+          "symbol": "map-indexed",
+          "lib": "core",
+          "doc": "https://clojuredocs.org/clojure.core/map-indexed"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "enumerate",
+          "lib": "range",
+          "doc": "https://dlang.org/library/std/range/enumerate.html"
+        }
+      ],
+      "elixir": [
+        {
+          "symbol": "with_index",
+          "lib": "Enum",
+          "doc": "https://hexdocs.pm/elixir/Enum.html#with_index/2"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "indexed",
+          "lib": "Data.List.Index",
+          "doc": "https://hackage.haskell.org/package/ilist-0.4.0.0/docs/Data-List-Index.html#v:indexed"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "addIndex",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#addIndex"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "enumerate",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/iterators/#Base.Iterators.enumerate"
+        }
+      ],
+      "kotlin": [
+        {
+          "symbol": "withIndex",
+          "lib": "collections",
+          "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/with-index.html"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "enumerate",
+          "doc": "https://docs.python.org/3/library/functions.html#enumerate"
+        }
+      ],
+      "racket": [
+        {
+          "symbol": "enumerate",
+          "lib": "list-utils",
+          "doc": "https://docs.racket-lang.org/list-utils/index.html?q=freq#%28def._%28%28lib._list-utils%2Fmain..rkt%29._enumerate%29%29"
+        },
+        {
+          "symbol": "indexed",
+          "lib": "data-collections",
+          "doc": "https://docs.racket-lang.org/collections/collections-api.html?q=chunk-while#%28def._%28%28lib._data%2Fcollection..rkt%29._indexed%29%29"
+        }
+      ],
+      "ruby": [
+        {
+          "symbol": "with_index",
+          "lib": "Enumerable",
+          "doc": "https://apidock.com/ruby/Enumerator/with_index"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "enumerate",
+          "lib": "iter",
+          "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.enumerate"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "zipWithIndex",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/collection/IterableOps.html#zipWithIndex-0"
+        }
+      ]
+    },
+    "10": {
+      "cpp": [
+        {
+          "symbol": "partition_copy",
+          "lib": "<algorithm>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/partition_copy"
+        }
+      ],
+      "elixir": [
+        {
+          "symbol": "split_with",
+          "lib": "Enum",
+          "doc": "https://hexdocs.pm/elixir/Enum.html#split_with/2"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "partition",
+          "lib": "Data.List",
+          "doc": "https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "partition",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/iterators/#Base.Iterators.partition"
+        }
+      ],
+      "kotlin": [
+        {
+          "symbol": "partition",
+          "lib": "collections",
+          "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/partition.html"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "partition",
+          "lib": "more-itertools",
+          "doc": "https://more-itertools.readthedocs.io/en/stable/api.html#more_itertools.partition"
+        }
+      ],
+      "racket": [
+        {
+          "symbol": "partition",
+          "lib": "base",
+          "doc": "https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._partition%29%29"
+        }
+      ],
+      "ruby": [
+        {
+          "symbol": "partition",
+          "lib": "Enumerable",
+          "doc": "https://apidock.com/ruby/Enumerable/partition"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "partition",
+          "lib": "iter",
+          "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.partition"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "partition",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/collection/Iterator.html#partition-243"
+        }
+      ]
+    },
+    "11": {
+      "cpp": [
+        {
+          "symbol": "chunk",
+          "lib": "<ranges>",
+          "doc": "https://en.cppreference.com/w/cpp/ranges/chunk_view"
+        }
+      ],
+      "clojure": [
+        {
+          "symbol": "partition",
+          "lib": "core",
+          "doc": "https://clojuredocs.org/clojure.core/partition"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "chunks",
+          "lib": "std.range",
+          "doc": "https://dlang.org/library/std/range/chunks.html#0"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "chunksOf",
+          "lib": "Data.List.Split",
+          "doc": "https://hackage.haskell.org/package/split-0.2.5/docs/Data-List-Split.html#v:chunksOf"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "splitEvery",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#splitEvery"
+        }
+      ],
+      "kotlin": [
+        {
+          "symbol": "chunked",
+          "lib": "collections",
+          "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/chunked.html"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "chunks",
+          "lib": "itertools",
+          "doc": "https://docs.rs/itertools/latest/itertools/trait.Itertools.html#method.chunks"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "grouped",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/collection/ArrayOps.html#grouped-fffffbef"
+        }
+      ]
+    },
+    "12": {
+      "elixir": [
+        {
+          "symbol": "intersperse",
+          "lib": "Enum",
+          "doc": "https://hexdocs.pm/elixir/1.12/Enum.html#intersperse/2"
+        }
+      ],
+      "gleam": [
+        {
+          "symbol": "intersperse",
+          "lib": "list",
+          "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#intersperse"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "intersperse",
+          "lib": "Data.List",
+          "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:intersperse"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "intersperse",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#intersperse"
+        }
+      ],
+      "racket": [
+        {
+          "symbol": "intersperse",
+          "lib": "seq",
+          "doc": "https://docs.racket-lang.org/seq/index.html#%28def._%28%28lib._seq%2Fmain..rkt%29._intersperse%29%29"
+        },
+        {
+          "symbol": "add-between",
+          "doc": "https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._add-between%29%29"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "intersperse",
+          "lib": "itertools",
+          "doc": "https://docs.rs/itertools/latest/itertools/fn.intersperse.html"
+        }
+      ]
+    },
+    "13": {
+      "cpp": [
+        {
+          "symbol": "partition",
+          "lib": "<algorithm>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/partition"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "partition",
+          "lib": "algorithm.sorting",
+          "doc": "https://dlang.org/library/std/algorithm/sorting/partition.html"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "partition",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#partition"
+        }
+      ]
+    },
+    "14": {
+      "cpp": [
+        {
+          "symbol": "unique",
+          "lib": "<algorithm>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/unique"
+        },
+        {
+          "symbol": "adjacent_filter",
+          "lib": "range-v3",
+          "doc": "https://ericniebler.github.io/range-v3/structranges_1_1views_1_1adjacent__filter__fn.html"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "uniq",
+          "lib": "algorithm.iteration",
+          "doc": "https://dlang.org/phobos/std_algorithm_iteration.html#uniq"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "uniq",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#uniq"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "dedup",
+          "lib": "itertools",
+          "doc": "https://docs.rs/itertools/latest/itertools/trait.Itertools.html#method.dedup"
+        }
+      ]
+    },
+    "15": {
+      "csharp": [
+        {
+          "symbol": "Distinct",
+          "lib": "Enumerable",
+          "doc": "https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.distinct"
+        }
+      ],
+      "clojure": [
+        {
+          "symbol": "distinct",
+          "lib": "core",
+          "doc": "https://clojuredocs.org/clojure.core/distinct"
+        }
+      ],
+      "common_lisp": [
+        {
+          "symbol": "remove-duplicates",
+          "doc": "https://novaspec.org/cl/f_remove-duplicates"
+        }
+      ],
+      "elixir": [
+        {
+          "symbol": "uniq",
+          "lib": "Enum",
+          "doc": "https://hexdocs.pm/elixir/Enum.html#uniq/1"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "nub",
+          "lib": "Data.List",
+          "doc": "https://hackage.haskell.org/package/base-4.18.1.0/docs/Data-List.html#v:nub"
+        },
+        {
+          "symbol": "sortUniq",
+          "lib": "Data.List.Unique",
+          "doc": "https://hackage.haskell.org/package/Unique-0.4.7.7/docs/Data-List-Unique.html#v:sortUniq"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "uniq",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#uniq"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "unique",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/collections/#Base.unique"
+        }
+      ],
+      "kotlin": [
+        {
+          "symbol": "distinct",
+          "lib": "collections",
+          "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/distinct.html"
+        }
+      ],
+      "ocaml": [
+        {
+          "symbol": "sort_uniq",
+          "lib": "List",
+          "doc": "https://ocaml.org/api/List.html#VALsort_uniq"
+        }
+      ],
+      "racket": [
+        {
+          "symbol": "remove-duplicates",
+          "doc": "https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket/list..rkt%29._remove-duplicates%29%29"
+        }
+      ],
+      "ruby": [
+        {
+          "symbol": "uniq",
+          "lib": "Array",
+          "doc": "https://apidock.com/ruby/Array/uniq"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "unique",
+          "lib": "itertools",
+          "doc": "https://docs.rs/itertools/latest/itertools/trait.Itertools.html#method.unique"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "distinct",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/collection/SeqOps.html#distinct-0"
+        }
+      ]
+    },
+    "16": {
+      "cpp": [
+        {
+          "symbol": "to_string",
+          "lib": "<string>",
+          "doc": "https://en.cppreference.com/w/cpp/string/basic_string/to_string"
+        }
+      ],
+      "clojure": [
+        {
+          "symbol": "str",
+          "lib": "core",
+          "doc": "https://clojuredocs.org/clojure.core/str"
+        }
+      ],
+      "elixir": [
+        {
+          "symbol": "to_string",
+          "lib": "various",
+          "doc": "https://hexdocs.pm/elixir/Integer.html#to_string/1"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "show",
+          "lib": "Prelude",
+          "doc": "https://hackage.haskell.org/package/base-4.12.0.0/docs/Prelude.html#v:show"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "toString",
+          "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/toString"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "string",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/strings/#Base.string"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "str",
+          "doc": "https://docs.python.org/3/library/stdtypes.html#text-sequence-type-str"
+        }
+      ],
+      "ruby": [
+        {
+          "symbol": "to_s",
+          "doc": "https://apidock.com/ruby/Object/to_s"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "to_string",
+          "lib": "string",
+          "doc": "https://doc.rust-lang.org/std/string/trait.ToString.html#tymethod.to_string"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "toString",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/reflect/AnyValManifest.html#toString-0"
+        }
+      ]
+    },
+    "17": {
+      "cpp": [
+        {
+          "symbol": "contains",
+          "lib": "algorithm",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/ranges/contains"
+        }
+      ],
+      "clojure": [
+        {
+          "symbol": "contains?",
+          "lib": "core",
+          "doc": "https://clojuredocs.org/clojure.core/contains_q"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "canFind",
+          "lib": "algorithm.searching",
+          "doc": "https://dlang.org/library/std/algorithm/searching/can_find.can_find.html"
+        }
+      ],
+      "elixir": [
+        {
+          "symbol": "member?",
+          "lib": "Enum",
+          "doc": "https://hexdocs.pm/elixir/Enum.html#member?/2"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "elem",
+          "lib": "Prelude",
+          "doc": "https://hackage.haskell.org/package/base-4.12.0.0/docs/Prelude.html#v:elem"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "includes",
+          "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "in",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/collections/#Base.in"
+        },
+        {
+          "symbol": "contains",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/strings/#Base.contains"
+        }
+      ],
+      "kotlin": [
+        {
+          "symbol": "contains",
+          "lib": "collections",
+          "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/contains.html"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "in",
+          "doc": "https://www.programiz.com/python-programming/keyword-list#in"
+        }
+      ],
+      "racket": [
+        {
+          "symbol": "member",
+          "lib": "base",
+          "doc": "https://docs.racket-lang.org/reference/pairs.html?q=map#%28def._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._member%29%29"
+        }
+      ],
+      "ruby": [
+        {
+          "symbol": "include?",
+          "lib": "various",
+          "doc": "https://apidock.com/ruby/Array/include%3F"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "contains",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/collection/Iterator.html#contains-4ad"
+        }
+      ]
+    },
+    "18": {
+      "js": [
+        {
+          "symbol": "where",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#where"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "findall",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/arrays/#Base.findall-Tuple{Function,%20Any}"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "where",
+          "lib": "NumPy",
+          "doc": "https://numpy.org/doc/stable/reference/generated/numpy.where.html"
+        }
+      ]
+    },
+    "19": {
+      "clojure": [
+        {
+          "symbol": "frequencies",
+          "lib": "core",
+          "doc": "https://clojuredocs.org/clojure.core/frequencies"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "count",
+          "lib": "Data.List.Unique",
+          "doc": "https://hackage.haskell.org/package/Unique-0.4.7.7/docs/Data-List-Unique.html#v:count"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "count",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#count"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "Counter",
+          "lib": "collections",
+          "doc": "https://docs.python.org/3/library/collections.html#collections.Counter"
+        },
+        {
+          "symbol": "value_counts",
+          "lib": "RAPIDS cuDF",
+          "doc": "https://docs.rapids.ai/api/cudf/stable/api.html#cudf.core.series.Series.value_counts"
+        }
+      ],
+      "racket": [
+        {
+          "symbol": "frequencies",
+          "lib": "list-utils",
+          "doc": "https://docs.racket-lang.org/list-utils/index.html?q=freq#%28def._%28%28lib._list-utils%2Fmain..rkt%29._frequencies%29%29"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "counts",
+          "lib": "itertools",
+          "doc": "https://docs.rs/itertools/latest/itertools/trait.Itertools.html#method.counts"
+        }
+      ]
+    },
+    "20": {
+      "cpp": [
+        {
+          "symbol": "any_of",
+          "lib": "<algorithm>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/all_any_none_of"
+        }
+      ],
+      "clojure": [
+        {
+          "symbol": "some",
+          "lib": "core",
+          "doc": "https://clojuredocs.org/clojure.core/some"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "any",
+          "lib": "algorithm.searching",
+          "doc": "https://dlang.org/library/std/algorithm/searching/any.html"
+        }
+      ],
+      "elixir": [
+        {
+          "symbol": "any?",
+          "lib": "Enum",
+          "doc": "https://hexdocs.pm/elixir/Enum.html#any?/2"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "any",
+          "lib": "Prelude",
+          "doc": "https://hackage.haskell.org/package/base-4.12.0.0/docs/Prelude.html#v:any"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "some",
+          "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some"
+        },
+        {
+          "symbol": "any",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#any"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "any",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/collections/#Base.any-Tuple%7BAny%7D"
+        }
+      ],
+      "kotlin": [
+        {
+          "symbol": "any",
+          "lib": "collections",
+          "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/any.html"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "any",
+          "doc": "https://docs.python.org/3/library/functions.html#any"
+        }
+      ],
+      "racket": [
+        {
+          "symbol": "memf",
+          "lib": "base",
+          "doc": "https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._memf%29%29"
+        }
+      ],
+      "ruby": [
+        {
+          "symbol": "any?",
+          "lib": "Enumerable",
+          "doc": "https://apidock.com/ruby/Enumerable/any%3F"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "any",
+          "lib": "iter",
+          "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.any"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "exists",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/collection/IterableOnceOps.html#exists-fffff66f"
+        }
+      ]
+    },
+    "21": {
+      "erlang": [
+        {
+          "symbol": "filter",
+          "lib": "lists",
+          "doc": "https://www.erlang.org/doc/apps/stdlib/lists.html#filter/2"
+        }
+      ],
+      "csharp": [
+        {
+          "symbol": "join",
+          "lib": "String",
+          "doc": "https://docs.microsoft.com/en-us/dotnet/api/system.string.join?view=netframework-4.8"
+        }
+      ],
+      "cpp": [
+        {
+          "symbol": "join",
+          "lib": "<ranges>",
+          "doc": "https://en.cppreference.com/w/cpp/ranges/join_view"
+        }
+      ],
+      "clojure": [
+        {
+          "symbol": "join",
+          "lib": "string",
+          "doc": "https://clojuredocs.org/clojure.string/join"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "join",
+          "lib": "array",
+          "doc": "https://dlang.org/library/std/array/join.html"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "concat",
+          "lib": "Prelude",
+          "doc": "https://hackage.haskell.org/package/base-4.12.0.0/docs/Prelude.html#v:concat"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "join",
+          "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "join",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/strings/#Base.join"
+        }
+      ],
+      "kotlin": [
+        {
+          "symbol": "joinTo",
+          "lib": "collections",
+          "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/join-to.html"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "join",
+          "lib": "str",
+          "doc": "https://docs.python.org/3/library/stdtypes.html#str.join"
+        }
+      ],
+      "racket": [
+        {
+          "symbol": "join",
+          "lib": "base",
+          "doc": "https://docs.racket-lang.org/algebraic/class_base.html?q=some#%28def._%28%28lib._algebraic%2Fcontrol%2Fmonad..rkt%29._join%29%29"
+        }
+      ],
+      "ruby": [
+        {
+          "symbol": "join",
+          "lib": "various",
+          "doc": "https://apidock.com/ruby/Array/join"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "join",
+          "lib": "vec",
+          "doc": "https://doc.rust-lang.org/std/vec/struct.Vec.html#method.join"
+        },
+        {
+          "symbol": "concat",
+          "lib": "vec",
+          "doc": "https://doc.rust-lang.org/std/vec/struct.Vec.html#method.concat"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "flatten",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/collection/IterableOnceOps.html#flatten-5d3"
+        },
+        {
+          "symbol": "mkString",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/collection/IterableOnceExtensionMethods.html#mkString-0"
+        }
+      ]
+    },
+    "22": {
+      "clojure": [
+        {
+          "symbol": "transpose",
+          "lib": "core.matrix",
+          "doc": "https://mikera.github.io/core.matrix/doc/clojure.core.matrix.html#var-transpose"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "transposed",
+          "lib": "range",
+          "doc": "https://dlang.org/library/std/range/transposed.html"
+        }
+      ],
+      "elixir": [
+        {
+          "symbol": "transpose",
+          "lib": "Matrix",
+          "doc": "https://hexdocs.pm/matrix/Matrix.html#transpose/1"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "transpose",
+          "lib": "Data.List",
+          "doc": "https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:transpose"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "transpose",
+          "lib": "LinearAlgebra",
+          "doc": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/#Base.transpose"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "zip(*)",
+          "doc": "https://docs.python.org/3/library/functions.html#zip"
+        },
+        {
+          "symbol": "transpose",
+          "lib": "pandas",
+          "doc": "https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.transpose.html"
+        }
+      ],
+      "ruby": [
+        {
+          "symbol": "transpose",
+          "lib": "Array",
+          "doc": "https://apidock.com/ruby/Array/transpose"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "transpose",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/collection/ArrayOps.html#transpose-fffff875"
+        }
+      ]
+    },
+    "23": {
+      "cpp": [
+        {
+          "symbol": "chunk_by",
+          "lib": "range-v3",
+          "doc": "https://ericniebler.github.io/range-v3/index.html#tutorial-views"
+        }
+      ],
+      "clojure": [
+        {
+          "symbol": "partition-by",
+          "lib": "core",
+          "doc": "https://clojuredocs.org/clojure.core/partition-by"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "chunkBy",
+          "lib": "algorith.iteration",
+          "doc": "https://dlang.org/library/std/algorithm/iteration/chunk_by.html"
+        }
+      ],
+      "elixir": [
+        {
+          "symbol": "chunk_while",
+          "lib": "Enum",
+          "doc": "https://hexdocs.pm/elixir/Enum.html#chunk_while/4"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "groupBy",
+          "lib": "Data.List.HT",
+          "doc": "https://hackage.haskell.org/package/utility-ht-0.0.15/docs/Data-List-HT.html#v:groupBy"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "splitWhen",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#splitWhen"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "groupby",
+          "lib": "itertools",
+          "doc": "https://docs.python.org/3/library/itertools.html#itertools.groupby"
+        }
+      ],
+      "ruby": [
+        {
+          "symbol": "chunk_while",
+          "lib": "Enumerable",
+          "doc": "https://apidock.com/ruby/Enumerable/chunk_while"
+        },
+        {
+          "symbol": "slice_when",
+          "lib": "Enumerable",
+          "doc": "https://apidock.com/ruby/v2_5_5/Enumerable/slice_when"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "chunk_by",
+          "doc": "https://doc.rust-lang.org/std/primitive.slice.html#method.chunk_by"
+        }
+      ]
+    },
+    "24": {
+      "cpp": [
+        {
+          "symbol": "repeat",
+          "lib": "range-v3",
+          "doc": "https://ericniebler.github.io/range-v3/index.html#tutorial-views"
+        }
+      ],
+      "clojure": [
+        {
+          "symbol": "repeat",
+          "lib": "core",
+          "doc": "https://clojuredocs.org/clojure.core/repeat"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "repeat",
+          "lib": "range",
+          "doc": "https://dlang.org/library/std/range/repeat.html"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "repeat",
+          "lib": "Prelude",
+          "doc": "https://hackage.haskell.org/package/base-4.14.0.0/docs/Prelude.html#v:repeat"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "repeat",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#repeat"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "repeat",
+          "lib": "iter",
+          "doc": "https://doc.rust-lang.org/std/iter/fn.repeat.html"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "continually",
+          "lib": "LazyList",
+          "doc": "https://scala-lang.org/api/current/scala/collection/immutable/LazyList$.html#continually-fffff347"
+        }
+      ]
+    },
+    "25": {
+      "csharp": [
+        {
+          "symbol": "repeat",
+          "lib": "Enumerable",
+          "doc": "https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.repeat?view=netcore-3.1"
+        }
+      ],
+      "cpp": [
+        {
+          "symbol": "repeat_n",
+          "lib": "range-v3",
+          "doc": "https://ericniebler.github.io/range-v3/index.html#tutorial-views"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "replicate",
+          "lib": "Prelude",
+          "doc": "https://hackage.haskell.org/package/base-4.14.0.0/docs/Prelude.html#v:replicate"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "repeat",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#repeat"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "repeat",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/arrays/#Base.repeat"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "tabulate",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/Array$.html#tabulate-fffffde9"
+        }
+      ]
+    },
+    "27": {
+      "cpp": [
+        {
+          "symbol": "slide",
+          "lib": "<ranges>",
+          "doc": "https://en.cppreference.com/w/cpp/ranges/slide_view"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "slide",
+          "lib": "std.range",
+          "doc": "https://dlang.org/library/std/range/slide.html"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "aperture",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#aperture"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "sliding",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/collection/IterableOps.html#sliding-fffffbef"
+        }
+      ]
+    },
+    "28": {
+      "cpp": [
+        {
+          "symbol": "zip",
+          "lib": "<ranges>",
+          "doc": "https://en.cppreference.com/w/cpp/ranges/zip_view"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "zip",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#zip"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "zip",
+          "doc": "https://docs.python.org/3/library/functions.html#zip"
+        }
+      ]
+    },
+    "30": {
+      "cpp": [
+        {
+          "symbol": "transform",
+          "lib": "<algorithm>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/transform"
+        },
+        {
+          "symbol": "zip_transform",
+          "lib": "<ranges>",
+          "doc": "https://en.cppreference.com/w/cpp/ranges/zip_transform_view.html"
+        }
+      ],
+      "clojure": [
+        {
+          "symbol": "map",
+          "lib": "core",
+          "doc": "https://clojuredocs.org/clojure.core/map"
+        }
+      ],
+      "gleam": [
+        {
+          "symbol": "map2",
+          "lib": "list",
+          "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#map2"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "zipWith",
+          "lib": "Prelude",
+          "doc": "https://hackage.haskell.org/package/base-4.14.0.0/docs/Prelude.html#v:zipWith"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "map",
+          "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+        }
+      ],
+      "ocaml": [
+        {
+          "symbol": "map2",
+          "lib": "List",
+          "doc": "https://caml.inria.fr/pub/docs/manual-ocaml/libref/List.html"
+        }
+      ],
+      "racket": [
+        {
+          "symbol": "map",
+          "lib": "base",
+          "doc": "https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fmap..rkt%29._map%29%29"
+        }
+      ]
+    },
+    "31": {
+      "erlang": [
+        {
+          "symbol": "foldl",
+          "lib": "lists",
+          "doc": "https://www.erlang.org/doc/apps/stdlib/lists.html#foldl/3"
+        },
+        {
+          "symbol": "map",
+          "lib": "lists",
+          "doc": "https://www.erlang.org/doc/apps/stdlib/lists.html#map/2"
+        },
+        {
+          "symbol": "any",
+          "lib": "lists",
+          "doc": "https://www.erlang.org/doc/apps/stdlib/lists.html#any/2"
+        },
+        {
+          "symbol": "all",
+          "lib": "lists",
+          "doc": "https://www.erlang.org/doc/apps/stdlib/lists.html#all/2"
+        },
+        {
+          "symbol": "max",
+          "lib": "lists",
+          "doc": "https://www.erlang.org/doc/apps/stdlib/lists.html#max/1"
+        },
+        {
+          "symbol": "min",
+          "lib": "lists",
+          "doc": "https://www.erlang.org/doc/apps/stdlib/lists.html#min/1"
+        }
+      ],
+      "csharp": [
+        {
+          "symbol": "All",
+          "lib": "Linq",
+          "doc": "https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.all?view=netcore-3.1"
+        }
+      ],
+      "cpp": [
+        {
+          "symbol": "all_of",
+          "lib": "<algorithm>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/all_any_none_of"
+        }
+      ],
+      "clojure": [
+        {
+          "symbol": "every?",
+          "lib": "core",
+          "doc": "https://clojuredocs.org/clojure.core/every_q"
+        }
+      ],
+      "common_lisp": [
+        {
+          "symbol": "every",
+          "doc": "https://novaspec.org/cl/f_every"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "all",
+          "lib": "std.algorithm",
+          "doc": "https://dlang.org/library/std/algorithm/searching/all.all.html"
+        }
+      ],
+      "elixir": [
+        {
+          "symbol": "all?",
+          "lib": "Enum",
+          "doc": "https://hexdocs.pm/elixir/Enum.html#all?/2"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "all",
+          "lib": "Prelude",
+          "doc": "https://hackage.haskell.org/package/base-4.14.0.0/docs/GHC-List.html#v:all"
+        }
+      ],
+      "java": [
+        {
+          "symbol": "allMatch",
+          "lib": "Streams",
+          "doc": "https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html#allMatch-java.util.function.Predicate-"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "every",
+          "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every"
+        },
+        {
+          "symbol": "all",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#all"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "all",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/collections/#Base.all-Tuple%7BAny%7D"
+        }
+      ],
+      "kotlin": [
+        {
+          "symbol": "all",
+          "lib": "sequences",
+          "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.sequences/all.html"
+        }
+      ],
+      "ocaml": [
+        {
+          "symbol": "for_all",
+          "lib": "List",
+          "doc": "https://caml.inria.fr/pub/docs/manual-ocaml/libref/List.html"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "all",
+          "doc": "https://docs.python.org/3/library/functions.html#all"
+        }
+      ],
+      "ruby": [
+        {
+          "symbol": "all",
+          "lib": "Enumerable",
+          "doc": "https://apidock.com/ruby/Enumerable/all%3F"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "all",
+          "lib": "iter",
+          "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.all"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "forall",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/collection/IterableOnceOps.html#forall-fffff66f"
+        }
+      ]
+    },
+    "33": {
+      "common_lisp": [
+        {
+          "symbol": "butLast",
+          "doc": "https://novaspec.org/cl/f_butlast"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "init",
+          "lib": "Data.List",
+          "doc": "https://hackage.haskell.org/package/base-4.21.0.0/docs/Prelude.html#v:init"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "init",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#init"
+        }
+      ]
+    },
+    "34": {
+      "cpp": [
+        {
+          "symbol": "drop",
+          "lib": "<ranges>",
+          "doc": "https://en.cppreference.com/w/cpp/ranges/drop_view"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "drop",
+          "lib": "Prelude",
+          "doc": "https://hackage.haskell.org/package/base-4.21.0.0/docs/Prelude.html#v:drop"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "drop",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#drop"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "drop",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/iterators/#Base.Iterators.drop"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "skip",
+          "lib": "iter",
+          "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.skip"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "drop",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/collection/IterableOps.html#drop-aba"
+        }
+      ]
+    },
+    "35": {
+      "cpp": [
+        {
+          "symbol": "take",
+          "lib": "<ranges>",
+          "doc": "https://en.cppreference.com/w/cpp/ranges/take_view"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "take",
+          "lib": "Prelude",
+          "doc": "https://hackage.haskell.org/package/base-4.21.0.0/docs/Prelude.html#v:take"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "take",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#take"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "take",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/iterators/#Base.Iterators.take"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "take",
+          "lib": "iter",
+          "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.take"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "take",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/collection/IterableOps.html#take-aba"
+        }
+      ]
+    },
+    "36": {
+      "cpp": [
+        {
+          "symbol": "minmax_element",
+          "lib": "<algorithm>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/ranges/minmax_element"
+        },
+        {
+          "symbol": "minmax",
+          "lib": "<algorithm>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/ranges/minmax"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "extrema",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/collections/#Base.extrema"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "minmax",
+          "lib": "more-itertools",
+          "doc": "https://more-itertools.readthedocs.io/en/stable/api.html#more_itertools.minmax"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "minmax",
+          "lib": "itertools",
+          "doc": "https://docs.rs/itertools/latest/itertools/trait.Itertools.html#method.minmax"
+        }
+      ]
+    },
+    "37": {
+      "csharp": [
+        {
+          "symbol": "Max",
+          "lib": "Linq",
+          "doc": "https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.max"
+        }
+      ],
+      "cpp": [
+        {
+          "symbol": "max_element",
+          "lib": "<algorithm>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/max_element"
+        }
+      ],
+      "common_lisp": [
+        {
+          "symbol": "max",
+          "doc": "https://novaspec.org/cl/f_max"
+        }
+      ],
+      "elixir": [
+        {
+          "symbol": "max",
+          "lib": "Enum",
+          "doc": "https://hexdocs.pm/elixir/Enum.html#max/1"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "maximum",
+          "lib": "Prelude",
+          "doc": "https://hackage.haskell.org/package/base-4.21.0.0/docs/Prelude.html#v:maximum"
+        }
+      ],
+      "java": [
+        {
+          "symbol": "max",
+          "lib": "Streams",
+          "doc": "https://docs.oracle.com/javase/8/docs/api/java/util/stream/IntStream.html#max--"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "Math.max",
+          "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max"
+        },
+        {
+          "symbol": "max",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#max"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "maximum",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/collections/#Base.maximum"
+        }
+      ],
+      "kotlin": [
+        {
+          "symbol": "max",
+          "lib": "Sequence",
+          "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/max.html"
+        }
+      ],
+      "ocaml": [
+        {
+          "symbol": "max",
+          "doc": "https://ocaml.org/api/Stdlib.html#max"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "max",
+          "doc": "https://docs.python.org/3/library/functions.html#max"
+        }
+      ],
+      "ruby": [
+        {
+          "symbol": "max",
+          "doc": "https://apidock.com/ruby/Enumerable/max"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "max",
+          "lib": "iter",
+          "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.max"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "max",
+          "doc": "https://www.scala-lang.org/api/current/scala/collection/IterableOps.html#max-ffffff34"
+        }
+      ]
+    },
+    "38": {
+      "csharp": [
+        {
+          "symbol": "Min",
+          "lib": "Linq",
+          "doc": "https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.min"
+        }
+      ],
+      "cpp": [
+        {
+          "symbol": "min_element",
+          "lib": "<algorithm>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/min_element"
+        }
+      ],
+      "common_lisp": [
+        {
+          "symbol": "min",
+          "doc": "https://novaspec.org/cl/f_max"
+        }
+      ],
+      "elixir": [
+        {
+          "symbol": "min",
+          "lib": "Enum",
+          "doc": "https://hexdocs.pm/elixir/Enum.html#min/1"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "minimum",
+          "lib": "Prelude",
+          "doc": "https://hackage.haskell.org/package/base-4.21.0.0/docs/Prelude.html#v:minimum"
+        }
+      ],
+      "java": [
+        {
+          "symbol": "min",
+          "lib": "Streams",
+          "doc": "https://docs.oracle.com/javase/8/docs/api/java/util/stream/IntStream.html#min--"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "Math.min",
+          "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min"
+        },
+        {
+          "symbol": "min",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#min"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "minimum",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/collections/#Base.minimum"
+        }
+      ],
+      "kotlin": [
+        {
+          "symbol": "min",
+          "lib": "Sequence",
+          "doc": "https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/min.html"
+        }
+      ],
+      "ocaml": [
+        {
+          "symbol": "min",
+          "doc": "https://ocaml.org/api/Stdlib.html#min"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "min",
+          "doc": "https://docs.python.org/3/library/functions.html#min"
+        }
+      ],
+      "ruby": [
+        {
+          "symbol": "min",
+          "doc": "https://apidock.com/ruby/Enumerable/min"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "min",
+          "lib": "iter",
+          "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.min"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "min",
+          "doc": "https://www.scala-lang.org/api/current/scala/collection/IterableOps.html#min-ffffff34"
+        }
+      ]
+    },
+    "41": {
+      "julia": [
+        {
+          "symbol": "diff",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/arrays/#Base.diff"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "diff",
+          "lib": "NumPy",
+          "doc": "https://numpy.org/doc/stable/reference/generated/numpy.diff.html"
+        }
+      ]
+    },
+    "42": {
+      "cpp": [
+        {
+          "symbol": "concat",
+          "lib": "<ranges>",
+          "doc": "https://en.cppreference.com/w/cpp/ranges/concat_view"
+        }
+      ],
+      "clojure": [
+        {
+          "symbol": "concat",
+          "lib": "List",
+          "doc": "https://clojuredocs.org/clojure.core/concat"
+        }
+      ],
+      "elixir": [
+        {
+          "symbol": "concat",
+          "lib": "Enum",
+          "doc": "https://hexdocs.pm/elixir/Enum.html#concat/2"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "concat",
+          "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "vcat",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/arrays/#Base.vcat"
+        },
+        {
+          "symbol": "append!",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/collections/#Base.append!"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "append",
+          "lib": "list",
+          "doc": "https://docs.python.org/3/tutorial/introduction.html#lists"
+        },
+        {
+          "symbol": "chain",
+          "lib": "itertools",
+          "doc": "https://docs.python.org/3/library/itertools.html#itertools.chain"
+        }
+      ],
+      "racket": [
+        {
+          "symbol": "append",
+          "lib": "base",
+          "doc": "https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "chain",
+          "lib": "iter",
+          "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.chain"
+        },
+        {
+          "symbol": "append",
+          "lib": "vec",
+          "doc": "https://doc.rust-lang.org/std/vec/struct.Vec.html#method.append"
+        }
+      ],
+      "scala": [
+        {
+          "symbol": "appendedAll",
+          "lib": "various",
+          "doc": "https://scala-lang.org/api/current/scala/collection/immutable/IndexedSeqOps.html#appendedAll-1dd"
+        }
+      ]
+    },
+    "51": {
+      "common_lisp": [
+        {
+          "symbol": "apply",
+          "doc": "https://novaspec.org/cl/f_apply"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "allEqual",
+          "lib": "Data.List.HT",
+          "doc": "https://hackage.haskell.org/package/utility-ht-0.0.15/docs/Data-List-HT.html#v:allEqual"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "allEqual",
+          "lib": "bbo",
+          "doc": "https://tnfe.github.io/bbo/#allequal"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "all_equal",
+          "lib": "more-itertools",
+          "doc": "https://more-itertools.readthedocs.io/en/stable/api.html#more_itertools.all_equal"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "all_equal",
+          "lib": "itertools",
+          "doc": "https://docs.rs/itertools/latest/itertools/trait.Itertools.html#method.all_equal"
+        }
+      ]
+    },
+    "100": {
+      "cpp": [
+        {
+          "symbol": "cartesian_product",
+          "lib": "range-v3",
+          "doc": "https://ericniebler.github.io/range-v3/index.html#tutorial-views"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "cartesianProduct",
+          "lib": "std.algorithm.setops",
+          "doc": "https://dlang.org/library/std/algorithm/setops/cartesian_product.html"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "xprod",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#xprod"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "product",
+          "lib": "IterTools",
+          "doc": "https://juliacollections.github.io/IterTools.jl/v0.2.1/#product(xs...)-1"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "product",
+          "lib": "itertools",
+          "doc": "https://docs.python.org/3/library/itertools.html#itertools.product"
+        }
+      ],
+      "racket": [
+        {
+          "symbol": "cartesian-product",
+          "lib": "base",
+          "doc": "https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._cartesian-product%29%29"
+        }
+      ],
+      "ruby": [
+        {
+          "symbol": "product",
+          "lib": "Array",
+          "doc": "https://apidock.com/ruby/Array/product"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "cartesian_product",
+          "lib": "itertools",
+          "doc": "https://docs.rs/itertools/latest/itertools/trait.Itertools.html#method.cartesian_product"
+        }
+      ]
+    },
+    "4104": {
+      "cpp": [
+        {
+          "symbol": "rotate",
+          "lib": "<algorithm>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/rotate"
+        }
+      ],
+      "d": [
+        {
+          "symbol": "bringToFront",
+          "lib": "algorithm.mutation",
+          "doc": "https://dlang.org/library/std/algorithm/mutation/bring_to_front.html"
+        }
+      ],
+      "java": [
+        {
+          "symbol": "rotate",
+          "lib": "Collections",
+          "doc": "https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#rotate(java.util.List,%20int)"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "circshift",
+          "doc": "https://docs.julialang.org/en/v1/base/arrays/#Base.circshift"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "rotate",
+          "lib": "collections",
+          "doc": "https://docs.python.org/3/library/collections.html#collections.deque.rotate"
+        }
+      ],
+      "ruby": [
+        {
+          "symbol": "rotate",
+          "lib": "Array",
+          "doc": "https://apidock.com/ruby/v2_5_5/Array/rotate"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "rotate_left",
+          "lib": "slice",
+          "doc": "https://doc.rust-lang.org/stable/std/primitive.slice.html#method.rotate_left"
+        }
+      ]
+    },
+    "4321": {
+      "csharp": [
+        {
+          "symbol": "Reverse",
+          "lib": "Enumerable",
+          "doc": "https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.reverse"
+        }
+      ],
+      "cpp": [
+        {
+          "symbol": "reverse",
+          "lib": "<ranges>",
+          "doc": "https://en.cppreference.com/w/cpp/algorithm/ranges/reverse"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "reverse",
+          "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reverse"
+        }
+      ],
+      "julia": [
+        {
+          "symbol": "reverse",
+          "lib": "Base",
+          "doc": "https://docs.julialang.org/en/v1/base/arrays/#Base.reverse-Tuple%7BAbstractVector%7D"
+        }
+      ],
+      "python": [
+        {
+          "symbol": "reversed",
+          "doc": "https://docs.python.org/3/library/functions.html#reversed"
+        },
+        {
+          "symbol": "reverse",
+          "doc": "https://docs.python.org/3/library/stdtypes.html#mutable-sequence-types"
+        }
+      ],
+      "rust": [
+        {
+          "symbol": "rev",
+          "lib": "iter",
+          "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.rev"
+        }
+      ]
+    },
+    "5020": {
+      "js": [
+        {
+          "symbol": "pipe",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#pipe"
+        }
+      ]
+    },
+    "5030": {
+      "cpp": [
+        {
+          "symbol": "flip",
+          "lib": "boost::hana",
+          "doc": "https://www.boost.org/doc/libs/1_88_0/boost/hana/functional/flip.hpp"
+        }
+      ],
+      "haskell": [
+        {
+          "symbol": "flip",
+          "doc": "https://hackage.haskell.org/package/base-4.21.0.0/docs/Prelude.html#v:flip"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "flip",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#flip"
+        }
+      ]
+    },
+    "5090": {
+      "cpp": [
+        {
+          "symbol": "identity",
+          "lib": "<functional>",
+          "doc": "https://en.cppreference.com/w/cpp/utility/functional/identity"
+        }
+      ],
+      "js": [
+        {
+          "symbol": "identity",
+          "lib": "ramda",
+          "doc": "https://ramdajs.com/docs/#identity"
+        }
+      ]
+    },
+    "5230": {
+      "haskell": [
+        {
+          "symbol": "join",
+          "lib": "Control.Monad",
+          "doc": "https://hackage.haskell.org/package/base-4.21.0.0/docs/Control-Monad.html#v:join"
+        }
+      ]
+    }
+  }
+}

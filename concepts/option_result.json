@@ -1,0 +1,77 @@
+{
+  "category": "option_result",
+  "concepts": [
+    {
+      "id": "opt.get_or",
+      "summary": "Extract the value from Some or return a fallback",
+      "category": "option_result",
+      "signature": "(Option<A>, A) -> A",
+      "langs": {
+        "workman": [{ "symbol": "Option.getOr" }],
+        "sml": [{ "symbol": "Option.getOpt" }],
+        "ocaml": [{ "symbol": "Option.value" }],
+        "haskell": [{ "symbol": "fromMaybe", "lib": "Data.Maybe" }],
+        "rust": [{ "symbol": "Option::unwrap_or" }],
+        "gleam": [{ "symbol": "option.unwrap" }],
+        "grain": [{ "symbol": "Option.unwrapWithDefault" }],
+        "fsharp": [{ "symbol": "Option.defaultValue" }]
+      }
+    },
+    {
+      "id": "opt.and_then",
+      "summary": "Chain an Option-returning function on a Some value",
+      "category": "option_result",
+      "signature": "(Option<A>, A -> Option<B>) -> Option<B>",
+      "langs": {
+        "workman": [{ "symbol": "Option.andThen" }],
+        "ocaml": [{ "symbol": "Option.bind" }],
+        "rust": [{ "symbol": "Option::and_then" }],
+        "gleam": [{ "symbol": "option.then" }],
+        "grain": [{ "symbol": "Option.flatMap" }],
+        "fsharp": [{ "symbol": "Option.bind" }]
+      }
+    },
+    {
+      "id": "opt.join",
+      "summary": "Flatten a nested Option<Option<A>> into Option<A>",
+      "category": "option_result",
+      "signature": "Option<Option<A>> -> Option<A>",
+      "langs": {
+        "workman": [{ "symbol": "Option.join" }],
+        "sml": [{ "symbol": "Option.join" }],
+        "ocaml": [{ "symbol": "Option.join" }],
+        "rust": [{ "symbol": "Option::flatten" }],
+        "gleam": [{ "symbol": "option.flatten" }],
+        "grain": [{ "symbol": "Option.flatten" }]
+      }
+    },
+    {
+      "id": "res.get_or",
+      "summary": "Extract the Ok value or return a fallback",
+      "category": "option_result",
+      "signature": "(Result<A, E>, A) -> A",
+      "langs": {
+        "workman": [{ "symbol": "Result.getOr" }],
+        "ocaml": [{ "symbol": "Result.value" }],
+        "rust": [{ "symbol": "Result::unwrap_or" }],
+        "gleam": [{ "symbol": "result.unwrap" }],
+        "grain": [{ "symbol": "Result.unwrapWithDefault" }],
+        "fsharp": [{ "symbol": "Result.defaultValue" }]
+      }
+    },
+    {
+      "id": "res.and_then",
+      "summary": "Chain a Result-returning function on an Ok value",
+      "category": "option_result",
+      "signature": "(Result<A, E>, A -> Result<B, E>) -> Result<B, E>",
+      "langs": {
+        "workman": [{ "symbol": "Result.andThen" }],
+        "ocaml": [{ "symbol": "Result.bind" }],
+        "rust": [{ "symbol": "Result::and_then" }],
+        "gleam": [{ "symbol": "result.try" }],
+        "grain": [{ "symbol": "Result.flatMap" }],
+        "fsharp": [{ "symbol": "Result.bind" }]
+      }
+    }
+  ]
+}

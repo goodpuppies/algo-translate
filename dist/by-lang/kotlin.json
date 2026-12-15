@@ -1,0 +1,956 @@
+{
+  "target": "kotlin",
+  "generatedAt": "2026-12-15T10:11:05.429Z",
+  "conceptCount": 13,
+  "bySymbol": {
+    "map": {
+      "conceptId": "seq.map",
+      "summary": "Transform every element of a sequence with a function",
+      "aliases": [
+        "transform"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.map",
+          "Vector.map"
+        ],
+        "sml": [
+          "List.map",
+          "Vector.map"
+        ],
+        "ocaml": [
+          "List.map"
+        ],
+        "haskell": [
+          "map"
+        ],
+        "rust": [
+          "Iterator::map"
+        ],
+        "js": [
+          "Array.prototype.map"
+        ],
+        "python": [
+          "map"
+        ],
+        "gleam": [
+          "list.map"
+        ],
+        "grain": [
+          "List.map"
+        ],
+        "fsharp": [
+          "List.map"
+        ],
+        "cpp": [
+          "std::transform"
+        ],
+        "clojure": [
+          "map"
+        ],
+        "common_lisp": [
+          "map"
+        ],
+        "d": [
+          "map"
+        ],
+        "elixir": [
+          "map"
+        ],
+        "java": [
+          "map"
+        ],
+        "julia": [
+          "map"
+        ],
+        "racket": [
+          "map"
+        ],
+        "ruby": [
+          "map"
+        ],
+        "scala": [
+          "map"
+        ]
+      }
+    },
+    "filter": {
+      "conceptId": "seq.filter",
+      "summary": "Keep only elements satisfying a predicate",
+      "aliases": [
+        "copy_if",
+        "Where"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.filter"
+        ],
+        "sml": [
+          "List.filter"
+        ],
+        "ocaml": [
+          "List.filter"
+        ],
+        "haskell": [
+          "filter"
+        ],
+        "rust": [
+          "Iterator::filter"
+        ],
+        "js": [
+          "Array.prototype.filter"
+        ],
+        "python": [
+          "filter"
+        ],
+        "gleam": [
+          "list.filter"
+        ],
+        "grain": [
+          "List.filter"
+        ],
+        "fsharp": [
+          "List.filter"
+        ],
+        "cpp": [
+          "std::copy_if",
+          "filter"
+        ],
+        "csharp": [
+          "Where"
+        ],
+        "clojure": [
+          "filter"
+        ],
+        "d": [
+          "filter"
+        ],
+        "elixir": [
+          "filter"
+        ],
+        "java": [
+          "filter"
+        ],
+        "julia": [
+          "filter"
+        ],
+        "racket": [
+          "filter"
+        ],
+        "ruby": [
+          "filter"
+        ],
+        "scala": [
+          "filter"
+        ]
+      }
+    },
+    "Iterable.mapNotNull": {
+      "conceptId": "seq.filter_map",
+      "summary": "Map each element to an Option and keep only the Some results",
+      "aliases": [
+        "choose",
+        "collect",
+        "compactMap",
+        "filter_map",
+        "filterMap",
+        "mapMaybe",
+        "mapPartial"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.filterMap",
+          "Primitive.filterMap"
+        ],
+        "sml": [
+          "List.mapPartial"
+        ],
+        "ocaml": [
+          "List.filter_map"
+        ],
+        "haskell": [
+          "mapMaybe"
+        ],
+        "rust": [
+          "Iterator::filter_map"
+        ],
+        "gleam": [
+          "list.filter_map"
+        ],
+        "grain": [
+          "List.filterMap"
+        ],
+        "fsharp": [
+          "List.choose"
+        ],
+        "swift": [
+          "Sequence.compactMap"
+        ],
+        "scala": [
+          "Iterable.collect"
+        ]
+      }
+    },
+    "Iterable.flatMap": {
+      "conceptId": "seq.flat_map",
+      "summary": "Map each element to a sequence and flatten the results",
+      "aliases": [
+        "collect",
+        "concat",
+        "concat_map",
+        "concatMap",
+        "flat_map"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.concatMap",
+          "Primitive.concatMap"
+        ],
+        "sml": [
+          "List.concat"
+        ],
+        "ocaml": [
+          "List.concat_map"
+        ],
+        "haskell": [
+          "concatMap"
+        ],
+        "rust": [
+          "Iterator::flat_map"
+        ],
+        "js": [
+          "Array.prototype.flatMap"
+        ],
+        "gleam": [
+          "list.flat_map"
+        ],
+        "grain": [
+          "List.flatMap"
+        ],
+        "fsharp": [
+          "List.collect"
+        ],
+        "scala": [
+          "Iterable.flatMap"
+        ]
+      }
+    },
+    "reduce": {
+      "conceptId": "seq.fold_left",
+      "summary": "Reduce a sequence from left to right with an accumulator",
+      "aliases": [
+        "accumulate",
+        "Aggregate",
+        "fold",
+        "fold_left",
+        "fold_left_first",
+        "fold_right",
+        "fold_right_last",
+        "foldl",
+        "foldl'",
+        "foldLeft",
+        "inject"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.foldLeft",
+          "Vector.foldLeft"
+        ],
+        "sml": [
+          "List.foldl",
+          "Vector.foldl"
+        ],
+        "ocaml": [
+          "List.fold_left"
+        ],
+        "haskell": [
+          "foldl",
+          "foldl'"
+        ],
+        "rust": [
+          "Iterator::fold"
+        ],
+        "js": [
+          "Array.prototype.reduce"
+        ],
+        "python": [
+          "functools.reduce"
+        ],
+        "gleam": [
+          "list.fold"
+        ],
+        "grain": [
+          "List.reduce"
+        ],
+        "fsharp": [
+          "List.fold"
+        ],
+        "csharp": [
+          "Aggregate"
+        ],
+        "cpp": [
+          "accumulate",
+          "fold_left",
+          "fold_left_first",
+          "fold_right",
+          "fold_right_last",
+          "reduce"
+        ],
+        "clojure": [
+          "reduce"
+        ],
+        "common_lisp": [
+          "reduce"
+        ],
+        "d": [
+          "reduce",
+          "fold"
+        ],
+        "elixir": [
+          "reduce"
+        ],
+        "java": [
+          "reduce"
+        ],
+        "julia": [
+          "reduce"
+        ],
+        "racket": [
+          "foldl"
+        ],
+        "ruby": [
+          "reduce",
+          "inject"
+        ],
+        "scala": [
+          "fold",
+          "reduce"
+        ]
+      }
+    },
+    "fold": {
+      "conceptId": "seq.fold_left",
+      "summary": "Reduce a sequence from left to right with an accumulator",
+      "aliases": [
+        "accumulate",
+        "Aggregate",
+        "fold_left",
+        "fold_left_first",
+        "fold_right",
+        "fold_right_last",
+        "foldl",
+        "foldl'",
+        "foldLeft",
+        "inject",
+        "reduce"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.foldLeft",
+          "Vector.foldLeft"
+        ],
+        "sml": [
+          "List.foldl",
+          "Vector.foldl"
+        ],
+        "ocaml": [
+          "List.fold_left"
+        ],
+        "haskell": [
+          "foldl",
+          "foldl'"
+        ],
+        "rust": [
+          "Iterator::fold"
+        ],
+        "js": [
+          "Array.prototype.reduce"
+        ],
+        "python": [
+          "functools.reduce"
+        ],
+        "gleam": [
+          "list.fold"
+        ],
+        "grain": [
+          "List.reduce"
+        ],
+        "fsharp": [
+          "List.fold"
+        ],
+        "csharp": [
+          "Aggregate"
+        ],
+        "cpp": [
+          "accumulate",
+          "fold_left",
+          "fold_left_first",
+          "fold_right",
+          "fold_right_last",
+          "reduce"
+        ],
+        "clojure": [
+          "reduce"
+        ],
+        "common_lisp": [
+          "reduce"
+        ],
+        "d": [
+          "reduce",
+          "fold"
+        ],
+        "elixir": [
+          "reduce"
+        ],
+        "java": [
+          "reduce"
+        ],
+        "julia": [
+          "reduce"
+        ],
+        "racket": [
+          "foldl"
+        ],
+        "ruby": [
+          "reduce",
+          "inject"
+        ],
+        "scala": [
+          "fold",
+          "reduce"
+        ]
+      }
+    },
+    "joinTo": {
+      "conceptId": "seq.concat",
+      "summary": "Flatten a sequence of sequences into one sequence",
+      "aliases": [
+        "concat",
+        "filter",
+        "flat",
+        "flatten",
+        "from_iterable",
+        "join",
+        "mkString"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.concat",
+          "Vector.concat"
+        ],
+        "sml": [
+          "List.concat",
+          "Vector.concat"
+        ],
+        "ocaml": [
+          "List.concat",
+          "List.flatten"
+        ],
+        "haskell": [
+          "concat"
+        ],
+        "rust": [
+          "Iterator::flatten",
+          "join",
+          "concat"
+        ],
+        "js": [
+          "Array.prototype.flat",
+          "join"
+        ],
+        "python": [
+          "itertools.chain.from_iterable",
+          "join"
+        ],
+        "gleam": [
+          "list.flatten"
+        ],
+        "grain": [
+          "List.flatten"
+        ],
+        "erlang": [
+          "filter"
+        ],
+        "csharp": [
+          "join"
+        ],
+        "cpp": [
+          "join"
+        ],
+        "clojure": [
+          "join"
+        ],
+        "d": [
+          "join"
+        ],
+        "julia": [
+          "join"
+        ],
+        "racket": [
+          "join"
+        ],
+        "ruby": [
+          "join"
+        ],
+        "scala": [
+          "flatten",
+          "mkString"
+        ]
+      }
+    },
+    "partition": {
+      "conceptId": "seq.partition",
+      "summary": "Split elements into matching and non-matching lists",
+      "aliases": [
+        "part",
+        "partition_copy",
+        "split_with"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.partition"
+        ],
+        "sml": [
+          "List.partition"
+        ],
+        "ocaml": [
+          "List.partition"
+        ],
+        "haskell": [
+          "partition"
+        ],
+        "rust": [
+          "Iterator::partition"
+        ],
+        "gleam": [
+          "list.partition"
+        ],
+        "grain": [
+          "List.part"
+        ],
+        "cpp": [
+          "partition_copy"
+        ],
+        "elixir": [
+          "split_with"
+        ],
+        "julia": [
+          "partition"
+        ],
+        "python": [
+          "partition"
+        ],
+        "racket": [
+          "partition"
+        ],
+        "ruby": [
+          "partition"
+        ],
+        "scala": [
+          "partition"
+        ]
+      }
+    },
+    "any": {
+      "conceptId": "seq.exists",
+      "summary": "Return true if any element satisfies a predicate",
+      "aliases": [
+        "any_of",
+        "any?",
+        "exists",
+        "memf",
+        "some"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.exists",
+          "Vector.exists"
+        ],
+        "sml": [
+          "List.exists",
+          "Vector.exists"
+        ],
+        "ocaml": [
+          "List.exists"
+        ],
+        "haskell": [
+          "any"
+        ],
+        "rust": [
+          "Iterator::any"
+        ],
+        "js": [
+          "Array.prototype.some",
+          "any"
+        ],
+        "python": [
+          "any"
+        ],
+        "gleam": [
+          "list.any"
+        ],
+        "grain": [
+          "List.some"
+        ],
+        "cpp": [
+          "any_of"
+        ],
+        "clojure": [
+          "some"
+        ],
+        "d": [
+          "any"
+        ],
+        "elixir": [
+          "any?"
+        ],
+        "julia": [
+          "any"
+        ],
+        "racket": [
+          "memf"
+        ],
+        "ruby": [
+          "any?"
+        ],
+        "scala": [
+          "exists"
+        ]
+      }
+    },
+    "all": {
+      "conceptId": "seq.all",
+      "summary": "Return true if every element satisfies a predicate",
+      "aliases": [
+        "all_of",
+        "all?",
+        "allMatch",
+        "any",
+        "every",
+        "every?",
+        "foldl",
+        "for_all",
+        "forall",
+        "map",
+        "max",
+        "min"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.all",
+          "Vector.all"
+        ],
+        "sml": [
+          "List.all",
+          "Vector.all"
+        ],
+        "ocaml": [
+          "List.for_all"
+        ],
+        "haskell": [
+          "all"
+        ],
+        "rust": [
+          "Iterator::all"
+        ],
+        "js": [
+          "Array.prototype.every",
+          "all"
+        ],
+        "python": [
+          "all"
+        ],
+        "gleam": [
+          "list.all"
+        ],
+        "grain": [
+          "List.every"
+        ],
+        "erlang": [
+          "foldl",
+          "map",
+          "any",
+          "all",
+          "max",
+          "min"
+        ],
+        "csharp": [
+          "All"
+        ],
+        "cpp": [
+          "all_of"
+        ],
+        "clojure": [
+          "every?"
+        ],
+        "common_lisp": [
+          "every"
+        ],
+        "d": [
+          "all"
+        ],
+        "elixir": [
+          "all?"
+        ],
+        "java": [
+          "allMatch"
+        ],
+        "julia": [
+          "all"
+        ],
+        "ruby": [
+          "all"
+        ],
+        "scala": [
+          "forall"
+        ]
+      }
+    },
+    "withIndex": {
+      "conceptId": "seq.enumerate",
+      "summary": "Pair each element with its 0-based index",
+      "aliases": [
+        "addIndex",
+        "enumerate",
+        "index_map",
+        "indexed",
+        "map-indexed",
+        "Select",
+        "with_index",
+        "zipWithIndex"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.enumerate"
+        ],
+        "rust": [
+          "Iterator::enumerate"
+        ],
+        "python": [
+          "enumerate"
+        ],
+        "gleam": [
+          "list.index_map"
+        ],
+        "scala": [
+          "Iterable.zipWithIndex"
+        ],
+        "csharp": [
+          "Select"
+        ],
+        "cpp": [
+          "enumerate"
+        ],
+        "clojure": [
+          "map-indexed"
+        ],
+        "d": [
+          "enumerate"
+        ],
+        "elixir": [
+          "with_index"
+        ],
+        "haskell": [
+          "indexed"
+        ],
+        "js": [
+          "addIndex"
+        ],
+        "julia": [
+          "enumerate"
+        ],
+        "racket": [
+          "enumerate",
+          "indexed"
+        ],
+        "ruby": [
+          "with_index"
+        ]
+      }
+    },
+    "chunked": {
+      "conceptId": "seq.chunks",
+      "summary": "Split a sequence into contiguous chunks of size n",
+      "aliases": [
+        "chunk",
+        "chunks",
+        "chunksOf",
+        "grouped",
+        "partition",
+        "sized_chunk",
+        "splitEvery"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.chunks"
+        ],
+        "haskell": [
+          "chunksOf"
+        ],
+        "rust": [
+          "slice::chunks"
+        ],
+        "gleam": [
+          "list.sized_chunk"
+        ],
+        "scala": [
+          "Iterable.grouped"
+        ],
+        "cpp": [
+          "chunk"
+        ],
+        "clojure": [
+          "partition"
+        ],
+        "d": [
+          "chunks"
+        ],
+        "js": [
+          "splitEvery"
+        ]
+      }
+    },
+    "Iterable.windowed": {
+      "conceptId": "seq.windows",
+      "summary": "Produce contiguous sliding windows of length n",
+      "aliases": [
+        "aperture",
+        "slide",
+        "sliding",
+        "window",
+        "windows"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.windows"
+        ],
+        "rust": [
+          "slice::windows"
+        ],
+        "gleam": [
+          "list.window"
+        ],
+        "scala": [
+          "Iterable.sliding"
+        ],
+        "cpp": [
+          "slide"
+        ],
+        "d": [
+          "slide"
+        ],
+        "js": [
+          "aperture"
+        ]
+      }
+    },
+    "runningReduce": {
+      "conceptId": "seq.scan_left",
+      "summary": "Produce running prefix fold values from left to right",
+      "aliases": [
+        "accumulate",
+        "cumsum",
+        "cumulativeFold",
+        "inclusive_scan",
+        "partial_sum",
+        "reductions",
+        "scan",
+        "scanl",
+        "scanl1",
+        "scanLeft"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.scanLeft"
+        ],
+        "haskell": [
+          "scanl",
+          "scanl1"
+        ],
+        "rust": [
+          "Iterator::scan"
+        ],
+        "python": [
+          "itertools.accumulate",
+          "cumsum"
+        ],
+        "gleam": [
+          "list.scan"
+        ],
+        "cpp": [
+          "inclusive_scan",
+          "partial_sum"
+        ],
+        "clojure": [
+          "reductions"
+        ],
+        "d": [
+          "cumulativeFold"
+        ],
+        "elixir": [
+          "scan"
+        ],
+        "js": [
+          "scan"
+        ],
+        "scala": [
+          "scan"
+        ]
+      }
+    },
+    "runningFold": {
+      "conceptId": "seq.scan_left",
+      "summary": "Produce running prefix fold values from left to right",
+      "aliases": [
+        "accumulate",
+        "cumsum",
+        "cumulativeFold",
+        "inclusive_scan",
+        "partial_sum",
+        "reductions",
+        "scan",
+        "scanl",
+        "scanl1",
+        "scanLeft"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.scanLeft"
+        ],
+        "haskell": [
+          "scanl",
+          "scanl1"
+        ],
+        "rust": [
+          "Iterator::scan"
+        ],
+        "python": [
+          "itertools.accumulate",
+          "cumsum"
+        ],
+        "gleam": [
+          "list.scan"
+        ],
+        "cpp": [
+          "inclusive_scan",
+          "partial_sum"
+        ],
+        "clojure": [
+          "reductions"
+        ],
+        "d": [
+          "cumulativeFold"
+        ],
+        "elixir": [
+          "scan"
+        ],
+        "js": [
+          "scan"
+        ],
+        "scala": [
+          "scan"
+        ]
+      }
+    }
+  }
+}

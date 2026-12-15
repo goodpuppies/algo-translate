@@ -1,0 +1,619 @@
+{
+  "target": "fsharp",
+  "generatedAt": "2026-12-15T10:11:05.429Z",
+  "conceptCount": 14,
+  "bySymbol": {
+    "Option.defaultValue": {
+      "conceptId": "opt.get_or",
+      "summary": "Extract the value from Some or return a fallback",
+      "aliases": [
+        "fromMaybe",
+        "getOpt",
+        "getOr",
+        "unwrap",
+        "unwrap_or",
+        "unwrapWithDefault",
+        "value"
+      ],
+      "equivalents": {
+        "workman": [
+          "Option.getOr"
+        ],
+        "sml": [
+          "Option.getOpt"
+        ],
+        "ocaml": [
+          "Option.value"
+        ],
+        "haskell": [
+          "fromMaybe"
+        ],
+        "rust": [
+          "Option::unwrap_or"
+        ],
+        "gleam": [
+          "option.unwrap"
+        ],
+        "grain": [
+          "Option.unwrapWithDefault"
+        ]
+      }
+    },
+    "Option.bind": {
+      "conceptId": "opt.and_then",
+      "summary": "Chain an Option-returning function on a Some value",
+      "aliases": [
+        "and_then",
+        "andThen",
+        "flatMap",
+        "then"
+      ],
+      "equivalents": {
+        "workman": [
+          "Option.andThen"
+        ],
+        "ocaml": [
+          "Option.bind"
+        ],
+        "rust": [
+          "Option::and_then"
+        ],
+        "gleam": [
+          "option.then"
+        ],
+        "grain": [
+          "Option.flatMap"
+        ]
+      }
+    },
+    "Result.defaultValue": {
+      "conceptId": "res.get_or",
+      "summary": "Extract the Ok value or return a fallback",
+      "aliases": [
+        "getOr",
+        "unwrap",
+        "unwrap_or",
+        "unwrapWithDefault",
+        "value"
+      ],
+      "equivalents": {
+        "workman": [
+          "Result.getOr"
+        ],
+        "ocaml": [
+          "Result.value"
+        ],
+        "rust": [
+          "Result::unwrap_or"
+        ],
+        "gleam": [
+          "result.unwrap"
+        ],
+        "grain": [
+          "Result.unwrapWithDefault"
+        ]
+      }
+    },
+    "Result.bind": {
+      "conceptId": "res.and_then",
+      "summary": "Chain a Result-returning function on an Ok value",
+      "aliases": [
+        "and_then",
+        "andThen",
+        "flatMap",
+        "try"
+      ],
+      "equivalents": {
+        "workman": [
+          "Result.andThen"
+        ],
+        "ocaml": [
+          "Result.bind"
+        ],
+        "rust": [
+          "Result::and_then"
+        ],
+        "gleam": [
+          "result.try"
+        ],
+        "grain": [
+          "Result.flatMap"
+        ]
+      }
+    },
+    "List.map": {
+      "conceptId": "seq.map",
+      "summary": "Transform every element of a sequence with a function",
+      "aliases": [
+        "transform"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.map",
+          "Vector.map"
+        ],
+        "sml": [
+          "List.map",
+          "Vector.map"
+        ],
+        "ocaml": [
+          "List.map"
+        ],
+        "haskell": [
+          "map"
+        ],
+        "rust": [
+          "Iterator::map"
+        ],
+        "js": [
+          "Array.prototype.map"
+        ],
+        "python": [
+          "map"
+        ],
+        "gleam": [
+          "list.map"
+        ],
+        "grain": [
+          "List.map"
+        ],
+        "cpp": [
+          "std::transform"
+        ],
+        "clojure": [
+          "map"
+        ],
+        "common_lisp": [
+          "map"
+        ],
+        "d": [
+          "map"
+        ],
+        "elixir": [
+          "map"
+        ],
+        "java": [
+          "map"
+        ],
+        "julia": [
+          "map"
+        ],
+        "kotlin": [
+          "map"
+        ],
+        "racket": [
+          "map"
+        ],
+        "ruby": [
+          "map"
+        ],
+        "scala": [
+          "map"
+        ]
+      }
+    },
+    "List.filter": {
+      "conceptId": "seq.filter",
+      "summary": "Keep only elements satisfying a predicate",
+      "aliases": [
+        "copy_if",
+        "Where"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.filter"
+        ],
+        "sml": [
+          "List.filter"
+        ],
+        "ocaml": [
+          "List.filter"
+        ],
+        "haskell": [
+          "filter"
+        ],
+        "rust": [
+          "Iterator::filter"
+        ],
+        "js": [
+          "Array.prototype.filter"
+        ],
+        "python": [
+          "filter"
+        ],
+        "gleam": [
+          "list.filter"
+        ],
+        "grain": [
+          "List.filter"
+        ],
+        "cpp": [
+          "std::copy_if",
+          "filter"
+        ],
+        "csharp": [
+          "Where"
+        ],
+        "clojure": [
+          "filter"
+        ],
+        "d": [
+          "filter"
+        ],
+        "elixir": [
+          "filter"
+        ],
+        "java": [
+          "filter"
+        ],
+        "julia": [
+          "filter"
+        ],
+        "kotlin": [
+          "filter"
+        ],
+        "racket": [
+          "filter"
+        ],
+        "ruby": [
+          "filter"
+        ],
+        "scala": [
+          "filter"
+        ]
+      }
+    },
+    "List.choose": {
+      "conceptId": "seq.filter_map",
+      "summary": "Map each element to an Option and keep only the Some results",
+      "aliases": [
+        "collect",
+        "compactMap",
+        "filter_map",
+        "filterMap",
+        "mapMaybe",
+        "mapNotNull",
+        "mapPartial"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.filterMap",
+          "Primitive.filterMap"
+        ],
+        "sml": [
+          "List.mapPartial"
+        ],
+        "ocaml": [
+          "List.filter_map"
+        ],
+        "haskell": [
+          "mapMaybe"
+        ],
+        "rust": [
+          "Iterator::filter_map"
+        ],
+        "gleam": [
+          "list.filter_map"
+        ],
+        "grain": [
+          "List.filterMap"
+        ],
+        "swift": [
+          "Sequence.compactMap"
+        ],
+        "kotlin": [
+          "Iterable.mapNotNull"
+        ],
+        "scala": [
+          "Iterable.collect"
+        ]
+      }
+    },
+    "List.collect": {
+      "conceptId": "seq.flat_map",
+      "summary": "Map each element to a sequence and flatten the results",
+      "aliases": [
+        "concat",
+        "concat_map",
+        "concatMap",
+        "flat_map",
+        "flatMap"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.concatMap",
+          "Primitive.concatMap"
+        ],
+        "sml": [
+          "List.concat"
+        ],
+        "ocaml": [
+          "List.concat_map"
+        ],
+        "haskell": [
+          "concatMap"
+        ],
+        "rust": [
+          "Iterator::flat_map"
+        ],
+        "js": [
+          "Array.prototype.flatMap"
+        ],
+        "gleam": [
+          "list.flat_map"
+        ],
+        "grain": [
+          "List.flatMap"
+        ],
+        "scala": [
+          "Iterable.flatMap"
+        ],
+        "kotlin": [
+          "Iterable.flatMap"
+        ]
+      }
+    },
+    "List.fold": {
+      "conceptId": "seq.fold_left",
+      "summary": "Reduce a sequence from left to right with an accumulator",
+      "aliases": [
+        "accumulate",
+        "Aggregate",
+        "fold_left",
+        "fold_left_first",
+        "fold_right",
+        "fold_right_last",
+        "foldl",
+        "foldl'",
+        "foldLeft",
+        "inject",
+        "reduce"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.foldLeft",
+          "Vector.foldLeft"
+        ],
+        "sml": [
+          "List.foldl",
+          "Vector.foldl"
+        ],
+        "ocaml": [
+          "List.fold_left"
+        ],
+        "haskell": [
+          "foldl",
+          "foldl'"
+        ],
+        "rust": [
+          "Iterator::fold"
+        ],
+        "js": [
+          "Array.prototype.reduce"
+        ],
+        "python": [
+          "functools.reduce"
+        ],
+        "gleam": [
+          "list.fold"
+        ],
+        "grain": [
+          "List.reduce"
+        ],
+        "csharp": [
+          "Aggregate"
+        ],
+        "cpp": [
+          "accumulate",
+          "fold_left",
+          "fold_left_first",
+          "fold_right",
+          "fold_right_last",
+          "reduce"
+        ],
+        "clojure": [
+          "reduce"
+        ],
+        "common_lisp": [
+          "reduce"
+        ],
+        "d": [
+          "reduce",
+          "fold"
+        ],
+        "elixir": [
+          "reduce"
+        ],
+        "java": [
+          "reduce"
+        ],
+        "julia": [
+          "reduce"
+        ],
+        "kotlin": [
+          "reduce",
+          "fold"
+        ],
+        "racket": [
+          "foldl"
+        ],
+        "ruby": [
+          "reduce",
+          "inject"
+        ],
+        "scala": [
+          "fold",
+          "reduce"
+        ]
+      }
+    },
+    "List.foldBack": {
+      "conceptId": "seq.fold_right",
+      "summary": "Reduce a sequence from right to left with an accumulator",
+      "aliases": [
+        "fold_right",
+        "foldr",
+        "foldRight",
+        "reduceRight",
+        "rfold"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.foldRight",
+          "Vector.foldRight"
+        ],
+        "sml": [
+          "List.foldr",
+          "Vector.foldr"
+        ],
+        "ocaml": [
+          "List.fold_right"
+        ],
+        "haskell": [
+          "foldr"
+        ],
+        "rust": [
+          "DoubleEndedIterator::rfold"
+        ],
+        "js": [
+          "Array.prototype.reduceRight"
+        ],
+        "gleam": [
+          "list.fold_right"
+        ],
+        "grain": [
+          "List.reduceRight"
+        ]
+      }
+    },
+    "List.iter": {
+      "conceptId": "seq.for_each",
+      "summary": "Apply a side-effecting function to every element",
+      "aliases": [
+        "app",
+        "each",
+        "for_each",
+        "forEach",
+        "mapM_"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.forEach",
+          "Vector.forEach"
+        ],
+        "sml": [
+          "List.app",
+          "Vector.app"
+        ],
+        "ocaml": [
+          "List.iter"
+        ],
+        "haskell": [
+          "mapM_"
+        ],
+        "rust": [
+          "Iterator::for_each"
+        ],
+        "js": [
+          "Array.prototype.forEach"
+        ],
+        "gleam": [
+          "list.each"
+        ],
+        "grain": [
+          "List.forEach"
+        ]
+      }
+    },
+    "List.isEmpty": {
+      "conceptId": "seq.is_empty",
+      "summary": "Test whether a sequence has no elements",
+      "aliases": [
+        "is_empty",
+        "null"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.isEmpty"
+        ],
+        "sml": [
+          "List.null"
+        ],
+        "ocaml": [
+          "List.is_empty"
+        ],
+        "haskell": [
+          "null"
+        ],
+        "rust": [
+          "Vec::is_empty"
+        ],
+        "gleam": [
+          "list.is_empty"
+        ],
+        "grain": [
+          "List.isEmpty"
+        ]
+      }
+    },
+    "List.head": {
+      "conceptId": "seq.head",
+      "summary": "Return the first element of a sequence",
+      "aliases": [
+        "first",
+        "hd"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.head"
+        ],
+        "sml": [
+          "List.hd"
+        ],
+        "ocaml": [
+          "List.hd"
+        ],
+        "haskell": [
+          "head"
+        ],
+        "rust": [
+          "slice::first"
+        ],
+        "gleam": [
+          "list.first"
+        ],
+        "grain": [
+          "List.head"
+        ]
+      }
+    },
+    "List.tail": {
+      "conceptId": "seq.tail",
+      "summary": "Return all elements after the first",
+      "aliases": [
+        "rest",
+        "tl"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.tail"
+        ],
+        "sml": [
+          "List.tl"
+        ],
+        "ocaml": [
+          "List.tl"
+        ],
+        "haskell": [
+          "tail"
+        ],
+        "gleam": [
+          "list.rest"
+        ],
+        "grain": [
+          "List.tail"
+        ]
+      }
+    }
+  }
+}

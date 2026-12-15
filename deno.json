@@ -1,0 +1,7 @@
+{
+  "tasks": {
+    "build": "deno run --allow-read --allow-write scripts/build.ts",
+    "verify": "deno run --allow-read --allow-run scripts/verify.ts",
+    "check": "deno task build && deno task verify"
+  }
+}
