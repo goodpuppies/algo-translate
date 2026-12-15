@@ -61,6 +61,123 @@
         "rust": [{ "symbol": "BinaryHeap::peek" }],
         "grain": [{ "symbol": "PriorityQueue.peek" }]
       }
+    },
+    {
+      "id": "queue.empty",
+      "summary": "Create an empty FIFO queue",
+      "category": "queue_heap",
+      "signature": "Queue<A>",
+      "langs": {
+        "workman": [{ "symbol": "Queue.empty" }],
+        "ocaml": [{ "symbol": "Queue.create" }],
+        "rust": [{ "symbol": "VecDeque::new" }],
+        "python": [{ "symbol": "collections.deque", "lib": "collections" }],
+        "grain": [{ "symbol": "Queue.make" }]
+      }
+    },
+    {
+      "id": "queue.is_empty",
+      "summary": "Check whether a queue contains no elements",
+      "category": "queue_heap",
+      "signature": "Queue<A> -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Queue.isEmpty" }],
+        "ocaml": [{ "symbol": "Queue.is_empty" }],
+        "rust": [{ "symbol": "VecDeque::is_empty" }],
+        "grain": [{ "symbol": "Queue.isEmpty" }]
+      }
+    },
+    {
+      "id": "queue.peek",
+      "summary": "Inspect the front element of a queue without removing it",
+      "category": "queue_heap",
+      "signature": "Queue<A> -> Option<A>",
+      "langs": {
+        "workman": [{ "symbol": "Queue.peek" }],
+        "ocaml": [{ "symbol": "Queue.peek_opt" }],
+        "rust": [{ "symbol": "VecDeque::front" }],
+        "grain": [{ "symbol": "Queue.peek" }]
+      }
+    },
+    {
+      "id": "queue.length",
+      "summary": "Return the number of elements in a queue",
+      "category": "queue_heap",
+      "signature": "Queue<A> -> Int",
+      "langs": {
+        "workman": [{ "symbol": "Queue.length" }],
+        "ocaml": [{ "symbol": "Queue.length" }],
+        "rust": [{ "symbol": "VecDeque::len" }],
+        "grain": [{ "symbol": "Queue.size" }]
+      }
+    },
+    {
+      "id": "heap.empty",
+      "summary": "Create an empty priority queue / binary heap",
+      "category": "queue_heap",
+      "signature": "Heap<A>",
+      "langs": {
+        "workman": [{ "symbol": "Heap.empty" }],
+        "rust": [{ "symbol": "BinaryHeap::new" }],
+        "grain": [{ "symbol": "PriorityQueue.make" }]
+      }
+    },
+    {
+      "id": "heap.is_empty",
+      "summary": "Check whether a heap contains no elements",
+      "category": "queue_heap",
+      "signature": "Heap<A> -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Heap.isEmpty" }],
+        "rust": [{ "symbol": "BinaryHeap::is_empty" }],
+        "grain": [{ "symbol": "PriorityQueue.isEmpty" }]
+      }
+    },
+    {
+      "id": "heap.size",
+      "summary": "Return the number of elements in a heap",
+      "category": "queue_heap",
+      "signature": "Heap<A> -> Int",
+      "langs": {
+        "workman": [{ "symbol": "Heap.size" }],
+        "rust": [{ "symbol": "BinaryHeap::len" }],
+        "grain": [{ "symbol": "PriorityQueue.size" }]
+      }
+    },
+    {
+      "id": "heap.merge",
+      "summary": "Merge two heaps into a single heap",
+      "category": "queue_heap",
+      "signature": "(Heap<A>, Heap<A>) -> Heap<A>",
+      "langs": {
+        "workman": [{ "symbol": "Heap.merge" }],
+        "rust": [{ "symbol": "BinaryHeap::append" }]
+      }
+    },
+    {
+      "id": "vec.from_list",
+      "summary": "Convert a linked list into a random-access vector / array",
+      "category": "queue_heap",
+      "signature": "Seq<A> -> Vec<A>",
+      "langs": {
+        "workman": [{ "symbol": "Vector.fromList" }],
+        "sml": [{ "symbol": "Vector.fromList" }],
+        "ocaml": [{ "symbol": "Array.of_list" }],
+        "grain": [{ "symbol": "Array.fromList" }],
+        "fsharp": [{ "symbol": "Array.ofList" }]
+      }
+    },
+    {
+      "id": "vec.to_list",
+      "summary": "Convert a vector / array into a linked list",
+      "category": "queue_heap",
+      "signature": "Vec<A> -> Seq<A>",
+      "langs": {
+        "workman": [{ "symbol": "Vector.toList" }],
+        "ocaml": [{ "symbol": "Array.to_list" }],
+        "grain": [{ "symbol": "Array.toList" }],
+        "fsharp": [{ "symbol": "Array.toList" }]
+      }
     }
   ]
 }

@@ -1,8 +1,194 @@
 {
   "target": "julia",
-  "generatedAt": "2026-12-15T10:22:17.481Z",
-  "conceptCount": 14,
+  "generatedAt": "2026-12-15T10:47:24.924Z",
+  "conceptCount": 23,
   "bySymbol": {
+    "minimum": {
+      "conceptId": "int.min",
+      "summary": "Return the smaller of two numbers",
+      "aliases": [
+        "max",
+        "min",
+        "Min",
+        "min_by",
+        "min_element",
+        "minBy",
+        "minimumBy"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.min",
+          "Int64.min",
+          "Real64.min"
+        ],
+        "sml": [
+          "Int.min",
+          "Real.min"
+        ],
+        "ocaml": [
+          "Int.min"
+        ],
+        "haskell": [
+          "min",
+          "minimum"
+        ],
+        "js": [
+          "Math.min"
+        ],
+        "python": [
+          "min"
+        ],
+        "gleam": [
+          "int.min"
+        ],
+        "csharp": [
+          "Min"
+        ],
+        "cpp": [
+          "min_element"
+        ],
+        "common_lisp": [
+          "min"
+        ],
+        "elixir": [
+          "min"
+        ],
+        "java": [
+          "min"
+        ],
+        "kotlin": [
+          "min"
+        ],
+        "ruby": [
+          "min"
+        ],
+        "rust": [
+          "min"
+        ],
+        "scala": [
+          "min"
+        ]
+      }
+    },
+    "maximum": {
+      "conceptId": "int.max",
+      "summary": "Return the larger of two numbers",
+      "aliases": [
+        "max",
+        "Max",
+        "max_by",
+        "max_element",
+        "maxBy",
+        "maximumBy"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.max",
+          "Int64.max",
+          "Real64.max"
+        ],
+        "sml": [
+          "Int.max",
+          "Real.max"
+        ],
+        "ocaml": [
+          "Int.max"
+        ],
+        "haskell": [
+          "max",
+          "maximum"
+        ],
+        "js": [
+          "Math.max"
+        ],
+        "python": [
+          "max"
+        ],
+        "gleam": [
+          "int.max"
+        ],
+        "csharp": [
+          "Max"
+        ],
+        "cpp": [
+          "max_element"
+        ],
+        "common_lisp": [
+          "max"
+        ],
+        "elixir": [
+          "max"
+        ],
+        "java": [
+          "max"
+        ],
+        "kotlin": [
+          "max"
+        ],
+        "ruby": [
+          "max"
+        ],
+        "rust": [
+          "max"
+        ],
+        "scala": [
+          "max"
+        ]
+      }
+    },
+    "string": {
+      "conceptId": "int.to_string",
+      "summary": "Format an integer as a decimal string",
+      "aliases": [
+        "show",
+        "str",
+        "to_s",
+        "to_string",
+        "toString"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.toString",
+          "Int64.toString"
+        ],
+        "sml": [
+          "Int.toString"
+        ],
+        "ocaml": [
+          "Int.to_string"
+        ],
+        "haskell": [
+          "show"
+        ],
+        "python": [
+          "str"
+        ],
+        "gleam": [
+          "int.to_string"
+        ],
+        "cpp": [
+          "to_string"
+        ],
+        "clojure": [
+          "str"
+        ],
+        "elixir": [
+          "to_string"
+        ],
+        "js": [
+          "toString"
+        ],
+        "ruby": [
+          "to_s"
+        ],
+        "rust": [
+          "to_string"
+        ],
+        "scala": [
+          "toString"
+        ]
+      }
+    },
     "range": {
       "conceptId": "int.range",
       "summary": "Generate an ascending range of integers",
@@ -819,6 +1005,328 @@
         ],
         "scala": [
           "tabulate"
+        ]
+      }
+    },
+    "vcat": {
+      "conceptId": "seq.append",
+      "summary": "Concatenate two sequences",
+      "aliases": [
+        "@",
+        "++",
+        "append",
+        "appendedAll",
+        "chain",
+        "concat"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.append"
+        ],
+        "sml": [
+          "List.@"
+        ],
+        "ocaml": [
+          "List.append"
+        ],
+        "haskell": [
+          "++"
+        ],
+        "rust": [
+          "Iterator::chain",
+          "append"
+        ],
+        "js": [
+          "Array.prototype.concat"
+        ],
+        "python": [
+          "itertools.chain",
+          "append"
+        ],
+        "gleam": [
+          "list.append"
+        ],
+        "grain": [
+          "List.append"
+        ],
+        "fsharp": [
+          "List.append"
+        ],
+        "cpp": [
+          "concat"
+        ],
+        "clojure": [
+          "concat"
+        ],
+        "elixir": [
+          "concat"
+        ],
+        "racket": [
+          "append"
+        ],
+        "scala": [
+          "appendedAll"
+        ]
+      }
+    },
+    "append!": {
+      "conceptId": "seq.append",
+      "summary": "Concatenate two sequences",
+      "aliases": [
+        "@",
+        "++",
+        "append",
+        "appendedAll",
+        "chain",
+        "concat"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.append"
+        ],
+        "sml": [
+          "List.@"
+        ],
+        "ocaml": [
+          "List.append"
+        ],
+        "haskell": [
+          "++"
+        ],
+        "rust": [
+          "Iterator::chain",
+          "append"
+        ],
+        "js": [
+          "Array.prototype.concat"
+        ],
+        "python": [
+          "itertools.chain",
+          "append"
+        ],
+        "gleam": [
+          "list.append"
+        ],
+        "grain": [
+          "List.append"
+        ],
+        "fsharp": [
+          "List.append"
+        ],
+        "cpp": [
+          "concat"
+        ],
+        "clojure": [
+          "concat"
+        ],
+        "elixir": [
+          "concat"
+        ],
+        "racket": [
+          "append"
+        ],
+        "scala": [
+          "appendedAll"
+        ]
+      }
+    },
+    "product": {
+      "conceptId": "seq.cartesian_product",
+      "summary": "Compute the Cartesian product of two sequences",
+      "aliases": [
+        "cartesian_product",
+        "cartesian-product",
+        "cartesianProduct",
+        "xprod"
+      ],
+      "equivalents": {
+        "python": [
+          "itertools.product"
+        ],
+        "cpp": [
+          "std::views::cartesian_product"
+        ],
+        "ramda": [
+          "R.xprod"
+        ],
+        "d": [
+          "cartesianProduct"
+        ],
+        "js": [
+          "xprod"
+        ],
+        "racket": [
+          "cartesian-product"
+        ],
+        "ruby": [
+          "product"
+        ],
+        "rust": [
+          "cartesian_product"
+        ]
+      }
+    },
+    "circshift": {
+      "conceptId": "seq.rotate",
+      "summary": "Cyclically rotate elements of a sequence left or right",
+      "aliases": [
+        "Array#rotate",
+        "bringToFront",
+        "rotate",
+        "rotate_left"
+      ],
+      "equivalents": {
+        "rust": [
+          "slice::rotate_left"
+        ],
+        "python": [
+          "collections.deque.rotate"
+        ],
+        "cpp": [
+          "std::rotate"
+        ],
+        "grain": [
+          "List.rotate"
+        ],
+        "ruby": [
+          "Array#rotate",
+          "rotate"
+        ],
+        "d": [
+          "bringToFront"
+        ],
+        "java": [
+          "rotate"
+        ]
+      }
+    },
+    "in": {
+      "conceptId": "seq.contains",
+      "summary": "Check whether a sequence contains a specific element",
+      "aliases": [
+        "canFind",
+        "contains",
+        "contains?",
+        "elem",
+        "include?",
+        "includes",
+        "mem",
+        "member",
+        "member?"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "List.mem"
+        ],
+        "haskell": [
+          "elem"
+        ],
+        "rust": [
+          "slice::contains"
+        ],
+        "js": [
+          "Array.prototype.includes"
+        ],
+        "gleam": [
+          "list.contains"
+        ],
+        "grain": [
+          "List.contains"
+        ],
+        "fsharp": [
+          "List.contains"
+        ],
+        "cpp": [
+          "std::ranges::contains"
+        ],
+        "clojure": [
+          "contains?"
+        ],
+        "d": [
+          "canFind"
+        ],
+        "elixir": [
+          "member?"
+        ],
+        "kotlin": [
+          "contains"
+        ],
+        "python": [
+          "in"
+        ],
+        "racket": [
+          "member"
+        ],
+        "ruby": [
+          "include?"
+        ],
+        "scala": [
+          "contains"
+        ]
+      }
+    },
+    "contains": {
+      "conceptId": "seq.contains",
+      "summary": "Check whether a sequence contains a specific element",
+      "aliases": [
+        "canFind",
+        "contains?",
+        "elem",
+        "in",
+        "include?",
+        "includes",
+        "mem",
+        "member",
+        "member?"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "List.mem"
+        ],
+        "haskell": [
+          "elem"
+        ],
+        "rust": [
+          "slice::contains"
+        ],
+        "js": [
+          "Array.prototype.includes"
+        ],
+        "gleam": [
+          "list.contains"
+        ],
+        "grain": [
+          "List.contains"
+        ],
+        "fsharp": [
+          "List.contains"
+        ],
+        "cpp": [
+          "std::ranges::contains"
+        ],
+        "clojure": [
+          "contains?"
+        ],
+        "d": [
+          "canFind"
+        ],
+        "elixir": [
+          "member?"
+        ],
+        "kotlin": [
+          "contains"
+        ],
+        "python": [
+          "in"
+        ],
+        "racket": [
+          "member"
+        ],
+        "ruby": [
+          "include?"
+        ],
+        "scala": [
+          "contains"
         ]
       }
     }

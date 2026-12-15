@@ -60,6 +60,76 @@
       }
     },
     {
+      "id": "opt.map",
+      "summary": "Transform the value inside Some, leaving None unchanged",
+      "category": "option_result",
+      "signature": "(Option<A>, A -> B) -> Option<B>",
+      "langs": {
+        "workman": [{ "symbol": "Option.map" }],
+        "sml": [{ "symbol": "Option.map" }],
+        "ocaml": [{ "symbol": "Option.map" }],
+        "haskell": [{ "symbol": "fmap", "lib": "Prelude" }],
+        "rust": [{ "symbol": "Option::map" }],
+        "gleam": [{ "symbol": "option.map" }],
+        "grain": [{ "symbol": "Option.map" }],
+        "fsharp": [{ "symbol": "Option.map" }]
+      }
+    },
+    {
+      "id": "opt.filter",
+      "summary": "Keep Some only if its value satisfies a predicate",
+      "category": "option_result",
+      "signature": "(Option<A>, A -> Bool) -> Option<A>",
+      "langs": {
+        "workman": [{ "symbol": "Option.filter" }],
+        "sml": [{ "symbol": "Option.filter" }],
+        "rust": [{ "symbol": "Option::filter" }],
+        "grain": [{ "symbol": "Option.filter" }],
+        "fsharp": [{ "symbol": "Option.filter" }]
+      }
+    },
+    {
+      "id": "opt.for_each",
+      "summary": "Run a side-effecting function if the Option is Some",
+      "category": "option_result",
+      "signature": "(Option<A>, A -> Void) -> Void",
+      "langs": {
+        "workman": [{ "symbol": "Option.forEach" }],
+        "sml": [{ "symbol": "Option.app" }],
+        "ocaml": [{ "symbol": "Option.iter" }],
+        "grain": [{ "symbol": "Option.sideEffect" }],
+        "fsharp": [{ "symbol": "Option.iter" }]
+      }
+    },
+    {
+      "id": "res.map",
+      "summary": "Transform the Ok value, leaving Err unchanged",
+      "category": "option_result",
+      "signature": "(Result<A, E>, A -> B) -> Result<B, E>",
+      "langs": {
+        "workman": [{ "symbol": "Result.map" }],
+        "ocaml": [{ "symbol": "Result.map" }],
+        "rust": [{ "symbol": "Result::map" }],
+        "gleam": [{ "symbol": "result.map" }],
+        "grain": [{ "symbol": "Result.map" }],
+        "fsharp": [{ "symbol": "Result.map" }]
+      }
+    },
+    {
+      "id": "res.map_err",
+      "summary": "Transform the Err value, leaving Ok unchanged",
+      "category": "option_result",
+      "signature": "(Result<A, E>, E -> F) -> Result<A, F>",
+      "langs": {
+        "workman": [{ "symbol": "Result.mapErr" }],
+        "ocaml": [{ "symbol": "Result.map_error" }],
+        "rust": [{ "symbol": "Result::map_err" }],
+        "gleam": [{ "symbol": "result.map_error" }],
+        "grain": [{ "symbol": "Result.mapErr" }],
+        "fsharp": [{ "symbol": "Result.mapError" }]
+      }
+    },
+    {
       "id": "res.and_then",
       "summary": "Chain a Result-returning function on an Ok value",
       "category": "option_result",
@@ -71,6 +141,137 @@
         "gleam": [{ "symbol": "result.try" }],
         "grain": [{ "symbol": "Result.flatMap" }],
         "fsharp": [{ "symbol": "Result.bind" }]
+      }
+    },
+    {
+      "id": "opt.is_some",
+      "summary": "Return true if an Option contains a value (Some)",
+      "category": "option_result",
+      "signature": "Option<A> -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Option.isSome" }],
+        "sml": [{ "symbol": "Option.isSome" }],
+        "ocaml": [{ "symbol": "Option.is_some" }],
+        "haskell": [{ "symbol": "isJust", "lib": "Data.Maybe" }],
+        "rust": [{ "symbol": "Option::is_some" }],
+        "gleam": [{ "symbol": "option.is_some" }],
+        "grain": [{ "symbol": "Option.isSome" }],
+        "fsharp": [{ "symbol": "Option.isSome" }]
+      }
+    },
+    {
+      "id": "opt.is_none",
+      "summary": "Return true if an Option is empty (None)",
+      "category": "option_result",
+      "signature": "Option<A> -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Option.isNone" }],
+        "ocaml": [{ "symbol": "Option.is_none" }],
+        "haskell": [{ "symbol": "isNothing", "lib": "Data.Maybe" }],
+        "rust": [{ "symbol": "Option::is_none" }],
+        "gleam": [{ "symbol": "option.is_none" }],
+        "grain": [{ "symbol": "Option.isNone" }],
+        "fsharp": [{ "symbol": "Option.isNone" }]
+      }
+    },
+    {
+      "id": "opt.to_result",
+      "summary": "Convert an Option into a Result, supplying an error value for None",
+      "category": "option_result",
+      "signature": "(Option<A>, E) -> Result<A, E>",
+      "langs": {
+        "workman": [{ "symbol": "Option.toResult" }],
+        "ocaml": [{ "symbol": "Option.to_result" }],
+        "rust": [{ "symbol": "Option::ok_or" }],
+        "gleam": [{ "symbol": "option.to_result" }],
+        "grain": [{ "symbol": "Option.toResult" }]
+      }
+    },
+    {
+      "id": "opt.map2",
+      "summary": "Combine two Options with a binary function if both are Some",
+      "category": "option_result",
+      "signature": "(Option<A>, Option<B>, (A, B) -> C) -> Option<C>",
+      "langs": {
+        "workman": [{ "symbol": "Option.map2" }],
+        "haskell": [{ "symbol": "liftA2", "lib": "Control.Applicative" }],
+        "rust": [{ "symbol": "Option::zip_with" }],
+        "fsharp": [{ "symbol": "Option.map2" }]
+      }
+    },
+    {
+      "id": "opt.traverse",
+      "summary": "Map a list with an Option-returning function and collect all Some results or return None",
+      "category": "option_result",
+      "signature": "(Seq<A>, A -> Option<B>) -> Option<Seq<B>>",
+      "langs": {
+        "workman": [{ "symbol": "Option.traverse" }, { "symbol": "Option.collectList" }],
+        "haskell": [{ "symbol": "traverse", "lib": "Data.Traversable" }],
+        "gleam": [{ "symbol": "option.all" }]
+      }
+    },
+    {
+      "id": "res.is_ok",
+      "summary": "Return true if a Result is Ok",
+      "category": "option_result",
+      "signature": "Result<A, E> -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Result.isOk" }],
+        "ocaml": [{ "symbol": "Result.is_ok" }],
+        "haskell": [{ "symbol": "isRight", "lib": "Data.Either" }],
+        "rust": [{ "symbol": "Result::is_ok" }],
+        "gleam": [{ "symbol": "result.is_ok" }],
+        "grain": [{ "symbol": "Result.isOk" }],
+        "fsharp": [{ "symbol": "Result.isOk" }]
+      }
+    },
+    {
+      "id": "res.is_err",
+      "summary": "Return true if a Result is Err",
+      "category": "option_result",
+      "signature": "Result<A, E> -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Result.isErr" }],
+        "ocaml": [{ "symbol": "Result.is_error" }],
+        "haskell": [{ "symbol": "isLeft", "lib": "Data.Either" }],
+        "rust": [{ "symbol": "Result::is_err" }],
+        "gleam": [{ "symbol": "result.is_error" }],
+        "grain": [{ "symbol": "Result.isErr" }],
+        "fsharp": [{ "symbol": "Result.isError" }]
+      }
+    },
+    {
+      "id": "res.to_option",
+      "summary": "Convert a Result into an Option, discarding any error value",
+      "category": "option_result",
+      "signature": "Result<A, E> -> Option<A>",
+      "langs": {
+        "workman": [{ "symbol": "Result.toOption" }],
+        "ocaml": [{ "symbol": "Result.to_option" }],
+        "rust": [{ "symbol": "Result::ok" }],
+        "gleam": [{ "symbol": "option.from_result" }],
+        "grain": [{ "symbol": "Result.toOption" }]
+      }
+    },
+    {
+      "id": "res.map2",
+      "summary": "Combine two Results with a binary function if both are Ok",
+      "category": "option_result",
+      "signature": "(Result<A, E>, Result<B, E>, (A, B) -> C) -> Result<C, E>",
+      "langs": {
+        "workman": [{ "symbol": "Result.map2" }],
+        "haskell": [{ "symbol": "liftA2", "lib": "Control.Applicative" }]
+      }
+    },
+    {
+      "id": "res.traverse",
+      "summary": "Map a list with a Result-returning function, short-circuiting on the first Err",
+      "category": "option_result",
+      "signature": "(Seq<A>, A -> Result<B, E>) -> Result<Seq<B>, E>",
+      "langs": {
+        "workman": [{ "symbol": "Result.traverse" }, { "symbol": "Result.collectList" }],
+        "haskell": [{ "symbol": "traverse", "lib": "Data.Traversable" }],
+        "gleam": [{ "symbol": "list.try_map" }]
       }
     }
   ]

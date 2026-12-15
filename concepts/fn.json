@@ -1,0 +1,150 @@
+{
+  "category": "fn",
+  "concepts": [
+    {
+      "id": "fn.compose",
+      "summary": "Compose two functions: (f ∘ g)(x) = f(g(x))",
+      "signature": "(B -> C, A -> B) -> (A -> C)",
+      "langs": {
+        "workman": [{ "symbol": "General.o", "aliases": ["compose"] }],
+        "sml": [{ "symbol": "General.o" }],
+        "haskell": [{ "symbol": "." }],
+        "ocaml": [{ "symbol": "Fun.compose" }],
+        "grain": [{ "symbol": "Function.compose" }],
+        "fsharp": [{ "symbol": "<<" }],
+        "gleam": [{ "symbol": "function.compose" }],
+        "scala": [{ "symbol": "Function.compose" }],
+        "clojure": [{ "symbol": "comp" }],
+        "ramda": [{ "symbol": "R.compose" }]
+      }
+    },
+    {
+      "id": "fn.identity",
+      "summary": "Return the input value unchanged",
+      "signature": "A -> A",
+      "langs": {
+        "haskell": [{ "symbol": "id" }],
+        "ocaml": [{ "symbol": "Fun.id" }],
+        "rust": [{ "symbol": "std::convert::identity" }],
+        "gleam": [{ "symbol": "function.identity" }],
+        "grain": [{ "symbol": "Function.identity" }],
+        "fsharp": [{ "symbol": "id" }],
+        "cpp": [{ "symbol": "std::identity" }],
+        "scala": [{ "symbol": "Predef.identity" }],
+        "clojure": [{ "symbol": "identity" }],
+        "elixir": [{ "symbol": "Function.identity" }]
+      }
+    },
+    {
+      "id": "fn.const",
+      "summary": "Return a function that always returns the first argument, ignoring the second",
+      "signature": "A -> B -> A",
+      "langs": {
+        "haskell": [{ "symbol": "const" }],
+        "ocaml": [{ "symbol": "Fun.const" }],
+        "gleam": [{ "symbol": "function.constant" }],
+        "clojure": [{ "symbol": "constantly" }],
+        "scala": [{ "symbol": "Function.const" }]
+      }
+    },
+    {
+      "id": "fn.flip",
+      "summary": "Reverse the order of arguments to a two-argument function",
+      "signature": "((A, B) -> C) -> (B, A) -> C",
+      "langs": {
+        "haskell": [{ "symbol": "flip" }],
+        "ocaml": [{ "symbol": "Fun.flip" }],
+        "gleam": [{ "symbol": "function.flip" }],
+        "grain": [{ "symbol": "Function.flip" }]
+      }
+    },
+    {
+      "id": "fn.ignore",
+      "summary": "Evaluate an expression for its side effects and discard the result",
+      "signature": "A -> Unit",
+      "langs": {
+        "workman": [{ "symbol": "General.ignore", "aliases": ["discard"] }],
+        "sml": [{ "symbol": "General.ignore" }],
+        "ocaml": [{ "symbol": "ignore" }],
+        "fsharp": [{ "symbol": "ignore" }],
+        "haskell": [{ "symbol": "Data.Functor.void" }],
+        "rust": [{ "symbol": "std::mem::drop" }]
+      }
+    },
+    {
+      "id": "fn.before",
+      "summary": "Evaluate first expression, then second for side effects, returning the first value",
+      "signature": "(A, Unit) -> A",
+      "langs": {
+        "workman": [{ "symbol": "General.before" }],
+        "sml": [{ "symbol": "General.before" }],
+        "gleam": [{ "symbol": "function.tap" }],
+        "ruby": [{ "symbol": "Object#tap" }],
+        "elixir": [{ "symbol": "Kernel.tap" }]
+      }
+    },
+    {
+      "id": "bool.not",
+      "summary": "Logical negation of a boolean value",
+      "signature": "Bool -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Bool.not", "aliases": ["negate"] }],
+        "sml": [{ "symbol": "Bool.not" }],
+        "ocaml": [{ "symbol": "Bool.not" }],
+        "haskell": [{ "symbol": "not" }],
+        "gleam": [{ "symbol": "bool.negate" }],
+        "rust": [{ "symbol": "ops::Not::not" }],
+        "python": [{ "symbol": "operator.not_" }],
+        "fsharp": [{ "symbol": "not" }],
+        "clojure": [{ "symbol": "not" }]
+      }
+    },
+    {
+      "id": "order.reverse",
+      "summary": "Invert an ordering (Less <-> Greater, Equal stays Equal)",
+      "signature": "Order -> Order",
+      "langs": {
+        "workman": [{ "symbol": "Order.reverse", "aliases": ["invertOrder", "negateOrder"] }],
+        "rust": [{ "symbol": "Ordering::reverse" }],
+        "gleam": [{ "symbol": "order.negate" }],
+        "haskell": [{ "symbol": "Data.Ord.Down" }],
+        "ocaml": [{ "symbol": "Int.neg" }]
+      }
+    },
+    {
+      "id": "pair.fst",
+      "summary": "Extract the first element of a 2-tuple",
+      "signature": "(A, B) -> A",
+      "langs": {
+        "haskell": [{ "symbol": "fst" }],
+        "ocaml": [{ "symbol": "fst" }],
+        "fsharp": [{ "symbol": "fst" }],
+        "gleam": [{ "symbol": "pair.first" }],
+        "elixir": [{ "symbol": "elem" }],
+        "clojure": [{ "symbol": "first" }]
+      }
+    },
+    {
+      "id": "pair.snd",
+      "summary": "Extract the second element of a 2-tuple",
+      "signature": "(A, B) -> B",
+      "langs": {
+        "haskell": [{ "symbol": "snd" }],
+        "ocaml": [{ "symbol": "snd" }],
+        "fsharp": [{ "symbol": "snd" }],
+        "gleam": [{ "symbol": "pair.second" }],
+        "clojure": [{ "symbol": "second" }]
+      }
+    },
+    {
+      "id": "pair.swap",
+      "summary": "Swap the two elements of a 2-tuple",
+      "signature": "(A, B) -> (B, A)",
+      "langs": {
+        "haskell": [{ "symbol": "Data.Tuple.swap" }],
+        "gleam": [{ "symbol": "pair.swap" }],
+        "scala": [{ "symbol": "Tuple2.swap" }]
+      }
+    }
+  ]
+}

@@ -3,6 +3,8 @@
 A maintained, CI-verified cross-language standard library and algorithm translation registry
 (inspired by [codereport/hoogle-translate](https://github.com/codereport/hoogle-translate)).
 
+Live site: **https://algotranslate.petplay.fi/** · Coverage dashboard: **https://algotranslate.petplay.fi/#coverage**
+
 ## What it does
 
 1. **Canonical concept registry (`concepts/*.json`)**: Maps stable concepts (`seq.filter_map`,
@@ -27,8 +29,11 @@ A maintained, CI-verified cross-language standard library and algorithm translat
 ## Commands
 
 ```sh
-bun run build          # validate concepts/*.json and emit dist/
+bun run build          # validate concepts/*.json and emit dist/ (concepts.json, coverage.json, index.html)
 bun run verify         # verify symbols against real language stdlibs (Workman, JS, Python)
+bun run enrich         # extract signatures, descriptions, and official doc links into data/enriched-sigs.json
+bun run inventories    # refresh SML Basis, Grain stdlib, and Workman inventories in data/stdlib-inventories.json
+bun run discover       # discover cross-language pairs by canonical type shape & stem
 bun run suggest        # suggest concept mappings for unmapped Workman symbols
 bun run import:hoogle  # merge additional synonyms from hoogle-translate/src/data.cljs
 ```

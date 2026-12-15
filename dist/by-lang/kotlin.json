@@ -1,8 +1,139 @@
 {
   "target": "kotlin",
-  "generatedAt": "2026-12-15T10:22:17.481Z",
-  "conceptCount": 13,
+  "generatedAt": "2026-12-15T10:47:24.924Z",
+  "conceptCount": 21,
   "bySymbol": {
+    "min": {
+      "conceptId": "int.min",
+      "summary": "Return the smaller of two numbers",
+      "aliases": [
+        "max",
+        "min_by",
+        "min_element",
+        "minBy",
+        "minimum",
+        "minimumBy"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.min",
+          "Int64.min",
+          "Real64.min"
+        ],
+        "sml": [
+          "Int.min",
+          "Real.min"
+        ],
+        "ocaml": [
+          "Int.min"
+        ],
+        "haskell": [
+          "min",
+          "minimum"
+        ],
+        "js": [
+          "Math.min"
+        ],
+        "python": [
+          "min"
+        ],
+        "gleam": [
+          "int.min"
+        ],
+        "csharp": [
+          "Min"
+        ],
+        "cpp": [
+          "min_element"
+        ],
+        "common_lisp": [
+          "min"
+        ],
+        "elixir": [
+          "min"
+        ],
+        "java": [
+          "min"
+        ],
+        "julia": [
+          "minimum"
+        ],
+        "ruby": [
+          "min"
+        ],
+        "rust": [
+          "min"
+        ],
+        "scala": [
+          "min"
+        ]
+      }
+    },
+    "max": {
+      "conceptId": "int.max",
+      "summary": "Return the larger of two numbers",
+      "aliases": [
+        "max_by",
+        "max_element",
+        "maxBy",
+        "maximum",
+        "maximumBy"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.max",
+          "Int64.max",
+          "Real64.max"
+        ],
+        "sml": [
+          "Int.max",
+          "Real.max"
+        ],
+        "ocaml": [
+          "Int.max"
+        ],
+        "haskell": [
+          "max",
+          "maximum"
+        ],
+        "js": [
+          "Math.max"
+        ],
+        "python": [
+          "max"
+        ],
+        "gleam": [
+          "int.max"
+        ],
+        "csharp": [
+          "Max"
+        ],
+        "cpp": [
+          "max_element"
+        ],
+        "common_lisp": [
+          "max"
+        ],
+        "elixir": [
+          "max"
+        ],
+        "java": [
+          "max"
+        ],
+        "julia": [
+          "maximum"
+        ],
+        "ruby": [
+          "max"
+        ],
+        "rust": [
+          "max"
+        ],
+        "scala": [
+          "max"
+        ]
+      }
+    },
     "map": {
       "conceptId": "seq.map",
       "summary": "Transform every element of a sequence with a function",
@@ -949,6 +1080,186 @@
         ],
         "scala": [
           "scan"
+        ]
+      }
+    },
+    "Iterable.dropLast": {
+      "conceptId": "seq.init",
+      "summary": "Return all elements of a sequence except the last",
+      "aliases": [
+        "butlast",
+        "butLast",
+        "init"
+      ],
+      "equivalents": {
+        "haskell": [
+          "init"
+        ],
+        "clojure": [
+          "butlast"
+        ],
+        "scala": [
+          "Iterable.init"
+        ],
+        "ramda": [
+          "R.init"
+        ],
+        "common_lisp": [
+          "butLast"
+        ],
+        "js": [
+          "init"
+        ]
+      }
+    },
+    "Iterable.zipWithNext": {
+      "conceptId": "seq.pairwise",
+      "summary": "Iterate over consecutive overlapping pairs of elements",
+      "aliases": [
+        "adjacent_difference",
+        "adjacent_transform",
+        "mapAdjacent",
+        "pairwise",
+        "window_by_2"
+      ],
+      "equivalents": {
+        "python": [
+          "itertools.pairwise"
+        ],
+        "gleam": [
+          "list.window_by_2"
+        ],
+        "fsharp": [
+          "List.pairwise"
+        ],
+        "cpp": [
+          "std::views::pairwise",
+          "adjacent_difference",
+          "adjacent_transform"
+        ],
+        "haskell": [
+          "mapAdjacent"
+        ]
+      }
+    },
+    "Iterable.groupBy": {
+      "conceptId": "seq.group_by",
+      "summary": "Group elements into buckets by a key function or equivalence predicate",
+      "aliases": [
+        "chunk_by",
+        "chunk_while",
+        "chunkBy",
+        "group",
+        "group_by",
+        "partition-by",
+        "slice_when",
+        "splitWhen"
+      ],
+      "equivalents": {
+        "haskell": [
+          "groupBy"
+        ],
+        "python": [
+          "itertools.groupby"
+        ],
+        "gleam": [
+          "list.group"
+        ],
+        "fsharp": [
+          "List.groupBy"
+        ],
+        "js": [
+          "Object.groupBy",
+          "splitWhen"
+        ],
+        "scala": [
+          "Iterable.groupBy"
+        ],
+        "elixir": [
+          "Enum.group_by",
+          "chunk_while"
+        ],
+        "cpp": [
+          "std::views::chunk_by"
+        ],
+        "clojure": [
+          "partition-by"
+        ],
+        "d": [
+          "chunkBy"
+        ],
+        "ruby": [
+          "chunk_while",
+          "slice_when"
+        ],
+        "rust": [
+          "chunk_by"
+        ]
+      }
+    },
+    "contains": {
+      "conceptId": "seq.contains",
+      "summary": "Check whether a sequence contains a specific element",
+      "aliases": [
+        "canFind",
+        "contains?",
+        "elem",
+        "in",
+        "include?",
+        "includes",
+        "mem",
+        "member",
+        "member?"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "List.mem"
+        ],
+        "haskell": [
+          "elem"
+        ],
+        "rust": [
+          "slice::contains"
+        ],
+        "js": [
+          "Array.prototype.includes"
+        ],
+        "gleam": [
+          "list.contains"
+        ],
+        "grain": [
+          "List.contains"
+        ],
+        "fsharp": [
+          "List.contains"
+        ],
+        "cpp": [
+          "std::ranges::contains"
+        ],
+        "clojure": [
+          "contains?"
+        ],
+        "d": [
+          "canFind"
+        ],
+        "elixir": [
+          "member?"
+        ],
+        "julia": [
+          "in",
+          "contains"
+        ],
+        "python": [
+          "in"
+        ],
+        "racket": [
+          "member"
+        ],
+        "ruby": [
+          "include?"
+        ],
+        "scala": [
+          "contains"
         ]
       }
     }

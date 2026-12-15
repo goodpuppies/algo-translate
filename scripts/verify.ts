@@ -102,7 +102,7 @@ if (existsSync(wmCatalogPath)) {
     }
   }
   const pyScript = `
-import builtins, collections, functools, heapq, itertools, json, math, sys
+import builtins, collections, functools, heapq, itertools, json, math, operator, sys
 roots = {
   "builtins": builtins,
   "collections": collections,
@@ -110,7 +110,9 @@ roots = {
   "heapq": heapq,
   "itertools": itertools,
   "math": math,
+  "operator": operator,
   "str": str,
+  "bytes": bytes,
   "list": list,
   "dict": dict,
   "set": set,

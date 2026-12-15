@@ -1,0 +1,205 @@
+{
+  "category": "char",
+  "concepts": [
+    {
+      "id": "char.to_code",
+      "summary": "Convert a character to its integer character code",
+      "category": "char",
+      "signature": "Char -> Int",
+      "langs": {
+        "workman": [{ "symbol": "Char.toCode" }],
+        "sml": [{ "symbol": "Char.ord" }],
+        "ocaml": [{ "symbol": "Char.code" }],
+        "haskell": [{ "symbol": "ord", "lib": "Data.Char" }],
+        "python": [{ "symbol": "ord", "lib": "builtins" }],
+        "js": [{ "symbol": "String.prototype.charCodeAt" }, { "symbol": "String.prototype.codePointAt" }],
+        "grain": [{ "symbol": "Char.code" }]
+      }
+    },
+    {
+      "id": "char.from_code",
+      "summary": "Convert an integer code to its character",
+      "category": "char",
+      "signature": "Int -> Result<Char, E>",
+      "langs": {
+        "workman": [{ "symbol": "Char.fromCode" }],
+        "sml": [{ "symbol": "Char.chr" }],
+        "ocaml": [{ "symbol": "Char.chr" }],
+        "haskell": [{ "symbol": "chr", "lib": "Data.Char" }],
+        "rust": [{ "symbol": "char::from_u32" }],
+        "python": [{ "symbol": "chr", "lib": "builtins" }],
+        "js": [{ "symbol": "String.fromCharCode" }, { "symbol": "String.fromCodePoint" }],
+        "grain": [{ "symbol": "Char.fromCode" }]
+      }
+    },
+    {
+      "id": "char.is_alpha",
+      "summary": "Test whether a character is an alphabetic letter",
+      "category": "char",
+      "signature": "Char -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Char.isAlpha" }],
+        "sml": [{ "symbol": "Char.isAlpha" }],
+        "haskell": [{ "symbol": "isAlpha", "lib": "Data.Char" }],
+        "rust": [{ "symbol": "char::is_alphabetic" }, { "symbol": "char::is_ascii_alphabetic" }],
+        "python": [{ "symbol": "str.isalpha", "lib": "builtins" }]
+      }
+    },
+    {
+      "id": "char.is_digit",
+      "summary": "Test whether a character is an ASCII decimal digit",
+      "category": "char",
+      "signature": "Char -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Char.isDigit" }],
+        "sml": [{ "symbol": "Char.isDigit" }],
+        "haskell": [{ "symbol": "isDigit", "lib": "Data.Char" }],
+        "rust": [{ "symbol": "char::is_ascii_digit" }],
+        "python": [{ "symbol": "str.isdigit", "lib": "builtins" }]
+      }
+    },
+    {
+      "id": "char.is_alnum",
+      "summary": "Test whether a character is alphanumeric",
+      "category": "char",
+      "signature": "Char -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Char.isAlphaNum" }],
+        "sml": [{ "symbol": "Char.isAlphaNum" }],
+        "haskell": [{ "symbol": "isAlphaNum", "lib": "Data.Char" }],
+        "rust": [{ "symbol": "char::is_alphanumeric" }, { "symbol": "char::is_ascii_alphanumeric" }],
+        "python": [{ "symbol": "str.isalnum", "lib": "builtins" }]
+      }
+    },
+    {
+      "id": "char.is_space",
+      "summary": "Test whether a character is whitespace",
+      "category": "char",
+      "signature": "Char -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Char.isSpace" }],
+        "sml": [{ "symbol": "Char.isSpace" }],
+        "haskell": [{ "symbol": "isSpace", "lib": "Data.Char" }],
+        "rust": [{ "symbol": "char::is_whitespace" }, { "symbol": "char::is_ascii_whitespace" }],
+        "python": [{ "symbol": "str.isspace", "lib": "builtins" }]
+      }
+    },
+    {
+      "id": "char.to_lower",
+      "summary": "Convert an uppercase ASCII character to lowercase",
+      "category": "char",
+      "signature": "Char -> Char",
+      "langs": {
+        "workman": [{ "symbol": "Char.toLower" }],
+        "sml": [{ "symbol": "Char.toLower" }],
+        "ocaml": [{ "symbol": "Char.lowercase_ascii" }],
+        "haskell": [{ "symbol": "toLower", "lib": "Data.Char" }],
+        "rust": [{ "symbol": "char::to_ascii_lowercase" }],
+        "python": [{ "symbol": "str.lower", "lib": "builtins" }],
+        "js": [{ "symbol": "String.prototype.toLowerCase" }]
+      }
+    },
+    {
+      "id": "char.to_upper",
+      "summary": "Convert a lowercase ASCII character to uppercase",
+      "category": "char",
+      "signature": "Char -> Char",
+      "langs": {
+        "workman": [{ "symbol": "Char.toUpper" }],
+        "sml": [{ "symbol": "Char.toUpper" }],
+        "ocaml": [{ "symbol": "Char.uppercase_ascii" }],
+        "haskell": [{ "symbol": "toUpper", "lib": "Data.Char" }],
+        "rust": [{ "symbol": "char::to_ascii_uppercase" }],
+        "python": [{ "symbol": "str.upper", "lib": "builtins" }],
+        "js": [{ "symbol": "String.prototype.toUpperCase" }]
+      }
+    },
+    {
+      "id": "char.is_ascii",
+      "summary": "Check whether a character is in the 7-bit ASCII range (0..127)",
+      "category": "char",
+      "signature": "Char -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Char.isAscii" }],
+        "sml": [{ "symbol": "Char.isAscii" }],
+        "haskell": [{ "symbol": "isAscii", "lib": "Data.Char" }],
+        "rust": [{ "symbol": "char::is_ascii" }],
+        "python": [{ "symbol": "str.isascii", "lib": "builtins" }]
+      }
+    },
+    {
+      "id": "char.is_hex_digit",
+      "summary": "Check whether a character is a hexadecimal digit (0-9, a-f, A-F)",
+      "category": "char",
+      "signature": "Char -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Char.isHexDigit" }],
+        "sml": [{ "symbol": "Char.isHexDigit" }],
+        "haskell": [{ "symbol": "isHexDigit", "lib": "Data.Char" }],
+        "rust": [{ "symbol": "char::is_ascii_hexdigit" }]
+      }
+    },
+    {
+      "id": "char.is_lower",
+      "summary": "Check whether a character is a lowercase letter",
+      "category": "char",
+      "signature": "Char -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Char.isLower" }],
+        "sml": [{ "symbol": "Char.isLower" }],
+        "haskell": [{ "symbol": "isLower", "lib": "Data.Char" }],
+        "rust": [{ "symbol": "char::is_lowercase" }],
+        "python": [{ "symbol": "str.islower", "lib": "builtins" }]
+      }
+    },
+    {
+      "id": "char.is_upper",
+      "summary": "Check whether a character is an uppercase letter",
+      "category": "char",
+      "signature": "Char -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Char.isUpper" }],
+        "sml": [{ "symbol": "Char.isUpper" }],
+        "haskell": [{ "symbol": "isUpper", "lib": "Data.Char" }],
+        "rust": [{ "symbol": "char::is_uppercase" }],
+        "python": [{ "symbol": "str.isupper", "lib": "builtins" }]
+      }
+    },
+    {
+      "id": "char.is_print",
+      "summary": "Check whether a character is printable",
+      "category": "char",
+      "signature": "Char -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Char.isPrint" }],
+        "sml": [{ "symbol": "Char.isPrint" }],
+        "haskell": [{ "symbol": "isPrint", "lib": "Data.Char" }],
+        "python": [{ "symbol": "str.isprintable", "lib": "builtins" }]
+      }
+    },
+    {
+      "id": "char.is_punct",
+      "summary": "Check whether a character is an ASCII punctuation character",
+      "category": "char",
+      "signature": "Char -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Char.isPunct" }],
+        "sml": [{ "symbol": "Char.isPunct" }],
+        "haskell": [{ "symbol": "isPunctuation", "lib": "Data.Char" }],
+        "rust": [{ "symbol": "char::is_ascii_punctuation" }]
+      }
+    },
+    {
+      "id": "char.is_cntrl",
+      "summary": "Check whether a character is a control character",
+      "category": "char",
+      "signature": "Char -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Char.isCntrl" }],
+        "sml": [{ "symbol": "Char.isCntrl" }],
+        "haskell": [{ "symbol": "isControl", "lib": "Data.Char" }],
+        "rust": [{ "symbol": "char::is_control" }]
+      }
+    }
+  ]
+}

@@ -8,7 +8,6 @@
       name="description"
       content="Translate standard library functions and algorithms across Workman, SML, OCaml, Haskell, Rust, JavaScript, Python, Gleam, Grain, C++, and more."
     />
-    <link rel="icon" type="image/svg+xml" href="./workman.svg" />
     <script>
       (function () {
         try {
@@ -21,17 +20,18 @@
     <style>
       :root {
         color-scheme: light;
-        --bg: #f4f4f6;
+        --bg: #f4f5f7;
         --panel: #ffffff;
-        --subtle: #f8f8fa;
-        --row-hover: #fafafa;
+        --subtle: #f8f9fb;
+        --row-hover: #f9fafb;
         --border: #e4e4e7;
         --rule: #efefef;
         --ink: #111113;
         --muted: #52525b;
         --faint: #71717a;
-        --accent: #ff6a15;
-        --accent-bg: rgba(255, 106, 21, 0.09);
+        --accent: #4f46e5;
+        --accent-bg: rgba(79, 70, 229, 0.1);
+        --mark-bg: rgba(79, 70, 229, 0.16);
         --type: #0369a1;
       }
       .dark {
@@ -45,8 +45,9 @@
         --ink: #f4f4f5;
         --muted: #a1a1aa;
         --faint: #71717a;
-        --accent: #ff7a2f;
-        --accent-bg: rgba(255, 106, 21, 0.14);
+        --accent: #818cf8;
+        --accent-bg: rgba(129, 140, 248, 0.15);
+        --mark-bg: rgba(129, 140, 248, 0.24);
         --type: #7dd3fc;
       }
       * {
@@ -79,13 +80,8 @@
       }
       .brand {
         display: flex;
-        align-items: center;
+        align-items: baseline;
         gap: 10px;
-      }
-      .brand img {
-        width: 24px;
-        height: 24px;
-        border-radius: 5px;
       }
       .brand h1 {
         margin: 0;
@@ -134,10 +130,10 @@
       }
       .search-row {
         display: grid;
-        grid-template-columns: minmax(0, 1fr) auto auto;
+        grid-template-columns: minmax(0, 1fr) auto;
         gap: 8px;
       }
-      @media (max-width: 720px) {
+      @media (max-width: 640px) {
         .search-row {
           grid-template-columns: 1fr;
         }
@@ -255,9 +251,6 @@
       .lang-row:hover {
         background: var(--row-hover);
       }
-      .lang-row.match {
-        background: var(--accent-bg);
-      }
       @media (max-width: 640px) {
         .lang-row {
           grid-template-columns: 1fr auto;
@@ -283,6 +276,9 @@
         object-fit: contain;
         border-radius: 3px;
       }
+      .dark .logo-box img.invert-dark {
+        filter: invert(1);
+      }
       .logo-fallback {
         width: 20px;
         height: 20px;
@@ -303,10 +299,6 @@
         white-space: nowrap;
         overflow: hidden;
         text-overflow: ellipsis;
-      }
-      .lang-row.match .lang-label {
-        color: var(--accent);
-        font-weight: 600;
       }
       .sym-col {
         min-width: 0;
@@ -329,6 +321,12 @@
       a.sym-name:hover {
         color: var(--accent);
         text-decoration: underline;
+      }
+      mark {
+        background: var(--mark-bg);
+        color: inherit;
+        border-radius: 3px;
+        padding: 0 2px;
       }
       .lib-tag {
         font-size: 11px;
@@ -368,6 +366,227 @@
         color: var(--faint);
         font-size: 14px;
       }
+      .nav-tabs {
+        display: inline-flex;
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 7px;
+        padding: 2px;
+        gap: 2px;
+      }
+      .nav-tab {
+        border: none;
+        background: transparent;
+        color: var(--muted);
+        border-radius: 5px;
+        padding: 5px 11px;
+        font-size: 12.5px;
+        font-weight: 500;
+        cursor: pointer;
+        text-decoration: none;
+      }
+      .nav-tab:hover {
+        color: var(--ink);
+      }
+      .nav-tab.active {
+        background: var(--accent-bg);
+        color: var(--accent);
+        font-weight: 600;
+      }
+      .hidden {
+        display: none !important;
+      }
+      .cov-summary-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 12px;
+        margin-bottom: 16px;
+      }
+      .cov-card {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 14px 16px;
+        cursor: pointer;
+        text-align: left;
+        color: inherit;
+        transition: border-color 120ms ease, background 120ms ease;
+      }
+      .cov-card:hover {
+        border-color: var(--muted);
+      }
+      .cov-card.active {
+        border-color: var(--accent);
+        background: var(--accent-bg);
+      }
+      .cov-card-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        margin-bottom: 8px;
+      }
+      .cov-card-title {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .cov-pct {
+        font-weight: 700;
+        font-size: 15px;
+        color: var(--accent);
+      }
+      .cov-counts {
+        font-size: 12px;
+        color: var(--muted);
+        margin-bottom: 8px;
+      }
+      .bar-track {
+        height: 6px;
+        background: var(--subtle);
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        overflow: hidden;
+      }
+      .bar-fill {
+        height: 100%;
+        background: var(--accent);
+        border-radius: 999px;
+        transition: width 200ms ease;
+      }
+      .cov-toolbar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+        margin-bottom: 12px;
+      }
+      .cov-toolbar input[type="search"] {
+        flex: 1 1 260px;
+        min-width: 0;
+        background: var(--panel);
+        color: var(--ink);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 8px 12px;
+        font-size: 13.5px;
+        outline: none;
+      }
+      .cov-toolbar input[type="search"]:focus {
+        border-color: var(--accent);
+      }
+      .mod-list {
+        display: grid;
+        gap: 8px;
+      }
+      details.mod-card {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 9px;
+        overflow: hidden;
+      }
+      details.mod-card summary {
+        list-style: none;
+        display: grid;
+        grid-template-columns: minmax(140px, 210px) 1fr auto;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 14px;
+        cursor: pointer;
+        user-select: none;
+      }
+      details.mod-card summary::-webkit-details-marker {
+        display: none;
+      }
+      details.mod-card summary:hover {
+        background: var(--row-hover);
+      }
+      .mod-name {
+        font-weight: 600;
+        font-size: 13.5px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .mod-stat {
+        font-size: 12px;
+        color: var(--muted);
+        white-space: nowrap;
+      }
+      .mod-body {
+        padding: 10px 14px 12px;
+        border-top: 1px solid var(--rule);
+        background: var(--subtle);
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .chip-group-label {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--faint);
+        margin-bottom: 5px;
+      }
+      .chip-wrap {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+      .sym-chip {
+        font-size: 12px;
+        padding: 2px 7px;
+        border-radius: 5px;
+        border: 1px solid var(--border);
+        text-decoration: none;
+      }
+      .sym-chip.covered {
+        background: var(--accent-bg);
+        border-color: var(--accent-border);
+        color: var(--accent);
+      }
+      .sym-chip.covered:hover {
+        text-decoration: underline;
+      }
+      .sym-chip.missing {
+        background: var(--panel);
+        color: var(--muted);
+      }
+      .lang-counts-box {
+        margin-top: 20px;
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 14px 16px;
+      }
+      .lang-counts-box h3 {
+        margin: 0 0 10px;
+        font-size: 13px;
+        color: var(--muted);
+        font-weight: 600;
+      }
+      .lang-counts-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .lang-count-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 4px 9px;
+        border-radius: 7px;
+        background: var(--subtle);
+        border: 1px solid var(--border);
+        font-size: 12px;
+        color: var(--ink);
+      }
+      .lang-count-pill span.n {
+        color: var(--accent);
+        font-weight: 600;
+      }
       footer {
         margin-top: 28px;
         font-size: 12px;
@@ -386,48 +605,59 @@
     <div class="wrap">
       <header>
         <div class="brand">
-          <img src="./workman.svg" alt="" />
           <h1>algo<span>-translate</span></h1>
           <span class="sub">Cross-language stdlib &amp; algorithm lookup</span>
         </div>
         <div class="header-actions">
-          <a class="btn mono" href="https://workman.petplay.fi/#/api" target="_blank" rel="noreferrer">
-            Workman API ↗
-          </a>
+          <nav class="nav-tabs" aria-label="View">
+            <a id="navSearch" class="nav-tab active" href="#">Search</a>
+            <a id="navCoverage" class="nav-tab" href="#coverage">Coverage</a>
+          </nav>
           <button id="themeBtn" class="btn" type="button" title="Toggle theme">Theme</button>
         </div>
       </header>
 
-      <section class="controls">
-        <div class="search-row">
-          <input
-            id="q"
-            type="search"
-            placeholder="Search any function or concept (e.g. mapPartial, filterMap, unwrapOr, startsWith, foldl) — press /"
-            autocomplete="off"
-            autofocus
-          />
-          <select id="fromLang" aria-label="Filter by language">
-            <option value="">All languages</option>
-          </select>
-          <select id="focusLang" aria-label="Highlight target language">
-            <option value="workman">Pin top: Workman</option>
-            <option value="">Pin top: None</option>
-          </select>
-        </div>
-        <div id="cats" class="pills"></div>
-      </section>
+      <div id="searchView">
+        <section class="controls">
+          <div class="search-row">
+            <input
+              id="q"
+              type="search"
+              placeholder="Search any function or concept (e.g. mapPartial, filterMap, unwrapOr, startsWith, foldl) — press /"
+              autocomplete="off"
+              autofocus
+            />
+            <select id="fromLang" aria-label="Filter by language">
+              <option value="">All languages</option>
+            </select>
+          </div>
+          <div id="cats" class="pills"></div>
+        </section>
 
-      <div class="meta-bar mono">
-        <span id="status">Loading concepts...</span>
-        <span id="updated"></span>
+        <div class="meta-bar mono">
+          <span id="status">Loading concepts...</span>
+          <span id="updated"></span>
+        </div>
+
+        <main id="results" class="cards"></main>
       </div>
 
-      <main id="results" class="cards"></main>
+      <div id="coverageView" class="hidden">
+        <div id="covSummary" class="cov-summary-grid"></div>
+        <div class="cov-toolbar">
+          <input id="covFilter" type="search" placeholder="Filter modules or symbols (e.g. List, String, fold)..." autocomplete="off" />
+          <button id="covHideFull" class="pill mono" type="button">Missing only</button>
+        </div>
+        <div id="covModules" class="mod-list"></div>
+        <div id="covAllLangs" class="lang-counts-box"></div>
+      </div>
 
       <footer class="mono">
-        <span>CI-verified stdlib translations · logos from codereport/logos</span>
-        <a href="./concepts.json" target="_blank" rel="noreferrer">concepts.json</a>
+        <span>CI-verified stdlib translations · logos from codereport/logos &amp; official projects</span>
+        <span>
+          <a href="./concepts.json" target="_blank" rel="noreferrer">concepts.json</a> ·
+          <a href="./coverage.json" target="_blank" rel="noreferrer">coverage.json</a>
+        </span>
       </footer>
     </div>
 
@@ -435,15 +665,15 @@
       const LOGO_BASE = "https://raw.githubusercontent.com/codereport/logos/main/";
 
       const LANG_META = {
-        workman: { label: "Workman", logo: "./workman.svg", local: true },
-        sml: { label: "Standard ML", logo: "sml.png" },
-        ocaml: { label: "OCaml", logo: "ocaml.jpg" },
         haskell: { label: "Haskell", logo: "haskell.svg" },
-        rust: { label: "Rust", logo: "rust.png", darkLogo: "rust-dark.png" },
+        rust: { label: "Rust", logo: "rust.png", invertDark: true },
+        ocaml: { label: "OCaml", logo: "ocaml.jpg" },
+        sml: { label: "Standard ML", logo: "sml.png" },
+        workman: { label: "Workman", logo: "./workman.svg", local: true },
         js: { label: "JavaScript", logo: "javascript.png" },
         python: { label: "Python", logo: "python.png" },
         gleam: { label: "Gleam", logo: "gleam.svg" },
-        grain: { label: "Grain", monogram: "Gr" },
+        grain: { label: "Grain", logo: "./grain.svg", local: true },
         fsharp: { label: "F#", logo: "fsharp.png" },
         scala: { label: "Scala", logo: "scala.svg" },
         kotlin: { label: "Kotlin", logo: "kotlin.svg" },
@@ -456,7 +686,7 @@
         elixir: { label: "Elixir", logo: "elixir.png" },
         erlang: { label: "Erlang", logo: "erlang.png" },
         java: { label: "Java", logo: "java.png" },
-        julia: { label: "Julia", logo: "julia.png", darkLogo: "julia-dark.png" },
+        julia: { label: "Julia", logo: "julia.png" },
         racket: { label: "Racket", logo: "racket.png" },
         ruby: { label: "Ruby", logo: "ruby.png" },
       };
@@ -468,12 +698,10 @@
         query: "",
         category: "",
         fromLang: "",
-        focusLang: "workman",
       };
 
       const $q = document.getElementById("q");
       const $fromLang = document.getElementById("fromLang");
-      const $focusLang = document.getElementById("focusLang");
       const $cats = document.getElementById("cats");
       const $results = document.getElementById("results");
       const $status = document.getElementById("status");
@@ -493,7 +721,6 @@
         document.documentElement.classList.toggle("dark", next);
         try { localStorage.setItem("at-theme", next ? "dark" : "light"); } catch (e) {}
         updateThemeLabel();
-        render();
       });
 
       window.addEventListener("keydown", (e) => {
@@ -507,17 +734,26 @@
         return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
       }
 
+      function highlightMatch(text, query) {
+        if (!query) return escapeHtml(text);
+        const lower = text.toLowerCase();
+        const idx = lower.indexOf(query);
+        if (idx === -1) return escapeHtml(text);
+        return (
+          escapeHtml(text.slice(0, idx)) +
+          `<mark>${escapeHtml(text.slice(idx, idx + query.length))}</mark>` +
+          escapeHtml(text.slice(idx + query.length))
+        );
+      }
+
       function logoHtml(lang) {
         const meta = LANG_META[lang];
-        if (!meta || (!meta.logo && !meta.monogram)) {
+        if (!meta || !meta.logo) {
           return `<span class="logo-fallback mono">${escapeHtml(lang.slice(0, 2).toUpperCase())}</span>`;
         }
-        if (!meta.logo) {
-          return `<span class="logo-fallback mono">${escapeHtml(meta.monogram)}</span>`;
-        }
-        const file = isDark() && meta.darkLogo ? meta.darkLogo : meta.logo;
-        const src = meta.local ? file : LOGO_BASE + file;
-        return `<span class="logo-box"><img src="${escapeHtml(src)}" alt="" loading="lazy" /></span>`;
+        const src = meta.local ? meta.logo : LOGO_BASE + meta.logo;
+        const cls = meta.invertDark ? ` class="invert-dark"` : "";
+        return `<span class="logo-box"><img src="${escapeHtml(src)}"${cls} alt="" loading="lazy" /></span>`;
       }
 
       function langDisplayName(lang) {
@@ -564,8 +800,6 @@
 
         $results.innerHTML = scored.map(({ c }) => {
           const langKeys = Object.keys(c.langs).sort((a, b) => {
-            if (a === state.focusLang) return -1;
-            if (b === state.focusLang) return 1;
             const ia = PRIORITY_LANGS.indexOf(a);
             const ib = PRIORITY_LANGS.indexOf(b);
             return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib) || a.localeCompare(b);
@@ -574,11 +808,10 @@
           const rows = [];
           for (const lang of langKeys) {
             for (const e of c.langs[lang]) {
-              const isQueryHit = q && e.symbol.toLowerCase().includes(q);
-              const isFocus = lang === state.focusLang;
+              const symLabel = highlightMatch(e.symbol, q);
               const symHtml = e.doc
-                ? `<a class="sym-name mono" href="${escapeHtml(e.doc)}" target="_blank" rel="noreferrer">${escapeHtml(e.symbol)}</a>`
-                : `<span class="sym-name mono">${escapeHtml(e.symbol)}</span>`;
+                ? `<a class="sym-name mono" href="${escapeHtml(e.doc)}" target="_blank" rel="noreferrer">${symLabel}</a>`
+                : `<span class="sym-name mono">${symLabel}</span>`;
               const libHtml = e.lib ? `<span class="lib-tag mono">${escapeHtml(e.lib)}</span>` : "";
               const sigHtml = e.sig ? `<div class="entry-sig mono">${escapeHtml(e.sig)}</div>` : "";
               const descHtml = e.desc ? `<div class="entry-desc">${escapeHtml(e.desc)}</div>` : "";
@@ -587,7 +820,7 @@
                 : "";
 
               rows.push(`
-                <div class="lang-row${isQueryHit || isFocus ? " match" : ""}">
+                <div class="lang-row">
                   <div class="lang-col">
                     ${logoHtml(lang)}
                     <span class="lang-label">${escapeHtml(langDisplayName(lang))}</span>
@@ -607,7 +840,7 @@
             <article class="card">
               <div class="card-head">
                 <div class="card-title-group">
-                  <span class="concept-id mono">${escapeHtml(c.id)}</span>
+                  <span class="concept-id mono">${highlightMatch(c.id, q)}</span>
                   <p class="summary">${escapeHtml(c.summary)}</p>
                 </div>
                 ${c.signature ? `<span class="sig mono">${escapeHtml(c.signature)}</span>` : ""}
@@ -634,6 +867,171 @@
         }
       }
 
+      const $searchView = document.getElementById("searchView");
+      const $coverageView = document.getElementById("coverageView");
+      const $navSearch = document.getElementById("navSearch");
+      const $navCoverage = document.getElementById("navCoverage");
+      const $covSummary = document.getElementById("covSummary");
+      const $covFilter = document.getElementById("covFilter");
+      const $covHideFull = document.getElementById("covHideFull");
+      const $covModules = document.getElementById("covModules");
+      const $covAllLangs = document.getElementById("covAllLangs");
+
+      const covState = {
+        data: null,
+        activeLang: "sml",
+        filter: "",
+        missingOnly: false,
+      };
+
+      function setView(view) {
+        const isCov = view === "coverage";
+        $searchView.classList.toggle("hidden", isCov);
+        $coverageView.classList.toggle("hidden", !isCov);
+        $navSearch.classList.toggle("active", !isCov);
+        $navCoverage.classList.toggle("active", isCov);
+        if (isCov) {
+          ensureCoverageLoaded();
+        }
+      }
+
+      function ensureCoverageLoaded() {
+        if (covState.data) {
+          renderCoverage();
+          return;
+        }
+        $covModules.innerHTML = `<div class="empty">Loading coverage data...</div>`;
+        fetch("./coverage.json")
+          .then((r) => r.json())
+          .then((data) => {
+            covState.data = data;
+            renderCoverage();
+          })
+          .catch((err) => {
+            $covModules.innerHTML = `<div class="empty">Failed to load coverage.json: ${escapeHtml(err.message)}</div>`;
+          });
+      }
+
+      function renderCoverage() {
+        const data = covState.data;
+        if (!data) return;
+
+        $covSummary.innerHTML = (data.languages || []).map((l) => {
+          const active = covState.activeLang === l.lang ? " active" : "";
+          return `
+            <button type="button" class="cov-card${active}" data-lang="${escapeHtml(l.lang)}">
+              <div class="cov-card-top">
+                <span class="cov-card-title">${logoHtml(l.lang)}<span>${escapeHtml(l.label)}</span></span>
+                <span class="cov-pct mono">${l.percent.toFixed(1)}%</span>
+              </div>
+              <div class="cov-counts mono">${l.coveredSymbols} / ${l.totalSymbols} symbols · ${l.modules.length} modules</div>
+              <div class="bar-track"><div class="bar-fill" style="width:${Math.min(100, l.percent)}%"></div></div>
+            </button>
+          `;
+        }).join("");
+
+        for (const btn of $covSummary.querySelectorAll(".cov-card")) {
+          btn.addEventListener("click", () => {
+            covState.activeLang = btn.dataset.lang;
+            renderCoverage();
+          });
+        }
+
+        const active = (data.languages || []).find((l) => l.lang === covState.activeLang) || data.languages?.[0];
+        if (!active) {
+          $covModules.innerHTML = `<div class="empty">No inventory data available.</div>`;
+          return;
+        }
+
+        const q = covState.filter.trim().toLowerCase();
+        const mods = active.modules
+          .filter((m) => {
+            if (covState.missingOnly && m.missingItems.length === 0) return false;
+            if (!q) return true;
+            if (m.name.toLowerCase().includes(q)) return true;
+            if (m.coveredItems.some((c) => c.symbol.toLowerCase().includes(q))) return true;
+            if (m.missingItems.some((s) => s.toLowerCase().includes(q))) return true;
+            return false;
+          })
+          .sort((a, b) => b.covered - a.covered || b.percent - a.percent || a.name.localeCompare(b.name));
+
+        if (mods.length === 0) {
+          $covModules.innerHTML = `<div class="empty">No modules match "${escapeHtml(covState.filter)}".</div>`;
+        } else {
+          $covModules.innerHTML = mods.map((m) => {
+            const coveredChips = m.coveredItems
+              .filter((c) => !q || m.name.toLowerCase().includes(q) || c.symbol.toLowerCase().includes(q))
+              .map((c) => {
+                const short = c.symbol.includes(".") ? c.symbol.split(".").slice(1).join(".") : c.symbol;
+                return `<a class="sym-chip covered mono" href="#q=${encodeURIComponent(c.symbol)}" title="${escapeHtml(c.concepts.join(", "))}">${escapeHtml(short)}</a>`;
+              })
+              .join("");
+            const missingChips = m.missingItems
+              .filter((s) => !q || m.name.toLowerCase().includes(q) || s.toLowerCase().includes(q))
+              .map((s) => {
+                const short = s.includes(".") ? s.split(".").slice(1).join(".") : s;
+                return `<span class="sym-chip missing mono">${escapeHtml(short)}</span>`;
+              })
+              .join("");
+            const scopeBadge = m.scope ? `<span class="lib-tag mono">${escapeHtml(m.scope)}</span>` : "";
+            const openAttr = q ? " open" : "";
+            return `
+              <details class="mod-card"${openAttr}>
+                <summary>
+                  <span class="mod-name mono">${escapeHtml(m.name)}${scopeBadge}</span>
+                  <div class="bar-track"><div class="bar-fill" style="width:${Math.min(100, m.percent)}%"></div></div>
+                  <span class="mod-stat mono">${m.covered}/${m.total} (${m.percent.toFixed(0)}%)</span>
+                </summary>
+                <div class="mod-body">
+                  ${coveredChips ? `<div><div class="chip-group-label mono">Covered (${m.covered})</div><div class="chip-wrap">${coveredChips}</div></div>` : ""}
+                  ${missingChips ? `<div><div class="chip-group-label mono">Not yet mapped (${m.missingItems.length})</div><div class="chip-wrap">${missingChips}</div></div>` : ""}
+                </div>
+              </details>
+            `;
+          }).join("");
+        }
+
+        const counts = Object.entries(data.conceptCountsByLang || {})
+          .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+        $covAllLangs.innerHTML = `
+          <h3>Concept entries by language (${data.totalConcepts} total concepts)</h3>
+          <div class="lang-counts-grid">
+            ${counts.map(([lang, n]) => `
+              <span class="lang-count-pill">
+                ${logoHtml(lang)}
+                <span>${escapeHtml(langDisplayName(lang))}</span>
+                <span class="n mono">${n}</span>
+              </span>
+            `).join("")}
+          </div>
+        `;
+      }
+
+      $covFilter.addEventListener("input", () => {
+        covState.filter = $covFilter.value;
+        renderCoverage();
+      });
+      $covHideFull.addEventListener("click", () => {
+        covState.missingOnly = !covState.missingOnly;
+        $covHideFull.classList.toggle("active", covState.missingOnly);
+        renderCoverage();
+      });
+
+      function syncFromHash() {
+        if (location.hash === "#coverage") {
+          setView("coverage");
+          return;
+        }
+        setView("search");
+        const hashMatch = location.hash.match(/q=([^&]+)/);
+        if (hashMatch) {
+          state.query = decodeURIComponent(hashMatch[1]);
+          $q.value = state.query;
+          if (state.concepts.length) render();
+        }
+      }
+      window.addEventListener("hashchange", syncFromHash);
+
       fetch("./concepts.json")
         .then((r) => r.json())
         .then((data) => {
@@ -654,18 +1052,10 @@
           for (const l of sortedLangs) {
             const label = langDisplayName(l);
             $fromLang.insertAdjacentHTML("beforeend", `<option value="${escapeHtml(l)}">Has: ${escapeHtml(label)}</option>`);
-            if (l !== "workman") {
-              $focusLang.insertAdjacentHTML("beforeend", `<option value="${escapeHtml(l)}">Pin top: ${escapeHtml(label)}</option>`);
-            }
-          }
-
-          const hashMatch = location.hash.match(/q=([^&]+)/);
-          if (hashMatch) {
-            state.query = decodeURIComponent(hashMatch[1]);
-            $q.value = state.query;
           }
 
           renderCats([...cats].sort());
+          syncFromHash();
           render();
         })
         .catch((err) => {
@@ -679,10 +1069,6 @@
       });
       $fromLang.addEventListener("change", () => {
         state.fromLang = $fromLang.value;
-        render();
-      });
-      $focusLang.addEventListener("change", () => {
-        state.focusLang = $focusLang.value;
         render();
       });
     </script>

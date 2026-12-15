@@ -1,8 +1,139 @@
 {
   "target": "csharp",
-  "generatedAt": "2026-12-15T10:22:17.481Z",
-  "conceptCount": 7,
+  "generatedAt": "2026-12-15T10:47:24.924Z",
+  "conceptCount": 11,
   "bySymbol": {
+    "Min": {
+      "conceptId": "int.min",
+      "summary": "Return the smaller of two numbers",
+      "aliases": [
+        "max",
+        "min_by",
+        "min_element",
+        "minBy",
+        "minimum",
+        "minimumBy"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.min",
+          "Int64.min",
+          "Real64.min"
+        ],
+        "sml": [
+          "Int.min",
+          "Real.min"
+        ],
+        "ocaml": [
+          "Int.min"
+        ],
+        "haskell": [
+          "min",
+          "minimum"
+        ],
+        "js": [
+          "Math.min"
+        ],
+        "python": [
+          "min"
+        ],
+        "gleam": [
+          "int.min"
+        ],
+        "cpp": [
+          "min_element"
+        ],
+        "common_lisp": [
+          "min"
+        ],
+        "elixir": [
+          "min"
+        ],
+        "java": [
+          "min"
+        ],
+        "julia": [
+          "minimum"
+        ],
+        "kotlin": [
+          "min"
+        ],
+        "ruby": [
+          "min"
+        ],
+        "rust": [
+          "min"
+        ],
+        "scala": [
+          "min"
+        ]
+      }
+    },
+    "Max": {
+      "conceptId": "int.max",
+      "summary": "Return the larger of two numbers",
+      "aliases": [
+        "max_by",
+        "max_element",
+        "maxBy",
+        "maximum",
+        "maximumBy"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.max",
+          "Int64.max",
+          "Real64.max"
+        ],
+        "sml": [
+          "Int.max",
+          "Real.max"
+        ],
+        "ocaml": [
+          "Int.max"
+        ],
+        "haskell": [
+          "max",
+          "maximum"
+        ],
+        "js": [
+          "Math.max"
+        ],
+        "python": [
+          "max"
+        ],
+        "gleam": [
+          "int.max"
+        ],
+        "cpp": [
+          "max_element"
+        ],
+        "common_lisp": [
+          "max"
+        ],
+        "elixir": [
+          "max"
+        ],
+        "java": [
+          "max"
+        ],
+        "julia": [
+          "maximum"
+        ],
+        "kotlin": [
+          "max"
+        ],
+        "ruby": [
+          "max"
+        ],
+        "rust": [
+          "max"
+        ],
+        "scala": [
+          "max"
+        ]
+      }
+    },
     "Where": {
       "conceptId": "seq.filter",
       "summary": "Keep only elements satisfying a predicate",

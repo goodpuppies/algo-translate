@@ -1,8 +1,481 @@
 {
   "target": "sml",
-  "generatedAt": "2026-12-15T10:22:17.481Z",
-  "conceptCount": 28,
+  "generatedAt": "2026-12-15T10:47:24.924Z",
+  "conceptCount": 101,
   "bySymbol": {
+    "Char.ord": {
+      "conceptId": "char.to_code",
+      "summary": "Convert a character to its integer character code",
+      "aliases": [
+        "charCodeAt",
+        "code",
+        "codePointAt",
+        "toCode"
+      ],
+      "equivalents": {
+        "workman": [
+          "Char.toCode"
+        ],
+        "ocaml": [
+          "Char.code"
+        ],
+        "haskell": [
+          "ord"
+        ],
+        "python": [
+          "ord"
+        ],
+        "js": [
+          "String.prototype.charCodeAt",
+          "String.prototype.codePointAt"
+        ],
+        "grain": [
+          "Char.code"
+        ]
+      }
+    },
+    "Char.chr": {
+      "conceptId": "char.from_code",
+      "summary": "Convert an integer code to its character",
+      "aliases": [
+        "from_u32",
+        "fromCharCode",
+        "fromCode",
+        "fromCodePoint"
+      ],
+      "equivalents": {
+        "workman": [
+          "Char.fromCode"
+        ],
+        "ocaml": [
+          "Char.chr"
+        ],
+        "haskell": [
+          "chr"
+        ],
+        "rust": [
+          "char::from_u32"
+        ],
+        "python": [
+          "chr"
+        ],
+        "js": [
+          "String.fromCharCode",
+          "String.fromCodePoint"
+        ],
+        "grain": [
+          "Char.fromCode"
+        ]
+      }
+    },
+    "Char.isAlpha": {
+      "conceptId": "char.is_alpha",
+      "summary": "Test whether a character is an alphabetic letter",
+      "aliases": [
+        "is_alphabetic",
+        "is_ascii_alphabetic"
+      ],
+      "equivalents": {
+        "workman": [
+          "Char.isAlpha"
+        ],
+        "haskell": [
+          "isAlpha"
+        ],
+        "rust": [
+          "char::is_alphabetic",
+          "char::is_ascii_alphabetic"
+        ],
+        "python": [
+          "str.isalpha"
+        ]
+      }
+    },
+    "Char.isDigit": {
+      "conceptId": "char.is_digit",
+      "summary": "Test whether a character is an ASCII decimal digit",
+      "aliases": [
+        "is_ascii_digit"
+      ],
+      "equivalents": {
+        "workman": [
+          "Char.isDigit"
+        ],
+        "haskell": [
+          "isDigit"
+        ],
+        "rust": [
+          "char::is_ascii_digit"
+        ],
+        "python": [
+          "str.isdigit"
+        ]
+      }
+    },
+    "Char.isAlphaNum": {
+      "conceptId": "char.is_alnum",
+      "summary": "Test whether a character is alphanumeric",
+      "aliases": [
+        "is_alphanumeric",
+        "is_ascii_alphanumeric",
+        "isalnum"
+      ],
+      "equivalents": {
+        "workman": [
+          "Char.isAlphaNum"
+        ],
+        "haskell": [
+          "isAlphaNum"
+        ],
+        "rust": [
+          "char::is_alphanumeric",
+          "char::is_ascii_alphanumeric"
+        ],
+        "python": [
+          "str.isalnum"
+        ]
+      }
+    },
+    "Char.isSpace": {
+      "conceptId": "char.is_space",
+      "summary": "Test whether a character is whitespace",
+      "aliases": [
+        "is_ascii_whitespace",
+        "is_whitespace"
+      ],
+      "equivalents": {
+        "workman": [
+          "Char.isSpace"
+        ],
+        "haskell": [
+          "isSpace"
+        ],
+        "rust": [
+          "char::is_whitespace",
+          "char::is_ascii_whitespace"
+        ],
+        "python": [
+          "str.isspace"
+        ]
+      }
+    },
+    "Char.toLower": {
+      "conceptId": "char.to_lower",
+      "summary": "Convert an uppercase ASCII character to lowercase",
+      "aliases": [
+        "lower",
+        "lowercase_ascii",
+        "to_ascii_lowercase",
+        "toLowerCase"
+      ],
+      "equivalents": {
+        "workman": [
+          "Char.toLower"
+        ],
+        "ocaml": [
+          "Char.lowercase_ascii"
+        ],
+        "haskell": [
+          "toLower"
+        ],
+        "rust": [
+          "char::to_ascii_lowercase"
+        ],
+        "python": [
+          "str.lower"
+        ],
+        "js": [
+          "String.prototype.toLowerCase"
+        ]
+      }
+    },
+    "Char.toUpper": {
+      "conceptId": "char.to_upper",
+      "summary": "Convert a lowercase ASCII character to uppercase",
+      "aliases": [
+        "to_ascii_uppercase",
+        "toUpperCase",
+        "upper",
+        "uppercase_ascii"
+      ],
+      "equivalents": {
+        "workman": [
+          "Char.toUpper"
+        ],
+        "ocaml": [
+          "Char.uppercase_ascii"
+        ],
+        "haskell": [
+          "toUpper"
+        ],
+        "rust": [
+          "char::to_ascii_uppercase"
+        ],
+        "python": [
+          "str.upper"
+        ],
+        "js": [
+          "String.prototype.toUpperCase"
+        ]
+      }
+    },
+    "Char.isAscii": {
+      "conceptId": "char.is_ascii",
+      "summary": "Check whether a character is in the 7-bit ASCII range (0..127)",
+      "aliases": [
+        "is_ascii"
+      ],
+      "equivalents": {
+        "workman": [
+          "Char.isAscii"
+        ],
+        "haskell": [
+          "isAscii"
+        ],
+        "rust": [
+          "char::is_ascii"
+        ],
+        "python": [
+          "str.isascii"
+        ]
+      }
+    },
+    "Char.isHexDigit": {
+      "conceptId": "char.is_hex_digit",
+      "summary": "Check whether a character is a hexadecimal digit (0-9, a-f, A-F)",
+      "aliases": [
+        "is_ascii_hexdigit"
+      ],
+      "equivalents": {
+        "workman": [
+          "Char.isHexDigit"
+        ],
+        "haskell": [
+          "isHexDigit"
+        ],
+        "rust": [
+          "char::is_ascii_hexdigit"
+        ]
+      }
+    },
+    "Char.isLower": {
+      "conceptId": "char.is_lower",
+      "summary": "Check whether a character is a lowercase letter",
+      "aliases": [
+        "is_lowercase"
+      ],
+      "equivalents": {
+        "workman": [
+          "Char.isLower"
+        ],
+        "haskell": [
+          "isLower"
+        ],
+        "rust": [
+          "char::is_lowercase"
+        ],
+        "python": [
+          "str.islower"
+        ]
+      }
+    },
+    "Char.isUpper": {
+      "conceptId": "char.is_upper",
+      "summary": "Check whether a character is an uppercase letter",
+      "aliases": [
+        "is_uppercase"
+      ],
+      "equivalents": {
+        "workman": [
+          "Char.isUpper"
+        ],
+        "haskell": [
+          "isUpper"
+        ],
+        "rust": [
+          "char::is_uppercase"
+        ],
+        "python": [
+          "str.isupper"
+        ]
+      }
+    },
+    "Char.isPrint": {
+      "conceptId": "char.is_print",
+      "summary": "Check whether a character is printable",
+      "aliases": [
+        "isprintable"
+      ],
+      "equivalents": {
+        "workman": [
+          "Char.isPrint"
+        ],
+        "haskell": [
+          "isPrint"
+        ],
+        "python": [
+          "str.isprintable"
+        ]
+      }
+    },
+    "Char.isPunct": {
+      "conceptId": "char.is_punct",
+      "summary": "Check whether a character is an ASCII punctuation character",
+      "aliases": [
+        "is_ascii_punctuation",
+        "isPunctuation"
+      ],
+      "equivalents": {
+        "workman": [
+          "Char.isPunct"
+        ],
+        "haskell": [
+          "isPunctuation"
+        ],
+        "rust": [
+          "char::is_ascii_punctuation"
+        ]
+      }
+    },
+    "Char.isCntrl": {
+      "conceptId": "char.is_cntrl",
+      "summary": "Check whether a character is a control character",
+      "aliases": [
+        "is_control",
+        "isControl"
+      ],
+      "equivalents": {
+        "workman": [
+          "Char.isCntrl"
+        ],
+        "haskell": [
+          "isControl"
+        ],
+        "rust": [
+          "char::is_control"
+        ]
+      }
+    },
+    "General.o": {
+      "conceptId": "fn.compose",
+      "summary": "Compose two functions: (f ∘ g)(x) = f(g(x))",
+      "aliases": [
+        "<<",
+        "comp",
+        "compose"
+      ],
+      "equivalents": {
+        "workman": [
+          "General.o"
+        ],
+        "haskell": [
+          "."
+        ],
+        "ocaml": [
+          "Fun.compose"
+        ],
+        "grain": [
+          "Function.compose"
+        ],
+        "fsharp": [
+          "<<"
+        ],
+        "gleam": [
+          "function.compose"
+        ],
+        "scala": [
+          "Function.compose"
+        ],
+        "clojure": [
+          "comp"
+        ],
+        "ramda": [
+          "R.compose"
+        ]
+      }
+    },
+    "General.ignore": {
+      "conceptId": "fn.ignore",
+      "summary": "Evaluate an expression for its side effects and discard the result",
+      "aliases": [
+        "discard",
+        "drop",
+        "void"
+      ],
+      "equivalents": {
+        "workman": [
+          "General.ignore"
+        ],
+        "ocaml": [
+          "ignore"
+        ],
+        "fsharp": [
+          "ignore"
+        ],
+        "haskell": [
+          "Data.Functor.void"
+        ],
+        "rust": [
+          "std::mem::drop"
+        ]
+      }
+    },
+    "General.before": {
+      "conceptId": "fn.before",
+      "summary": "Evaluate first expression, then second for side effects, returning the first value",
+      "aliases": [
+        "Object#tap",
+        "tap"
+      ],
+      "equivalents": {
+        "workman": [
+          "General.before"
+        ],
+        "gleam": [
+          "function.tap"
+        ],
+        "ruby": [
+          "Object#tap"
+        ],
+        "elixir": [
+          "Kernel.tap"
+        ]
+      }
+    },
+    "Bool.not": {
+      "conceptId": "bool.not",
+      "summary": "Logical negation of a boolean value",
+      "aliases": [
+        "negate",
+        "not_"
+      ],
+      "equivalents": {
+        "workman": [
+          "Bool.not"
+        ],
+        "ocaml": [
+          "Bool.not"
+        ],
+        "haskell": [
+          "not"
+        ],
+        "gleam": [
+          "bool.negate"
+        ],
+        "rust": [
+          "ops::Not::not"
+        ],
+        "python": [
+          "operator.not_"
+        ],
+        "fsharp": [
+          "not"
+        ],
+        "clojure": [
+          "not"
+        ]
+      }
+    },
     "Int.fromString": {
       "conceptId": "int.parse",
       "summary": "Parse an integer from a decimal string",
@@ -31,6 +504,974 @@
         ],
         "gleam": [
           "int.parse"
+        ]
+      }
+    },
+    "Int.abs": {
+      "conceptId": "int.abs",
+      "summary": "Return the absolute value (magnitude) of a number",
+      "aliases": [
+        "absolute_value"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.abs",
+          "Int64.abs",
+          "Real64.abs"
+        ],
+        "ocaml": [
+          "Int.abs"
+        ],
+        "haskell": [
+          "abs"
+        ],
+        "js": [
+          "Math.abs"
+        ],
+        "python": [
+          "abs"
+        ],
+        "gleam": [
+          "int.absolute_value"
+        ]
+      }
+    },
+    "Real.abs": {
+      "conceptId": "int.abs",
+      "summary": "Return the absolute value (magnitude) of a number",
+      "aliases": [
+        "absolute_value",
+        "fabs"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.abs",
+          "Int64.abs",
+          "Real64.abs"
+        ],
+        "ocaml": [
+          "Int.abs"
+        ],
+        "haskell": [
+          "abs"
+        ],
+        "js": [
+          "Math.abs"
+        ],
+        "python": [
+          "abs"
+        ],
+        "gleam": [
+          "int.absolute_value"
+        ]
+      }
+    },
+    "Int.min": {
+      "conceptId": "int.min",
+      "summary": "Return the smaller of two numbers",
+      "aliases": [
+        "min_element",
+        "minimum"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.min",
+          "Int64.min",
+          "Real64.min"
+        ],
+        "ocaml": [
+          "Int.min"
+        ],
+        "haskell": [
+          "min",
+          "minimum"
+        ],
+        "js": [
+          "Math.min"
+        ],
+        "python": [
+          "min"
+        ],
+        "gleam": [
+          "int.min"
+        ],
+        "csharp": [
+          "Min"
+        ],
+        "cpp": [
+          "min_element"
+        ],
+        "common_lisp": [
+          "min"
+        ],
+        "elixir": [
+          "min"
+        ],
+        "java": [
+          "min"
+        ],
+        "julia": [
+          "minimum"
+        ],
+        "kotlin": [
+          "min"
+        ],
+        "ruby": [
+          "min"
+        ],
+        "rust": [
+          "min"
+        ],
+        "scala": [
+          "min"
+        ]
+      }
+    },
+    "Real.min": {
+      "conceptId": "int.min",
+      "summary": "Return the smaller of two numbers",
+      "aliases": [
+        "min_element",
+        "minimum"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.min",
+          "Int64.min",
+          "Real64.min"
+        ],
+        "ocaml": [
+          "Int.min"
+        ],
+        "haskell": [
+          "min",
+          "minimum"
+        ],
+        "js": [
+          "Math.min"
+        ],
+        "python": [
+          "min"
+        ],
+        "gleam": [
+          "int.min"
+        ],
+        "csharp": [
+          "Min"
+        ],
+        "cpp": [
+          "min_element"
+        ],
+        "common_lisp": [
+          "min"
+        ],
+        "elixir": [
+          "min"
+        ],
+        "java": [
+          "min"
+        ],
+        "julia": [
+          "minimum"
+        ],
+        "kotlin": [
+          "min"
+        ],
+        "ruby": [
+          "min"
+        ],
+        "rust": [
+          "min"
+        ],
+        "scala": [
+          "min"
+        ]
+      }
+    },
+    "Int.max": {
+      "conceptId": "int.max",
+      "summary": "Return the larger of two numbers",
+      "aliases": [
+        "max_element",
+        "maximum"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.max",
+          "Int64.max",
+          "Real64.max"
+        ],
+        "ocaml": [
+          "Int.max"
+        ],
+        "haskell": [
+          "max",
+          "maximum"
+        ],
+        "js": [
+          "Math.max"
+        ],
+        "python": [
+          "max"
+        ],
+        "gleam": [
+          "int.max"
+        ],
+        "csharp": [
+          "Max"
+        ],
+        "cpp": [
+          "max_element"
+        ],
+        "common_lisp": [
+          "max"
+        ],
+        "elixir": [
+          "max"
+        ],
+        "java": [
+          "max"
+        ],
+        "julia": [
+          "maximum"
+        ],
+        "kotlin": [
+          "max"
+        ],
+        "ruby": [
+          "max"
+        ],
+        "rust": [
+          "max"
+        ],
+        "scala": [
+          "max"
+        ]
+      }
+    },
+    "Real.max": {
+      "conceptId": "int.max",
+      "summary": "Return the larger of two numbers",
+      "aliases": [
+        "max_element",
+        "maximum"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.max",
+          "Int64.max",
+          "Real64.max"
+        ],
+        "ocaml": [
+          "Int.max"
+        ],
+        "haskell": [
+          "max",
+          "maximum"
+        ],
+        "js": [
+          "Math.max"
+        ],
+        "python": [
+          "max"
+        ],
+        "gleam": [
+          "int.max"
+        ],
+        "csharp": [
+          "Max"
+        ],
+        "cpp": [
+          "max_element"
+        ],
+        "common_lisp": [
+          "max"
+        ],
+        "elixir": [
+          "max"
+        ],
+        "java": [
+          "max"
+        ],
+        "julia": [
+          "maximum"
+        ],
+        "kotlin": [
+          "max"
+        ],
+        "ruby": [
+          "max"
+        ],
+        "rust": [
+          "max"
+        ],
+        "scala": [
+          "max"
+        ]
+      }
+    },
+    "Math.pow": {
+      "conceptId": "int.pow",
+      "summary": "Raise a base to an integer exponent",
+      "aliases": [],
+      "equivalents": {
+        "workman": [
+          "Int32.pow",
+          "Int64.pow",
+          "Math.pow"
+        ],
+        "js": [
+          "Math.pow"
+        ],
+        "python": [
+          "pow"
+        ]
+      }
+    },
+    "Int.toString": {
+      "conceptId": "int.to_string",
+      "summary": "Format an integer as a decimal string",
+      "aliases": [
+        "show",
+        "str",
+        "string",
+        "to_s",
+        "to_string"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.toString",
+          "Int64.toString"
+        ],
+        "ocaml": [
+          "Int.to_string"
+        ],
+        "haskell": [
+          "show"
+        ],
+        "python": [
+          "str"
+        ],
+        "gleam": [
+          "int.to_string"
+        ],
+        "cpp": [
+          "to_string"
+        ],
+        "clojure": [
+          "str"
+        ],
+        "elixir": [
+          "to_string"
+        ],
+        "js": [
+          "toString"
+        ],
+        "julia": [
+          "string"
+        ],
+        "ruby": [
+          "to_s"
+        ],
+        "rust": [
+          "to_string"
+        ],
+        "scala": [
+          "toString"
+        ]
+      }
+    },
+    "Int.rem": {
+      "conceptId": "int.rem",
+      "summary": "Integer remainder after truncating division",
+      "aliases": [
+        "rem_euclid",
+        "remainder"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.rem",
+          "Int64.rem"
+        ],
+        "ocaml": [
+          "Int.rem"
+        ],
+        "haskell": [
+          "rem"
+        ],
+        "gleam": [
+          "int.remainder"
+        ],
+        "rust": [
+          "i64::rem_euclid"
+        ]
+      }
+    },
+    "Int.sign": {
+      "conceptId": "int.sign",
+      "summary": "Return the sign of an integer (-1, 0, or 1)",
+      "aliases": [
+        "signum"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.sign",
+          "Int64.sign"
+        ],
+        "haskell": [
+          "signum"
+        ],
+        "rust": [
+          "i64::signum"
+        ],
+        "js": [
+          "Math.sign"
+        ]
+      }
+    },
+    "Int.compare": {
+      "conceptId": "int.compare",
+      "summary": "Compare two integers returning an ordering",
+      "aliases": [
+        "compareInt"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.compare",
+          "Int64.compare",
+          "Order.compareInt"
+        ],
+        "ocaml": [
+          "Int.compare"
+        ],
+        "haskell": [
+          "compare"
+        ],
+        "gleam": [
+          "int.compare"
+        ]
+      }
+    },
+    "Real.floor": {
+      "conceptId": "float.floor",
+      "summary": "Round a floating-point number down toward negative infinity",
+      "aliases": [
+        "realFloor"
+      ],
+      "equivalents": {
+        "workman": [
+          "Real64.floor",
+          "Real64.realFloor"
+        ],
+        "ocaml": [
+          "Float.floor"
+        ],
+        "haskell": [
+          "floor"
+        ],
+        "rust": [
+          "f64::floor"
+        ],
+        "js": [
+          "Math.floor"
+        ],
+        "python": [
+          "math.floor"
+        ],
+        "gleam": [
+          "float.floor"
+        ]
+      }
+    },
+    "Real.ceil": {
+      "conceptId": "float.ceil",
+      "summary": "Round a floating-point number up toward positive infinity",
+      "aliases": [
+        "ceiling",
+        "realCeil"
+      ],
+      "equivalents": {
+        "workman": [
+          "Real64.ceil",
+          "Real64.realCeil"
+        ],
+        "ocaml": [
+          "Float.ceil"
+        ],
+        "haskell": [
+          "ceiling"
+        ],
+        "rust": [
+          "f64::ceil"
+        ],
+        "js": [
+          "Math.ceil"
+        ],
+        "python": [
+          "math.ceil"
+        ],
+        "gleam": [
+          "float.ceiling"
+        ]
+      }
+    },
+    "Real.round": {
+      "conceptId": "float.round",
+      "summary": "Round a floating-point number to the nearest integer",
+      "aliases": [
+        "realRound"
+      ],
+      "equivalents": {
+        "workman": [
+          "Real64.round",
+          "Real64.realRound"
+        ],
+        "ocaml": [
+          "Float.round"
+        ],
+        "haskell": [
+          "round"
+        ],
+        "rust": [
+          "f64::round"
+        ],
+        "js": [
+          "Math.round"
+        ],
+        "python": [
+          "round"
+        ],
+        "gleam": [
+          "float.round"
+        ]
+      }
+    },
+    "Real.trunc": {
+      "conceptId": "float.trunc",
+      "summary": "Truncate a floating-point number toward zero",
+      "aliases": [
+        "realTrunc",
+        "truncate"
+      ],
+      "equivalents": {
+        "workman": [
+          "Real64.trunc",
+          "Real64.realTrunc"
+        ],
+        "ocaml": [
+          "Float.trunc"
+        ],
+        "haskell": [
+          "truncate"
+        ],
+        "rust": [
+          "f64::trunc"
+        ],
+        "js": [
+          "Math.trunc"
+        ],
+        "python": [
+          "math.trunc"
+        ],
+        "gleam": [
+          "float.truncate"
+        ]
+      }
+    },
+    "Math.sqrt": {
+      "conceptId": "float.sqrt",
+      "summary": "Square root of a floating-point number",
+      "aliases": [
+        "square_root"
+      ],
+      "equivalents": {
+        "workman": [
+          "Math.sqrt"
+        ],
+        "ocaml": [
+          "Float.sqrt"
+        ],
+        "haskell": [
+          "sqrt"
+        ],
+        "rust": [
+          "f64::sqrt"
+        ],
+        "js": [
+          "Math.sqrt"
+        ],
+        "python": [
+          "math.sqrt"
+        ],
+        "gleam": [
+          "float.square_root"
+        ]
+      }
+    },
+    "Math.exp": {
+      "conceptId": "float.exp",
+      "summary": "Compute e raised to the given floating-point power",
+      "aliases": [],
+      "equivalents": {
+        "workman": [
+          "Math.exp"
+        ],
+        "ocaml": [
+          "Float.exp"
+        ],
+        "haskell": [
+          "exp"
+        ],
+        "rust": [
+          "f64::exp"
+        ],
+        "js": [
+          "Math.exp"
+        ],
+        "python": [
+          "math.exp"
+        ]
+      }
+    },
+    "Math.ln": {
+      "conceptId": "float.ln",
+      "summary": "Natural logarithm (base e) of a floating-point number",
+      "aliases": [
+        "log"
+      ],
+      "equivalents": {
+        "workman": [
+          "Math.ln"
+        ],
+        "ocaml": [
+          "Float.log"
+        ],
+        "haskell": [
+          "log"
+        ],
+        "rust": [
+          "f64::ln"
+        ],
+        "js": [
+          "Math.log"
+        ],
+        "python": [
+          "math.log"
+        ]
+      }
+    },
+    "Math.log10": {
+      "conceptId": "float.log10",
+      "summary": "Base-10 logarithm of a floating-point number",
+      "aliases": [],
+      "equivalents": {
+        "workman": [
+          "Math.log10"
+        ],
+        "ocaml": [
+          "Float.log10"
+        ],
+        "rust": [
+          "f64::log10"
+        ],
+        "js": [
+          "Math.log10"
+        ],
+        "python": [
+          "math.log10"
+        ]
+      }
+    },
+    "Math.sin": {
+      "conceptId": "float.sin",
+      "summary": "Sine of an angle in radians",
+      "aliases": [],
+      "equivalents": {
+        "workman": [
+          "Math.sin"
+        ],
+        "ocaml": [
+          "Float.sin"
+        ],
+        "haskell": [
+          "sin"
+        ],
+        "rust": [
+          "f64::sin"
+        ],
+        "js": [
+          "Math.sin"
+        ],
+        "python": [
+          "math.sin"
+        ]
+      }
+    },
+    "Math.cos": {
+      "conceptId": "float.cos",
+      "summary": "Cosine of an angle in radians",
+      "aliases": [],
+      "equivalents": {
+        "workman": [
+          "Math.cos"
+        ],
+        "ocaml": [
+          "Float.cos"
+        ],
+        "haskell": [
+          "cos"
+        ],
+        "rust": [
+          "f64::cos"
+        ],
+        "js": [
+          "Math.cos"
+        ],
+        "python": [
+          "math.cos"
+        ]
+      }
+    },
+    "Math.tan": {
+      "conceptId": "float.tan",
+      "summary": "Tangent of an angle in radians",
+      "aliases": [],
+      "equivalents": {
+        "workman": [
+          "Math.tan"
+        ],
+        "ocaml": [
+          "Float.tan"
+        ],
+        "haskell": [
+          "tan"
+        ],
+        "rust": [
+          "f64::tan"
+        ],
+        "js": [
+          "Math.tan"
+        ],
+        "python": [
+          "math.tan"
+        ]
+      }
+    },
+    "Real.isNan": {
+      "conceptId": "float.is_nan",
+      "summary": "Check whether a floating-point value is NaN",
+      "aliases": [
+        "is_nan"
+      ],
+      "equivalents": {
+        "workman": [
+          "Real64.isNan"
+        ],
+        "ocaml": [
+          "Float.is_nan"
+        ],
+        "haskell": [
+          "isNaN"
+        ],
+        "rust": [
+          "f64::is_nan"
+        ],
+        "js": [
+          "Number.isNaN"
+        ],
+        "python": [
+          "math.isnan"
+        ]
+      }
+    },
+    "Real.isFinite": {
+      "conceptId": "float.is_finite",
+      "summary": "Check whether a floating-point value is neither infinite nor NaN",
+      "aliases": [
+        "is_finite"
+      ],
+      "equivalents": {
+        "workman": [
+          "Real64.isFinite"
+        ],
+        "ocaml": [
+          "Float.is_finite"
+        ],
+        "rust": [
+          "f64::is_finite"
+        ],
+        "js": [
+          "Number.isFinite"
+        ],
+        "python": [
+          "math.isfinite"
+        ]
+      }
+    },
+    "Word.andb": {
+      "conceptId": "bit.and",
+      "summary": "Bitwise AND of two unsigned words or integers",
+      "aliases": [
+        "and_",
+        "bitwise_and",
+        "logand"
+      ],
+      "equivalents": {
+        "workman": [
+          "Word32.andb",
+          "Word64.andb"
+        ],
+        "ocaml": [
+          "Int.logand"
+        ],
+        "haskell": [
+          "Data.Bits..&."
+        ],
+        "gleam": [
+          "int.bitwise_and"
+        ],
+        "python": [
+          "operator.and_"
+        ]
+      }
+    },
+    "Word.orb": {
+      "conceptId": "bit.or",
+      "summary": "Bitwise OR of two unsigned words or integers",
+      "aliases": [
+        "bitwise_or",
+        "logor",
+        "or_"
+      ],
+      "equivalents": {
+        "workman": [
+          "Word32.orb",
+          "Word64.orb"
+        ],
+        "ocaml": [
+          "Int.logor"
+        ],
+        "haskell": [
+          "Data.Bits..|."
+        ],
+        "gleam": [
+          "int.bitwise_or"
+        ],
+        "python": [
+          "operator.or_"
+        ]
+      }
+    },
+    "Word.xorb": {
+      "conceptId": "bit.xor",
+      "summary": "Bitwise exclusive OR (XOR) of two unsigned words or integers",
+      "aliases": [
+        "bitwise_exclusive_or",
+        "logxor",
+        "xor"
+      ],
+      "equivalents": {
+        "workman": [
+          "Word32.xorb",
+          "Word64.xorb"
+        ],
+        "ocaml": [
+          "Int.logxor"
+        ],
+        "haskell": [
+          "xor"
+        ],
+        "gleam": [
+          "int.bitwise_exclusive_or"
+        ],
+        "python": [
+          "operator.xor"
+        ]
+      }
+    },
+    "Word.notb": {
+      "conceptId": "bit.not",
+      "summary": "Bitwise NOT (ones' complement) of an unsigned word or integer",
+      "aliases": [
+        "bitwise_not",
+        "complement",
+        "invert",
+        "lognot"
+      ],
+      "equivalents": {
+        "workman": [
+          "Word32.notb",
+          "Word64.notb"
+        ],
+        "ocaml": [
+          "Int.lognot"
+        ],
+        "haskell": [
+          "complement"
+        ],
+        "gleam": [
+          "int.bitwise_not"
+        ],
+        "python": [
+          "operator.invert"
+        ]
+      }
+    },
+    "Word.<<": {
+      "conceptId": "bit.shl",
+      "summary": "Bitwise shift left by n bits",
+      "aliases": [
+        "bitwise_shift_left",
+        "lshift",
+        "shift_left",
+        "shiftL",
+        "shiftLeft"
+      ],
+      "equivalents": {
+        "workman": [
+          "Word32.shiftLeft",
+          "Word64.shiftLeft"
+        ],
+        "ocaml": [
+          "Int.shift_left"
+        ],
+        "haskell": [
+          "shiftL"
+        ],
+        "gleam": [
+          "int.bitwise_shift_left"
+        ],
+        "python": [
+          "operator.lshift"
+        ]
+      }
+    },
+    "Word.>>": {
+      "conceptId": "bit.shr",
+      "summary": "Logical bitwise shift right by n bits",
+      "aliases": [
+        "bitwise_shift_right",
+        "rshift",
+        "shift_right_logical",
+        "shiftR",
+        "shiftRight"
+      ],
+      "equivalents": {
+        "workman": [
+          "Word32.shiftRight",
+          "Word64.shiftRight"
+        ],
+        "ocaml": [
+          "Int.shift_right_logical"
+        ],
+        "haskell": [
+          "shiftR"
+        ],
+        "gleam": [
+          "int.bitwise_shift_right"
+        ],
+        "python": [
+          "operator.rshift"
         ]
       }
     },
@@ -91,6 +1532,131 @@
         ],
         "grain": [
           "Option.flatten"
+        ]
+      }
+    },
+    "Option.map": {
+      "conceptId": "opt.map",
+      "summary": "Transform the value inside Some, leaving None unchanged",
+      "aliases": [
+        "fmap"
+      ],
+      "equivalents": {
+        "workman": [
+          "Option.map"
+        ],
+        "ocaml": [
+          "Option.map"
+        ],
+        "haskell": [
+          "fmap"
+        ],
+        "rust": [
+          "Option::map"
+        ],
+        "gleam": [
+          "option.map"
+        ],
+        "grain": [
+          "Option.map"
+        ],
+        "fsharp": [
+          "Option.map"
+        ]
+      }
+    },
+    "Option.filter": {
+      "conceptId": "opt.filter",
+      "summary": "Keep Some only if its value satisfies a predicate",
+      "aliases": [],
+      "equivalents": {
+        "workman": [
+          "Option.filter"
+        ],
+        "rust": [
+          "Option::filter"
+        ],
+        "grain": [
+          "Option.filter"
+        ],
+        "fsharp": [
+          "Option.filter"
+        ]
+      }
+    },
+    "Option.app": {
+      "conceptId": "opt.for_each",
+      "summary": "Run a side-effecting function if the Option is Some",
+      "aliases": [
+        "forEach",
+        "iter",
+        "sideEffect"
+      ],
+      "equivalents": {
+        "workman": [
+          "Option.forEach"
+        ],
+        "ocaml": [
+          "Option.iter"
+        ],
+        "grain": [
+          "Option.sideEffect"
+        ],
+        "fsharp": [
+          "Option.iter"
+        ]
+      }
+    },
+    "Option.isSome": {
+      "conceptId": "opt.is_some",
+      "summary": "Return true if an Option contains a value (Some)",
+      "aliases": [
+        "is_some",
+        "isJust"
+      ],
+      "equivalents": {
+        "workman": [
+          "Option.isSome"
+        ],
+        "ocaml": [
+          "Option.is_some"
+        ],
+        "haskell": [
+          "isJust"
+        ],
+        "rust": [
+          "Option::is_some"
+        ],
+        "gleam": [
+          "option.is_some"
+        ],
+        "grain": [
+          "Option.isSome"
+        ],
+        "fsharp": [
+          "Option.isSome"
+        ]
+      }
+    },
+    "Vector.fromList": {
+      "conceptId": "vec.from_list",
+      "summary": "Convert a linked list into a random-access vector / array",
+      "aliases": [
+        "of_list",
+        "ofList"
+      ],
+      "equivalents": {
+        "workman": [
+          "Vector.fromList"
+        ],
+        "ocaml": [
+          "Array.of_list"
+        ],
+        "grain": [
+          "Array.fromList"
+        ],
+        "fsharp": [
+          "Array.ofList"
         ]
       }
     },
@@ -1548,6 +3114,337 @@
         ]
       }
     },
+    "List.find": {
+      "conceptId": "seq.find",
+      "summary": "Return the first element matching a predicate",
+      "aliases": [
+        "find_if",
+        "find_opt",
+        "tryFind"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.find",
+          "Primitive.find",
+          "Vector.find"
+        ],
+        "ocaml": [
+          "List.find_opt"
+        ],
+        "haskell": [
+          "find"
+        ],
+        "rust": [
+          "Iterator::find"
+        ],
+        "js": [
+          "Array.prototype.find"
+        ],
+        "gleam": [
+          "list.find"
+        ],
+        "grain": [
+          "List.find"
+        ],
+        "fsharp": [
+          "List.tryFind"
+        ],
+        "cpp": [
+          "std::find_if"
+        ]
+      }
+    },
+    "List.last": {
+      "conceptId": "seq.last",
+      "summary": "Return the last element of a sequence",
+      "aliases": [
+        "tryLast"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.last"
+        ],
+        "haskell": [
+          "last"
+        ],
+        "rust": [
+          "Iterator::last"
+        ],
+        "gleam": [
+          "list.last"
+        ],
+        "grain": [
+          "List.last"
+        ],
+        "fsharp": [
+          "List.tryLast"
+        ],
+        "clojure": [
+          "last"
+        ]
+      }
+    },
+    "List.@": {
+      "conceptId": "seq.append",
+      "summary": "Concatenate two sequences",
+      "aliases": [
+        "++",
+        "append",
+        "append!",
+        "appendedAll",
+        "chain",
+        "concat",
+        "vcat"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.append"
+        ],
+        "ocaml": [
+          "List.append"
+        ],
+        "haskell": [
+          "++"
+        ],
+        "rust": [
+          "Iterator::chain",
+          "append"
+        ],
+        "js": [
+          "Array.prototype.concat"
+        ],
+        "python": [
+          "itertools.chain",
+          "append"
+        ],
+        "gleam": [
+          "list.append"
+        ],
+        "grain": [
+          "List.append"
+        ],
+        "fsharp": [
+          "List.append"
+        ],
+        "cpp": [
+          "concat"
+        ],
+        "clojure": [
+          "concat"
+        ],
+        "elixir": [
+          "concat"
+        ],
+        "julia": [
+          "vcat",
+          "append!"
+        ],
+        "racket": [
+          "append"
+        ],
+        "scala": [
+          "appendedAll"
+        ]
+      }
+    },
+    "List.revAppend": {
+      "conceptId": "seq.rev_append",
+      "summary": "Reverse the first sequence and prepend it to the second",
+      "aliases": [
+        "rev_append",
+        "reverseAppend"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.reverseAppend"
+        ],
+        "ocaml": [
+          "List.rev_append"
+        ],
+        "grain": [
+          "List.reverseAppend"
+        ]
+      }
+    },
+    "List.tabulate": {
+      "conceptId": "seq.tabulate",
+      "summary": "Build a sequence of length n by applying f to each index 0..n-1",
+      "aliases": [
+        "from",
+        "init",
+        "tabulate32"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.tabulate",
+          "List.tabulate32",
+          "Vector.tabulate"
+        ],
+        "ocaml": [
+          "List.init"
+        ],
+        "grain": [
+          "List.init"
+        ],
+        "fsharp": [
+          "List.init"
+        ],
+        "scala": [
+          "List.tabulate"
+        ],
+        "js": [
+          "Array.from"
+        ]
+      }
+    },
+    "Vector.tabulate": {
+      "conceptId": "seq.tabulate",
+      "summary": "Build a sequence of length n by applying f to each index 0..n-1",
+      "aliases": [
+        "from",
+        "init",
+        "tabulate32"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.tabulate",
+          "List.tabulate32",
+          "Vector.tabulate"
+        ],
+        "ocaml": [
+          "List.init"
+        ],
+        "grain": [
+          "List.init"
+        ],
+        "fsharp": [
+          "List.init"
+        ],
+        "scala": [
+          "List.tabulate"
+        ],
+        "js": [
+          "Array.from"
+        ]
+      }
+    },
+    "ListPair.zip": {
+      "conceptId": "seq.zip",
+      "summary": "Pair corresponding elements from two sequences into a sequence of tuples",
+      "aliases": [
+        "combine"
+      ],
+      "equivalents": {
+        "workman": [
+          "ListPair.zip"
+        ],
+        "ocaml": [
+          "List.combine"
+        ],
+        "haskell": [
+          "zip"
+        ],
+        "rust": [
+          "Iterator::zip"
+        ],
+        "python": [
+          "zip"
+        ],
+        "gleam": [
+          "list.zip"
+        ],
+        "grain": [
+          "List.zip"
+        ],
+        "fsharp": [
+          "List.zip"
+        ],
+        "cpp": [
+          "std::views::zip"
+        ],
+        "js": [
+          "zip"
+        ]
+      }
+    },
+    "ListPair.unzip": {
+      "conceptId": "seq.unzip",
+      "summary": "Split a sequence of pairs into a pair of sequences",
+      "aliases": [
+        "split"
+      ],
+      "equivalents": {
+        "workman": [
+          "ListPair.unzip"
+        ],
+        "ocaml": [
+          "List.split"
+        ],
+        "haskell": [
+          "unzip"
+        ],
+        "rust": [
+          "Iterator::unzip"
+        ],
+        "gleam": [
+          "list.unzip"
+        ],
+        "grain": [
+          "List.unzip"
+        ],
+        "fsharp": [
+          "List.unzip"
+        ]
+      }
+    },
+    "List.getItem": {
+      "conceptId": "seq.get_item",
+      "summary": "Deconstruct a sequence into its first element and remaining tail",
+      "aliases": [
+        "pop",
+        "split_first",
+        "uncons"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.getItem",
+          "VectorSlice.getItem"
+        ],
+        "haskell": [
+          "uncons"
+        ],
+        "rust": [
+          "slice::split_first"
+        ],
+        "gleam": [
+          "list.pop"
+        ]
+      }
+    },
+    "VectorSlice.getItem": {
+      "conceptId": "seq.get_item",
+      "summary": "Deconstruct a sequence into its first element and remaining tail",
+      "aliases": [
+        "pop",
+        "split_first",
+        "uncons"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.getItem",
+          "VectorSlice.getItem"
+        ],
+        "haskell": [
+          "uncons"
+        ],
+        "rust": [
+          "slice::split_first"
+        ],
+        "gleam": [
+          "list.pop"
+        ]
+      }
+    },
     "String.concatWith": {
       "conceptId": "str.join",
       "summary": "Join a list of strings with a separator",
@@ -1716,6 +3613,305 @@
         ],
         "grain": [
           "String.length"
+        ]
+      }
+    },
+    "StringCvt.padLeft": {
+      "conceptId": "str.pad_left",
+      "summary": "Pad a string on the left to a target width",
+      "aliases": [
+        "pad_start",
+        "padLeft32",
+        "padStart",
+        "rjust"
+      ],
+      "equivalents": {
+        "workman": [
+          "StringCvt.padLeft",
+          "StringCvt.padLeft32"
+        ],
+        "js": [
+          "String.prototype.padStart"
+        ],
+        "python": [
+          "str.rjust"
+        ],
+        "gleam": [
+          "string.pad_start"
+        ]
+      }
+    },
+    "StringCvt.padRight": {
+      "conceptId": "str.pad_right",
+      "summary": "Pad a string on the right to a target width",
+      "aliases": [
+        "ljust",
+        "pad_end",
+        "padEnd",
+        "padRight32"
+      ],
+      "equivalents": {
+        "workman": [
+          "StringCvt.padRight",
+          "StringCvt.padRight32"
+        ],
+        "js": [
+          "String.prototype.padEnd"
+        ],
+        "python": [
+          "str.ljust"
+        ],
+        "gleam": [
+          "string.pad_end"
+        ]
+      }
+    },
+    "String.substring": {
+      "conceptId": "str.substring",
+      "summary": "Extract a slice of a string by start index and length",
+      "aliases": [
+        "slice",
+        "sub",
+        "substring32"
+      ],
+      "equivalents": {
+        "workman": [
+          "String.substring",
+          "String.substring32",
+          "Text.substring"
+        ],
+        "ocaml": [
+          "String.sub"
+        ],
+        "js": [
+          "String.prototype.slice"
+        ],
+        "gleam": [
+          "string.slice"
+        ],
+        "grain": [
+          "String.slice"
+        ]
+      }
+    },
+    "String.concat": {
+      "conceptId": "str.concat",
+      "summary": "Concatenate a list of strings with no separator",
+      "aliases": [],
+      "equivalents": {
+        "workman": [
+          "String.concat"
+        ],
+        "ocaml": [
+          "String.concat"
+        ],
+        "haskell": [
+          "concat"
+        ],
+        "gleam": [
+          "string.concat"
+        ],
+        "grain": [
+          "String.concat"
+        ],
+        "fsharp": [
+          "String.concat"
+        ]
+      }
+    },
+    "String.str": {
+      "conceptId": "str.from_char",
+      "summary": "Create a single-character string from a character",
+      "aliases": [
+        "fromChar",
+        "make",
+        "to_string",
+        "toString"
+      ],
+      "equivalents": {
+        "workman": [
+          "String.str",
+          "String.fromChar",
+          "Text.str"
+        ],
+        "ocaml": [
+          "String.make"
+        ],
+        "rust": [
+          "char::to_string"
+        ],
+        "grain": [
+          "Char.toString"
+        ]
+      }
+    },
+    "String.explode": {
+      "conceptId": "str.explode",
+      "summary": "Convert a string into a list of its characters",
+      "aliases": [
+        "chars",
+        "to_graphemes",
+        "toList"
+      ],
+      "equivalents": {
+        "workman": [
+          "Text.explode",
+          "String.toList"
+        ],
+        "rust": [
+          "str::chars"
+        ],
+        "gleam": [
+          "string.to_graphemes"
+        ],
+        "grain": [
+          "String.explode"
+        ]
+      }
+    },
+    "String.implode": {
+      "conceptId": "str.implode",
+      "summary": "Convert a list of characters into a string",
+      "aliases": [],
+      "equivalents": {
+        "workman": [
+          "Text.implode"
+        ],
+        "grain": [
+          "String.implode"
+        ]
+      }
+    },
+    "String.map": {
+      "conceptId": "str.map",
+      "summary": "Transform every character of a string with a function",
+      "aliases": [],
+      "equivalents": {
+        "workman": [
+          "String.map",
+          "Text.map"
+        ],
+        "ocaml": [
+          "String.map"
+        ],
+        "fsharp": [
+          "String.map"
+        ]
+      }
+    },
+    "String.fields": {
+      "conceptId": "str.fields",
+      "summary": "Split a string on delimiter characters, preserving empty fields",
+      "aliases": [
+        "split"
+      ],
+      "equivalents": {
+        "workman": [
+          "String.fields",
+          "Text.fields"
+        ],
+        "rust": [
+          "str::split"
+        ]
+      }
+    },
+    "String.tokens": {
+      "conceptId": "str.tokens",
+      "summary": "Split a string on delimiter characters, omitting empty tokens",
+      "aliases": [
+        "split_whitespace",
+        "words"
+      ],
+      "equivalents": {
+        "workman": [
+          "String.tokens",
+          "Text.tokens"
+        ],
+        "haskell": [
+          "words"
+        ],
+        "rust": [
+          "str::split_whitespace"
+        ]
+      }
+    },
+    "String.compare": {
+      "conceptId": "str.compare",
+      "summary": "Compare two strings lexicographically",
+      "aliases": [
+        "localeCompare"
+      ],
+      "equivalents": {
+        "workman": [
+          "String.compare",
+          "Text.compare"
+        ],
+        "ocaml": [
+          "String.compare"
+        ],
+        "gleam": [
+          "string.compare"
+        ],
+        "js": [
+          "String.prototype.localeCompare"
+        ]
+      }
+    },
+    "Byte.stringToBytes": {
+      "conceptId": "str.to_bytes",
+      "summary": "Encode a string to a UTF-8 byte sequence",
+      "aliases": [
+        "as_bytes",
+        "encode",
+        "fromString",
+        "of_string",
+        "toUtf8"
+      ],
+      "equivalents": {
+        "workman": [
+          "Byte.stringToBytes",
+          "Text.toUtf8"
+        ],
+        "rust": [
+          "str::as_bytes"
+        ],
+        "python": [
+          "str.encode"
+        ],
+        "ocaml": [
+          "Bytes.of_string"
+        ],
+        "grain": [
+          "Bytes.fromString"
+        ]
+      }
+    },
+    "Byte.bytesToString": {
+      "conceptId": "str.from_bytes",
+      "summary": "Decode a UTF-8 byte sequence into a string",
+      "aliases": [
+        "decode",
+        "from_utf8",
+        "fromUtf8",
+        "to_string",
+        "toString"
+      ],
+      "equivalents": {
+        "workman": [
+          "Byte.bytesToString",
+          "Text.fromUtf8"
+        ],
+        "rust": [
+          "std::str::from_utf8"
+        ],
+        "python": [
+          "bytes.decode"
+        ],
+        "ocaml": [
+          "Bytes.to_string"
+        ],
+        "grain": [
+          "Bytes.toString"
         ]
       }
     }

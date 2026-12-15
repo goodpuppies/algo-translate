@@ -1,0 +1,497 @@
+{
+  "target": "java",
+  "generatedAt": "2026-12-15T10:47:24.924Z",
+  "conceptCount": 9,
+  "bySymbol": {
+    "min": {
+      "conceptId": "int.min",
+      "summary": "Return the smaller of two numbers",
+      "aliases": [
+        "max",
+        "min_by",
+        "min_element",
+        "minBy",
+        "minimum",
+        "minimumBy"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.min",
+          "Int64.min",
+          "Real64.min"
+        ],
+        "sml": [
+          "Int.min",
+          "Real.min"
+        ],
+        "ocaml": [
+          "Int.min"
+        ],
+        "haskell": [
+          "min",
+          "minimum"
+        ],
+        "js": [
+          "Math.min"
+        ],
+        "python": [
+          "min"
+        ],
+        "gleam": [
+          "int.min"
+        ],
+        "csharp": [
+          "Min"
+        ],
+        "cpp": [
+          "min_element"
+        ],
+        "common_lisp": [
+          "min"
+        ],
+        "elixir": [
+          "min"
+        ],
+        "julia": [
+          "minimum"
+        ],
+        "kotlin": [
+          "min"
+        ],
+        "ruby": [
+          "min"
+        ],
+        "rust": [
+          "min"
+        ],
+        "scala": [
+          "min"
+        ]
+      }
+    },
+    "max": {
+      "conceptId": "int.max",
+      "summary": "Return the larger of two numbers",
+      "aliases": [
+        "max_by",
+        "max_element",
+        "maxBy",
+        "maximum",
+        "maximumBy"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.max",
+          "Int64.max",
+          "Real64.max"
+        ],
+        "sml": [
+          "Int.max",
+          "Real.max"
+        ],
+        "ocaml": [
+          "Int.max"
+        ],
+        "haskell": [
+          "max",
+          "maximum"
+        ],
+        "js": [
+          "Math.max"
+        ],
+        "python": [
+          "max"
+        ],
+        "gleam": [
+          "int.max"
+        ],
+        "csharp": [
+          "Max"
+        ],
+        "cpp": [
+          "max_element"
+        ],
+        "common_lisp": [
+          "max"
+        ],
+        "elixir": [
+          "max"
+        ],
+        "julia": [
+          "maximum"
+        ],
+        "kotlin": [
+          "max"
+        ],
+        "ruby": [
+          "max"
+        ],
+        "rust": [
+          "max"
+        ],
+        "scala": [
+          "max"
+        ]
+      }
+    },
+    "map": {
+      "conceptId": "seq.map",
+      "summary": "Transform every element of a sequence with a function",
+      "aliases": [
+        "transform"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.map",
+          "Vector.map"
+        ],
+        "sml": [
+          "List.map",
+          "Vector.map"
+        ],
+        "ocaml": [
+          "List.map"
+        ],
+        "haskell": [
+          "map"
+        ],
+        "rust": [
+          "Iterator::map"
+        ],
+        "js": [
+          "Array.prototype.map"
+        ],
+        "python": [
+          "map"
+        ],
+        "gleam": [
+          "list.map"
+        ],
+        "grain": [
+          "List.map"
+        ],
+        "fsharp": [
+          "List.map"
+        ],
+        "cpp": [
+          "std::transform"
+        ],
+        "clojure": [
+          "map"
+        ],
+        "common_lisp": [
+          "map"
+        ],
+        "d": [
+          "map"
+        ],
+        "elixir": [
+          "map"
+        ],
+        "julia": [
+          "map"
+        ],
+        "kotlin": [
+          "map"
+        ],
+        "racket": [
+          "map"
+        ],
+        "ruby": [
+          "map"
+        ],
+        "scala": [
+          "map"
+        ]
+      }
+    },
+    "filter": {
+      "conceptId": "seq.filter",
+      "summary": "Keep only elements satisfying a predicate",
+      "aliases": [
+        "copy_if",
+        "Where"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.filter"
+        ],
+        "sml": [
+          "List.filter"
+        ],
+        "ocaml": [
+          "List.filter"
+        ],
+        "haskell": [
+          "filter"
+        ],
+        "rust": [
+          "Iterator::filter"
+        ],
+        "js": [
+          "Array.prototype.filter"
+        ],
+        "python": [
+          "filter"
+        ],
+        "gleam": [
+          "list.filter"
+        ],
+        "grain": [
+          "List.filter"
+        ],
+        "fsharp": [
+          "List.filter"
+        ],
+        "cpp": [
+          "std::copy_if",
+          "filter"
+        ],
+        "csharp": [
+          "Where"
+        ],
+        "clojure": [
+          "filter"
+        ],
+        "d": [
+          "filter"
+        ],
+        "elixir": [
+          "filter"
+        ],
+        "julia": [
+          "filter"
+        ],
+        "kotlin": [
+          "filter"
+        ],
+        "racket": [
+          "filter"
+        ],
+        "ruby": [
+          "filter"
+        ],
+        "scala": [
+          "filter"
+        ]
+      }
+    },
+    "reduce": {
+      "conceptId": "seq.fold_left",
+      "summary": "Reduce a sequence from left to right with an accumulator",
+      "aliases": [
+        "accumulate",
+        "Aggregate",
+        "fold",
+        "fold_left",
+        "fold_left_first",
+        "fold_right",
+        "fold_right_last",
+        "foldl",
+        "foldl'",
+        "foldLeft",
+        "inject"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.foldLeft",
+          "Vector.foldLeft"
+        ],
+        "sml": [
+          "List.foldl",
+          "Vector.foldl"
+        ],
+        "ocaml": [
+          "List.fold_left"
+        ],
+        "haskell": [
+          "foldl",
+          "foldl'"
+        ],
+        "rust": [
+          "Iterator::fold"
+        ],
+        "js": [
+          "Array.prototype.reduce"
+        ],
+        "python": [
+          "functools.reduce"
+        ],
+        "gleam": [
+          "list.fold"
+        ],
+        "grain": [
+          "List.reduce"
+        ],
+        "fsharp": [
+          "List.fold"
+        ],
+        "csharp": [
+          "Aggregate"
+        ],
+        "cpp": [
+          "accumulate",
+          "fold_left",
+          "fold_left_first",
+          "fold_right",
+          "fold_right_last",
+          "reduce"
+        ],
+        "clojure": [
+          "reduce"
+        ],
+        "common_lisp": [
+          "reduce"
+        ],
+        "d": [
+          "reduce",
+          "fold"
+        ],
+        "elixir": [
+          "reduce"
+        ],
+        "julia": [
+          "reduce"
+        ],
+        "kotlin": [
+          "reduce",
+          "fold"
+        ],
+        "racket": [
+          "foldl"
+        ],
+        "ruby": [
+          "reduce",
+          "inject"
+        ],
+        "scala": [
+          "fold",
+          "reduce"
+        ]
+      }
+    },
+    "allMatch": {
+      "conceptId": "seq.all",
+      "summary": "Return true if every element satisfies a predicate",
+      "aliases": [
+        "all",
+        "All",
+        "all_of",
+        "all?",
+        "any",
+        "every",
+        "every?",
+        "foldl",
+        "for_all",
+        "forall",
+        "map",
+        "max",
+        "min"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.all",
+          "Vector.all"
+        ],
+        "sml": [
+          "List.all",
+          "Vector.all"
+        ],
+        "ocaml": [
+          "List.for_all"
+        ],
+        "haskell": [
+          "all"
+        ],
+        "rust": [
+          "Iterator::all"
+        ],
+        "js": [
+          "Array.prototype.every",
+          "all"
+        ],
+        "python": [
+          "all"
+        ],
+        "gleam": [
+          "list.all"
+        ],
+        "grain": [
+          "List.every"
+        ],
+        "erlang": [
+          "foldl",
+          "map",
+          "any",
+          "all",
+          "max",
+          "min"
+        ],
+        "csharp": [
+          "All"
+        ],
+        "cpp": [
+          "all_of"
+        ],
+        "clojure": [
+          "every?"
+        ],
+        "common_lisp": [
+          "every"
+        ],
+        "d": [
+          "all"
+        ],
+        "elixir": [
+          "all?"
+        ],
+        "julia": [
+          "all"
+        ],
+        "kotlin": [
+          "all"
+        ],
+        "ruby": [
+          "all"
+        ],
+        "scala": [
+          "forall"
+        ]
+      }
+    },
+    "rotate": {
+      "conceptId": "seq.rotate",
+      "summary": "Cyclically rotate elements of a sequence left or right",
+      "aliases": [
+        "Array#rotate",
+        "bringToFront",
+        "circshift",
+        "rotate_left"
+      ],
+      "equivalents": {
+        "rust": [
+          "slice::rotate_left"
+        ],
+        "python": [
+          "collections.deque.rotate"
+        ],
+        "cpp": [
+          "std::rotate"
+        ],
+        "grain": [
+          "List.rotate"
+        ],
+        "ruby": [
+          "Array#rotate",
+          "rotate"
+        ],
+        "d": [
+          "bringToFront"
+        ],
+        "julia": [
+          "circshift"
+        ]
+      }
+    }
+  }
+}

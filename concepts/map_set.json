@@ -127,6 +127,332 @@
         "python": [{ "symbol": "set.intersection", "lib": "builtins" }],
         "gleam": [{ "symbol": "set.intersection" }]
       }
+    },
+    {
+      "id": "map.empty",
+      "summary": "Create an empty map",
+      "category": "map_set",
+      "signature": "Map<K, V>",
+      "langs": {
+        "workman": [{ "symbol": "Map.empty" }],
+        "ocaml": [{ "symbol": "Map.S.empty" }],
+        "haskell": [{ "symbol": "empty", "lib": "Data.Map" }],
+        "rust": [{ "symbol": "HashMap::new" }, { "symbol": "BTreeMap::new" }],
+        "gleam": [{ "symbol": "dict.new" }],
+        "grain": [{ "symbol": "Map.make" }],
+        "fsharp": [{ "symbol": "Map.empty" }]
+      }
+    },
+    {
+      "id": "map.get",
+      "summary": "Look up the value associated with a key in a map",
+      "category": "map_set",
+      "signature": "(Map<K, V>, K) -> Option<V>",
+      "langs": {
+        "workman": [{ "symbol": "Map.get" }],
+        "ocaml": [{ "symbol": "Map.S.find_opt" }],
+        "haskell": [{ "symbol": "lookup", "lib": "Data.Map" }],
+        "rust": [{ "symbol": "HashMap::get" }, { "symbol": "BTreeMap::get" }],
+        "js": [{ "symbol": "Map.prototype.get" }],
+        "python": [{ "symbol": "dict.get", "lib": "builtins" }],
+        "gleam": [{ "symbol": "dict.get" }],
+        "grain": [{ "symbol": "Map.get" }],
+        "fsharp": [{ "symbol": "Map.tryFind" }]
+      }
+    },
+    {
+      "id": "map.is_empty",
+      "summary": "Check whether a map contains no entries",
+      "category": "map_set",
+      "signature": "Map<K, V> -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Map.isEmpty" }],
+        "ocaml": [{ "symbol": "Map.S.is_empty" }],
+        "haskell": [{ "symbol": "null", "lib": "Data.Map" }],
+        "rust": [{ "symbol": "HashMap::is_empty" }],
+        "gleam": [{ "symbol": "dict.is_empty" }],
+        "grain": [{ "symbol": "Map.isEmpty" }],
+        "fsharp": [{ "symbol": "Map.isEmpty" }]
+      }
+    },
+    {
+      "id": "map.size",
+      "summary": "Return the number of key-value entries in a map",
+      "category": "map_set",
+      "signature": "Map<K, V> -> Int",
+      "langs": {
+        "workman": [{ "symbol": "Map.size" }],
+        "ocaml": [{ "symbol": "Map.S.cardinal" }],
+        "haskell": [{ "symbol": "size", "lib": "Data.Map" }],
+        "rust": [{ "symbol": "HashMap::len" }],
+        "gleam": [{ "symbol": "dict.size" }],
+        "grain": [{ "symbol": "Map.size" }],
+        "fsharp": [{ "symbol": "Map.count" }]
+      }
+    },
+    {
+      "id": "map.keys",
+      "summary": "Return all keys in a map",
+      "category": "map_set",
+      "signature": "Map<K, V> -> Seq<K>",
+      "langs": {
+        "workman": [{ "symbol": "Map.keys" }],
+        "haskell": [{ "symbol": "keys", "lib": "Data.Map" }],
+        "rust": [{ "symbol": "HashMap::keys" }],
+        "js": [{ "symbol": "Map.prototype.keys" }],
+        "python": [{ "symbol": "dict.keys", "lib": "builtins" }],
+        "gleam": [{ "symbol": "dict.keys" }],
+        "grain": [{ "symbol": "Map.keys" }],
+        "fsharp": [{ "symbol": "Map.keys" }]
+      }
+    },
+    {
+      "id": "map.values",
+      "summary": "Return all values in a map",
+      "category": "map_set",
+      "signature": "Map<K, V> -> Seq<V>",
+      "langs": {
+        "workman": [{ "symbol": "Map.values" }],
+        "haskell": [{ "symbol": "elems", "lib": "Data.Map" }],
+        "rust": [{ "symbol": "HashMap::values" }],
+        "js": [{ "symbol": "Map.prototype.values" }],
+        "python": [{ "symbol": "dict.values", "lib": "builtins" }],
+        "gleam": [{ "symbol": "dict.values" }],
+        "grain": [{ "symbol": "Map.values" }],
+        "fsharp": [{ "symbol": "Map.values" }]
+      }
+    },
+    {
+      "id": "map.map",
+      "summary": "Transform every value in a map while keeping keys unchanged",
+      "category": "map_set",
+      "signature": "(Map<K, V>, V -> W) -> Map<K, W>",
+      "langs": {
+        "workman": [{ "symbol": "Map.map" }, { "symbol": "Map.mapWithKey" }],
+        "ocaml": [{ "symbol": "Map.S.map" }, { "symbol": "Map.S.mapi" }],
+        "haskell": [{ "symbol": "map", "lib": "Data.Map" }],
+        "gleam": [{ "symbol": "dict.map_values" }],
+        "fsharp": [{ "symbol": "Map.map" }]
+      }
+    },
+    {
+      "id": "map.filter",
+      "summary": "Keep only map entries satisfying a predicate",
+      "category": "map_set",
+      "signature": "(Map<K, V>, (K, V) -> Bool) -> Map<K, V>",
+      "langs": {
+        "workman": [{ "symbol": "Map.filter" }],
+        "ocaml": [{ "symbol": "Map.S.filter" }],
+        "haskell": [{ "symbol": "filterWithKey", "lib": "Data.Map" }],
+        "rust": [{ "symbol": "HashMap::retain" }],
+        "gleam": [{ "symbol": "dict.filter" }],
+        "grain": [{ "symbol": "Map.filter" }],
+        "fsharp": [{ "symbol": "Map.filter" }]
+      }
+    },
+    {
+      "id": "map.fold_left",
+      "summary": "Fold over all key-value entries of a map",
+      "category": "map_set",
+      "signature": "(Map<K, V>, Acc, (K, V, Acc) -> Acc) -> Acc",
+      "langs": {
+        "workman": [{ "symbol": "Map.foldLeft" }],
+        "ocaml": [{ "symbol": "Map.S.fold" }],
+        "haskell": [{ "symbol": "foldlWithKey", "lib": "Data.Map" }],
+        "gleam": [{ "symbol": "dict.fold" }],
+        "grain": [{ "symbol": "Map.reduce" }],
+        "fsharp": [{ "symbol": "Map.fold" }]
+      }
+    },
+    {
+      "id": "map.from_list",
+      "summary": "Construct a map from a sequence of (key, value) pairs",
+      "category": "map_set",
+      "signature": "Seq<(K, V)> -> Map<K, V>",
+      "langs": {
+        "workman": [{ "symbol": "Map.fromList" }],
+        "ocaml": [{ "symbol": "Map.S.of_list" }],
+        "haskell": [{ "symbol": "fromList", "lib": "Data.Map" }],
+        "gleam": [{ "symbol": "dict.from_list" }],
+        "grain": [{ "symbol": "Map.fromList" }],
+        "fsharp": [{ "symbol": "Map.ofList" }]
+      }
+    },
+    {
+      "id": "map.to_list",
+      "summary": "Convert a map into a sequence of (key, value) pairs",
+      "category": "map_set",
+      "signature": "Map<K, V> -> Seq<(K, V)>",
+      "langs": {
+        "workman": [{ "symbol": "Map.toList" }],
+        "ocaml": [{ "symbol": "Map.S.bindings" }],
+        "haskell": [{ "symbol": "toList", "lib": "Data.Map" }],
+        "js": [{ "symbol": "Map.prototype.entries" }],
+        "python": [{ "symbol": "dict.items", "lib": "builtins" }],
+        "gleam": [{ "symbol": "dict.to_list" }],
+        "grain": [{ "symbol": "Map.toList" }],
+        "fsharp": [{ "symbol": "Map.toList" }]
+      }
+    },
+    {
+      "id": "map.min_entry",
+      "summary": "Return the entry with the smallest key in an ordered map",
+      "category": "map_set",
+      "signature": "Map<K, V> -> Option<(K, V)>",
+      "langs": {
+        "workman": [{ "symbol": "Map.minEntry" }],
+        "ocaml": [{ "symbol": "Map.S.min_binding_opt" }],
+        "haskell": [{ "symbol": "lookupMin", "lib": "Data.Map" }],
+        "rust": [{ "symbol": "BTreeMap::first_key_value" }]
+      }
+    },
+    {
+      "id": "map.max_entry",
+      "summary": "Return the entry with the largest key in an ordered map",
+      "category": "map_set",
+      "signature": "Map<K, V> -> Option<(K, V)>",
+      "langs": {
+        "workman": [{ "symbol": "Map.maxEntry" }],
+        "ocaml": [{ "symbol": "Map.S.max_binding_opt" }],
+        "haskell": [{ "symbol": "lookupMax", "lib": "Data.Map" }],
+        "rust": [{ "symbol": "BTreeMap::last_key_value" }]
+      }
+    },
+    {
+      "id": "set.empty",
+      "summary": "Create an empty set",
+      "category": "map_set",
+      "signature": "Set<A>",
+      "langs": {
+        "workman": [{ "symbol": "Set.empty" }],
+        "ocaml": [{ "symbol": "Set.S.empty" }],
+        "haskell": [{ "symbol": "empty", "lib": "Data.Set" }],
+        "rust": [{ "symbol": "HashSet::new" }, { "symbol": "BTreeSet::new" }],
+        "gleam": [{ "symbol": "set.new" }],
+        "grain": [{ "symbol": "Set.make" }],
+        "fsharp": [{ "symbol": "Set.empty" }]
+      }
+    },
+    {
+      "id": "set.remove",
+      "summary": "Remove an element from a set",
+      "category": "map_set",
+      "signature": "(Set<A>, A) -> Set<A>",
+      "langs": {
+        "workman": [{ "symbol": "Set.remove" }],
+        "ocaml": [{ "symbol": "Set.S.remove" }],
+        "haskell": [{ "symbol": "delete", "lib": "Data.Set" }],
+        "rust": [{ "symbol": "HashSet::remove" }, { "symbol": "BTreeSet::remove" }],
+        "js": [{ "symbol": "Set.prototype.delete" }],
+        "python": [{ "symbol": "set.discard", "lib": "builtins" }],
+        "gleam": [{ "symbol": "set.delete" }],
+        "grain": [{ "symbol": "Set.remove" }],
+        "fsharp": [{ "symbol": "Set.remove" }]
+      }
+    },
+    {
+      "id": "set.union",
+      "summary": "Return the union of two sets",
+      "category": "map_set",
+      "signature": "(Set<A>, Set<A>) -> Set<A>",
+      "langs": {
+        "workman": [{ "symbol": "Set.union" }],
+        "ocaml": [{ "symbol": "Set.S.union" }],
+        "haskell": [{ "symbol": "union", "lib": "Data.Set" }],
+        "rust": [{ "symbol": "BTreeSet::union" }],
+        "python": [{ "symbol": "set.union", "lib": "builtins" }],
+        "gleam": [{ "symbol": "set.union" }],
+        "grain": [{ "symbol": "Set.union" }],
+        "fsharp": [{ "symbol": "Set.union" }]
+      }
+    },
+    {
+      "id": "set.is_empty",
+      "summary": "Check whether a set contains no elements",
+      "category": "map_set",
+      "signature": "Set<A> -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Set.isEmpty" }],
+        "ocaml": [{ "symbol": "Set.S.is_empty" }],
+        "haskell": [{ "symbol": "null", "lib": "Data.Set" }],
+        "rust": [{ "symbol": "HashSet::is_empty" }],
+        "gleam": [{ "symbol": "set.is_empty" }],
+        "grain": [{ "symbol": "Set.isEmpty" }],
+        "fsharp": [{ "symbol": "Set.isEmpty" }]
+      }
+    },
+    {
+      "id": "set.size",
+      "summary": "Return the number of elements in a set",
+      "category": "map_set",
+      "signature": "Set<A> -> Int",
+      "langs": {
+        "workman": [{ "symbol": "Set.size" }],
+        "ocaml": [{ "symbol": "Set.S.cardinal" }],
+        "haskell": [{ "symbol": "size", "lib": "Data.Set" }],
+        "rust": [{ "symbol": "HashSet::len" }],
+        "gleam": [{ "symbol": "set.size" }],
+        "grain": [{ "symbol": "Set.size" }],
+        "fsharp": [{ "symbol": "Set.count" }]
+      }
+    },
+    {
+      "id": "set.is_subset",
+      "summary": "Check whether every element of the first set is also in the second set",
+      "category": "map_set",
+      "signature": "(Set<A>, Set<A>) -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Set.isSubset" }],
+        "ocaml": [{ "symbol": "Set.S.subset" }],
+        "haskell": [{ "symbol": "isSubsetOf", "lib": "Data.Set" }],
+        "rust": [{ "symbol": "BTreeSet::is_subset" }],
+        "python": [{ "symbol": "set.issubset", "lib": "builtins" }],
+        "gleam": [{ "symbol": "set.is_subset" }],
+        "fsharp": [{ "symbol": "Set.isSubset" }]
+      }
+    },
+    {
+      "id": "set.filter",
+      "summary": "Keep only set elements satisfying a predicate",
+      "category": "map_set",
+      "signature": "(Set<A>, A -> Bool) -> Set<A>",
+      "langs": {
+        "workman": [{ "symbol": "Set.filter" }],
+        "ocaml": [{ "symbol": "Set.S.filter" }],
+        "haskell": [{ "symbol": "filter", "lib": "Data.Set" }],
+        "rust": [{ "symbol": "HashSet::retain" }],
+        "gleam": [{ "symbol": "set.filter" }],
+        "grain": [{ "symbol": "Set.filter" }],
+        "fsharp": [{ "symbol": "Set.filter" }]
+      }
+    },
+    {
+      "id": "set.from_list",
+      "summary": "Construct a set from a sequence of elements",
+      "category": "map_set",
+      "signature": "Seq<A> -> Set<A>",
+      "langs": {
+        "workman": [{ "symbol": "Set.fromList" }],
+        "ocaml": [{ "symbol": "Set.S.of_list" }],
+        "haskell": [{ "symbol": "fromList", "lib": "Data.Set" }],
+        "gleam": [{ "symbol": "set.from_list" }],
+        "grain": [{ "symbol": "Set.fromList" }],
+        "fsharp": [{ "symbol": "Set.ofList" }]
+      }
+    },
+    {
+      "id": "set.to_list",
+      "summary": "Convert a set into a sequence of its elements",
+      "category": "map_set",
+      "signature": "Set<A> -> Seq<A>",
+      "langs": {
+        "workman": [{ "symbol": "Set.toList" }],
+        "ocaml": [{ "symbol": "Set.S.elements" }],
+        "haskell": [{ "symbol": "toList", "lib": "Data.Set" }],
+        "gleam": [{ "symbol": "set.to_list" }],
+        "grain": [{ "symbol": "Set.toList" }],
+        "fsharp": [{ "symbol": "Set.toList" }]
+      }
     }
   ]
 }

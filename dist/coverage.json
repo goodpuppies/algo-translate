@@ -1,0 +1,5230 @@
+{
+  "generatedAt": "2026-12-15T10:47:24.924Z",
+  "inventoryGeneratedAt": "2026-12-15T10:44:59.820Z",
+  "totalConcepts": 213,
+  "conceptCountsByLang": {
+    "workman": 197,
+    "sml": 101,
+    "ocaml": 135,
+    "haskell": 150,
+    "python": 103,
+    "js": 90,
+    "grain": 115,
+    "rust": 160,
+    "fsharp": 71,
+    "gleam": 143,
+    "scala": 35,
+    "clojure": 26,
+    "ramda": 3,
+    "cpp": 36,
+    "elixir": 24,
+    "ruby": 19,
+    "csharp": 11,
+    "common_lisp": 8,
+    "java": 9,
+    "julia": 23,
+    "kotlin": 21,
+    "d": 17,
+    "racket": 14,
+    "swift": 1,
+    "erlang": 2
+  },
+  "languages": [
+    {
+      "lang": "sml",
+      "label": "Standard ML Basis",
+      "source": "smlfamily.github.io/Basis",
+      "totalSymbols": 323,
+      "coveredSymbols": 99,
+      "percent": 30.7,
+      "modules": [
+        {
+          "name": "Array",
+          "scope": "Basis",
+          "docUrl": "https://smlfamily.github.io/Basis/array.html",
+          "total": 17,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Array.all",
+            "Array.appi",
+            "Array.array",
+            "Array.collate",
+            "Array.copyVec",
+            "Array.exists",
+            "Array.findi",
+            "Array.foldli",
+            "Array.foldri",
+            "Array.fromList",
+            "Array.length",
+            "Array.maxLen",
+            "Array.modifyi",
+            "Array.sub",
+            "Array.tabulate",
+            "Array.update",
+            "Array.vector"
+          ]
+        },
+        {
+          "name": "ArraySlice",
+          "scope": "Basis",
+          "docUrl": "https://smlfamily.github.io/Basis/array-slice.html",
+          "total": 19,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "ArraySlice.all",
+            "ArraySlice.appi",
+            "ArraySlice.base",
+            "ArraySlice.collate",
+            "ArraySlice.copyVec",
+            "ArraySlice.exists",
+            "ArraySlice.findi",
+            "ArraySlice.foldli",
+            "ArraySlice.foldri",
+            "ArraySlice.full",
+            "ArraySlice.getItem",
+            "ArraySlice.isEmpty",
+            "ArraySlice.length",
+            "ArraySlice.modifyi",
+            "ArraySlice.slice",
+            "ArraySlice.sub",
+            "ArraySlice.subslice",
+            "ArraySlice.update",
+            "ArraySlice.vector"
+          ]
+        },
+        {
+          "name": "Bool",
+          "scope": "Basis",
+          "docUrl": "https://smlfamily.github.io/Basis/bool.html",
+          "total": 2,
+          "covered": 1,
+          "percent": 50,
+          "coveredItems": [
+            {
+              "symbol": "Bool.not",
+              "concepts": [
+                "bool.not"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Bool.toString"
+          ]
+        },
+        {
+          "name": "Byte",
+          "scope": "Basis",
+          "docUrl": "https://smlfamily.github.io/Basis/byte.html",
+          "total": 6,
+          "covered": 2,
+          "percent": 33.3,
+          "coveredItems": [
+            {
+              "symbol": "Byte.bytesToString",
+              "concepts": [
+                "str.from_bytes"
+              ]
+            },
+            {
+              "symbol": "Byte.stringToBytes",
+              "concepts": [
+                "str.to_bytes"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Byte.byteToChar",
+            "Byte.charToByte",
+            "Byte.unpackString",
+            "Byte.unpackStringVec"
+          ]
+        },
+        {
+          "name": "Char",
+          "scope": "Basis",
+          "docUrl": "https://smlfamily.github.io/Basis/char.html",
+          "total": 29,
+          "covered": 15,
+          "percent": 51.7,
+          "coveredItems": [
+            {
+              "symbol": "Char.chr",
+              "concepts": [
+                "char.from_code"
+              ]
+            },
+            {
+              "symbol": "Char.isAlpha",
+              "concepts": [
+                "char.is_alpha"
+              ]
+            },
+            {
+              "symbol": "Char.isAlphaNum",
+              "concepts": [
+                "char.is_alnum"
+              ]
+            },
+            {
+              "symbol": "Char.isAscii",
+              "concepts": [
+                "char.is_ascii"
+              ]
+            },
+            {
+              "symbol": "Char.isCntrl",
+              "concepts": [
+                "char.is_cntrl"
+              ]
+            },
+            {
+              "symbol": "Char.isDigit",
+              "concepts": [
+                "char.is_digit"
+              ]
+            },
+            {
+              "symbol": "Char.isHexDigit",
+              "concepts": [
+                "char.is_hex_digit"
+              ]
+            },
+            {
+              "symbol": "Char.isLower",
+              "concepts": [
+                "char.is_lower"
+              ]
+            },
+            {
+              "symbol": "Char.isPrint",
+              "concepts": [
+                "char.is_print"
+              ]
+            },
+            {
+              "symbol": "Char.isPunct",
+              "concepts": [
+                "char.is_punct"
+              ]
+            },
+            {
+              "symbol": "Char.isSpace",
+              "concepts": [
+                "char.is_space"
+              ]
+            },
+            {
+              "symbol": "Char.isUpper",
+              "concepts": [
+                "char.is_upper"
+              ]
+            },
+            {
+              "symbol": "Char.ord",
+              "concepts": [
+                "char.to_code"
+              ]
+            },
+            {
+              "symbol": "Char.toLower",
+              "concepts": [
+                "char.to_lower"
+              ]
+            },
+            {
+              "symbol": "Char.toUpper",
+              "concepts": [
+                "char.to_upper"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Char.<=",
+            "Char.>=",
+            "Char.compare",
+            "Char.contains",
+            "Char.fromString",
+            "Char.isGraph",
+            "Char.maxChar",
+            "Char.maxOrd",
+            "Char.minChar",
+            "Char.notContains",
+            "Char.pred",
+            "Char.succ",
+            "Char.toCString",
+            "Char.toString"
+          ]
+        },
+        {
+          "name": "General",
+          "scope": "Basis",
+          "docUrl": "https://smlfamily.github.io/Basis/general.html",
+          "total": 6,
+          "covered": 2,
+          "percent": 33.3,
+          "coveredItems": [
+            {
+              "symbol": "General.before",
+              "concepts": [
+                "fn.before"
+              ]
+            },
+            {
+              "symbol": "General.o",
+              "concepts": [
+                "fn.compose"
+              ]
+            }
+          ],
+          "missingItems": [
+            "General.!",
+            "General.:=",
+            "General.exnMessage",
+            "General.exnName"
+          ]
+        },
+        {
+          "name": "Int",
+          "scope": "Basis",
+          "docUrl": "https://smlfamily.github.io/Basis/integer.html",
+          "total": 22,
+          "covered": 7,
+          "percent": 31.8,
+          "coveredItems": [
+            {
+              "symbol": "Int.abs",
+              "concepts": [
+                "int.abs"
+              ]
+            },
+            {
+              "symbol": "Int.compare",
+              "concepts": [
+                "int.compare"
+              ]
+            },
+            {
+              "symbol": "Int.max",
+              "concepts": [
+                "int.max"
+              ]
+            },
+            {
+              "symbol": "Int.min",
+              "concepts": [
+                "int.min"
+              ]
+            },
+            {
+              "symbol": "Int.rem",
+              "concepts": [
+                "int.rem"
+              ]
+            },
+            {
+              "symbol": "Int.sign",
+              "concepts": [
+                "int.sign"
+              ]
+            },
+            {
+              "symbol": "Int.toString",
+              "concepts": [
+                "int.to_string"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Int.*",
+            "Int.+",
+            "Int.-",
+            "Int.<=",
+            "Int.>=",
+            "Int.div",
+            "Int.fromInt",
+            "Int.fromLarge",
+            "Int.maxInt",
+            "Int.minInt",
+            "Int.mod",
+            "Int.precision",
+            "Int.quot",
+            "Int.sameSign",
+            "Int.~"
+          ]
+        },
+        {
+          "name": "List",
+          "scope": "Basis",
+          "docUrl": "https://smlfamily.github.io/Basis/list.html",
+          "total": 25,
+          "covered": 24,
+          "percent": 96,
+          "coveredItems": [
+            {
+              "symbol": "List.@",
+              "concepts": [
+                "seq.append"
+              ]
+            },
+            {
+              "symbol": "List.all",
+              "concepts": [
+                "seq.all"
+              ]
+            },
+            {
+              "symbol": "List.app",
+              "concepts": [
+                "seq.for_each"
+              ]
+            },
+            {
+              "symbol": "List.concat",
+              "concepts": [
+                "seq.flat_map",
+                "seq.concat"
+              ]
+            },
+            {
+              "symbol": "List.drop",
+              "concepts": [
+                "seq.drop"
+              ]
+            },
+            {
+              "symbol": "List.exists",
+              "concepts": [
+                "seq.exists"
+              ]
+            },
+            {
+              "symbol": "List.filter",
+              "concepts": [
+                "seq.filter"
+              ]
+            },
+            {
+              "symbol": "List.find",
+              "concepts": [
+                "seq.find"
+              ]
+            },
+            {
+              "symbol": "List.foldl",
+              "concepts": [
+                "seq.fold_left"
+              ]
+            },
+            {
+              "symbol": "List.foldr",
+              "concepts": [
+                "seq.fold_right"
+              ]
+            },
+            {
+              "symbol": "List.getItem",
+              "concepts": [
+                "seq.get_item"
+              ]
+            },
+            {
+              "symbol": "List.hd",
+              "concepts": [
+                "seq.head"
+              ]
+            },
+            {
+              "symbol": "List.last",
+              "concepts": [
+                "seq.last"
+              ]
+            },
+            {
+              "symbol": "List.length",
+              "concepts": [
+                "seq.length"
+              ]
+            },
+            {
+              "symbol": "List.map",
+              "concepts": [
+                "seq.map"
+              ]
+            },
+            {
+              "symbol": "List.mapPartial",
+              "concepts": [
+                "seq.filter_map"
+              ]
+            },
+            {
+              "symbol": "List.nth",
+              "concepts": [
+                "seq.at"
+              ]
+            },
+            {
+              "symbol": "List.null",
+              "concepts": [
+                "seq.is_empty"
+              ]
+            },
+            {
+              "symbol": "List.partition",
+              "concepts": [
+                "seq.partition"
+              ]
+            },
+            {
+              "symbol": "List.rev",
+              "concepts": [
+                "seq.reverse"
+              ]
+            },
+            {
+              "symbol": "List.revAppend",
+              "concepts": [
+                "seq.rev_append"
+              ]
+            },
+            {
+              "symbol": "List.tabulate",
+              "concepts": [
+                "seq.tabulate"
+              ]
+            },
+            {
+              "symbol": "List.take",
+              "concepts": [
+                "seq.take"
+              ]
+            },
+            {
+              "symbol": "List.tl",
+              "concepts": [
+                "seq.tail"
+              ]
+            }
+          ],
+          "missingItems": [
+            "List.collate"
+          ]
+        },
+        {
+          "name": "ListPair",
+          "scope": "Basis",
+          "docUrl": "https://smlfamily.github.io/Basis/list-pair.html",
+          "total": 7,
+          "covered": 1,
+          "percent": 14.3,
+          "coveredItems": [
+            {
+              "symbol": "ListPair.unzip",
+              "concepts": [
+                "seq.unzip"
+              ]
+            }
+          ],
+          "missingItems": [
+            "ListPair.appEq",
+            "ListPair.exists",
+            "ListPair.foldlEq",
+            "ListPair.foldrEq",
+            "ListPair.mapEq",
+            "ListPair.zipEq"
+          ]
+        },
+        {
+          "name": "Math",
+          "scope": "Basis",
+          "docUrl": "https://smlfamily.github.io/Basis/math.html",
+          "total": 15,
+          "covered": 7,
+          "percent": 46.7,
+          "coveredItems": [
+            {
+              "symbol": "Math.cos",
+              "concepts": [
+                "float.cos"
+              ]
+            },
+            {
+              "symbol": "Math.exp",
+              "concepts": [
+                "float.exp"
+              ]
+            },
+            {
+              "symbol": "Math.log10",
+              "concepts": [
+                "float.log10"
+              ]
+            },
+            {
+              "symbol": "Math.pow",
+              "concepts": [
+                "int.pow"
+              ]
+            },
+            {
+              "symbol": "Math.sin",
+              "concepts": [
+                "float.sin"
+              ]
+            },
+            {
+              "symbol": "Math.sqrt",
+              "concepts": [
+                "float.sqrt"
+              ]
+            },
+            {
+              "symbol": "Math.tan",
+              "concepts": [
+                "float.tan"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Math.acos",
+            "Math.asin",
+            "Math.atan",
+            "Math.atan2",
+            "Math.cosh",
+            "Math.e",
+            "Math.pi",
+            "Math.sinh"
+          ]
+        },
+        {
+          "name": "Option",
+          "scope": "Basis",
+          "docUrl": "https://smlfamily.github.io/Basis/option.html",
+          "total": 10,
+          "covered": 6,
+          "percent": 60,
+          "coveredItems": [
+            {
+              "symbol": "Option.app",
+              "concepts": [
+                "opt.for_each"
+              ]
+            },
+            {
+              "symbol": "Option.filter",
+              "concepts": [
+                "opt.filter"
+              ]
+            },
+            {
+              "symbol": "Option.getOpt",
+              "concepts": [
+                "opt.get_or"
+              ]
+            },
+            {
+              "symbol": "Option.isSome",
+              "concepts": [
+                "opt.is_some"
+              ]
+            },
+            {
+              "symbol": "Option.join",
+              "concepts": [
+                "opt.join"
+              ]
+            },
+            {
+              "symbol": "Option.map",
+              "concepts": [
+                "opt.map"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Option.compose",
+            "Option.composePartial",
+            "Option.mapPartial",
+            "Option.valOf"
+          ]
+        },
+        {
+          "name": "Real",
+          "scope": "Basis",
+          "docUrl": "https://smlfamily.github.io/Basis/real.html",
+          "total": 47,
+          "covered": 8,
+          "percent": 17,
+          "coveredItems": [
+            {
+              "symbol": "Real.abs",
+              "concepts": [
+                "int.abs",
+                "float.abs"
+              ]
+            },
+            {
+              "symbol": "Real.floor",
+              "concepts": [
+                "float.floor"
+              ]
+            },
+            {
+              "symbol": "Real.isFinite",
+              "concepts": [
+                "float.is_finite"
+              ]
+            },
+            {
+              "symbol": "Real.isNan",
+              "concepts": [
+                "float.is_nan"
+              ]
+            },
+            {
+              "symbol": "Real.max",
+              "concepts": [
+                "int.max"
+              ]
+            },
+            {
+              "symbol": "Real.min",
+              "concepts": [
+                "int.min"
+              ]
+            },
+            {
+              "symbol": "Real.round",
+              "concepts": [
+                "float.round"
+              ]
+            },
+            {
+              "symbol": "Real.trunc",
+              "concepts": [
+                "float.trunc"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Real.!=",
+            "Real.*",
+            "Real.*+",
+            "Real.*-",
+            "Real.+",
+            "Real.-",
+            "Real./",
+            "Real.<=",
+            "Real.==",
+            "Real.>=",
+            "Real.?=",
+            "Real.checkFloat",
+            "Real.class",
+            "Real.compareReal",
+            "Real.copySign",
+            "Real.fromLarge",
+            "Real.fromLargeInt",
+            "Real.fromManExp",
+            "Real.fromString",
+            "Real.isNormal",
+            "Real.minNormalPos",
+            "Real.negInf",
+            "Real.nextAfter",
+            "Real.posInf",
+            "Real.precision",
+            "Real.radix",
+            "Real.realFloor",
+            "Real.realMod",
+            "Real.realRound",
+            "Real.realTrunc",
+            "Real.rem",
+            "Real.sameSign",
+            "Real.sign",
+            "Real.signBit",
+            "Real.toLargeInt",
+            "Real.toManExp",
+            "Real.toString",
+            "Real.unordered",
+            "Real.~"
+          ]
+        },
+        {
+          "name": "String",
+          "scope": "Basis",
+          "docUrl": "https://smlfamily.github.io/Basis/string.html",
+          "total": 22,
+          "covered": 12,
+          "percent": 54.5,
+          "coveredItems": [
+            {
+              "symbol": "String.compare",
+              "concepts": [
+                "str.compare"
+              ]
+            },
+            {
+              "symbol": "String.concat",
+              "concepts": [
+                "str.concat"
+              ]
+            },
+            {
+              "symbol": "String.concatWith",
+              "concepts": [
+                "str.join"
+              ]
+            },
+            {
+              "symbol": "String.explode",
+              "concepts": [
+                "str.explode"
+              ]
+            },
+            {
+              "symbol": "String.fields",
+              "concepts": [
+                "str.fields"
+              ]
+            },
+            {
+              "symbol": "String.implode",
+              "concepts": [
+                "str.implode"
+              ]
+            },
+            {
+              "symbol": "String.isSubstring",
+              "concepts": [
+                "str.contains"
+              ]
+            },
+            {
+              "symbol": "String.map",
+              "concepts": [
+                "str.map"
+              ]
+            },
+            {
+              "symbol": "String.size",
+              "concepts": [
+                "str.size"
+              ]
+            },
+            {
+              "symbol": "String.str",
+              "concepts": [
+                "str.from_char"
+              ]
+            },
+            {
+              "symbol": "String.substring",
+              "concepts": [
+                "str.substring"
+              ]
+            },
+            {
+              "symbol": "String.tokens",
+              "concepts": [
+                "str.tokens"
+              ]
+            }
+          ],
+          "missingItems": [
+            "String.<=",
+            "String.>=",
+            "String.^",
+            "String.collate",
+            "String.fromString",
+            "String.maxSize",
+            "String.sub",
+            "String.toCString",
+            "String.toString",
+            "String.translate"
+          ]
+        },
+        {
+          "name": "StringCvt",
+          "scope": "Basis",
+          "docUrl": "https://smlfamily.github.io/Basis/string-cvt.html",
+          "total": 6,
+          "covered": 1,
+          "percent": 16.7,
+          "coveredItems": [
+            {
+              "symbol": "StringCvt.padRight",
+              "concepts": [
+                "str.pad_right"
+              ]
+            }
+          ],
+          "missingItems": [
+            "StringCvt.dropl",
+            "StringCvt.scanString",
+            "StringCvt.skipWS",
+            "StringCvt.splitl",
+            "StringCvt.takel"
+          ]
+        },
+        {
+          "name": "Substring",
+          "scope": "Basis",
+          "docUrl": "https://smlfamily.github.io/Basis/substring.html",
+          "total": 32,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Substring.app",
+            "Substring.base",
+            "Substring.collate",
+            "Substring.compare",
+            "Substring.concat",
+            "Substring.concatWith",
+            "Substring.dropl",
+            "Substring.dropr",
+            "Substring.explode",
+            "Substring.fields",
+            "Substring.first",
+            "Substring.foldl",
+            "Substring.full",
+            "Substring.getc",
+            "Substring.isEmpty",
+            "Substring.isSubstring",
+            "Substring.position",
+            "Substring.size",
+            "Substring.slice",
+            "Substring.span",
+            "Substring.splitAt",
+            "Substring.splitl",
+            "Substring.splitr",
+            "Substring.string",
+            "Substring.sub",
+            "Substring.substring",
+            "Substring.takel",
+            "Substring.taker",
+            "Substring.tokens",
+            "Substring.translate",
+            "Substring.triml",
+            "Substring.trimr"
+          ]
+        },
+        {
+          "name": "Vector",
+          "scope": "Basis",
+          "docUrl": "https://smlfamily.github.io/Basis/vector.html",
+          "total": 15,
+          "covered": 7,
+          "percent": 46.7,
+          "coveredItems": [
+            {
+              "symbol": "Vector.all",
+              "concepts": [
+                "seq.all"
+              ]
+            },
+            {
+              "symbol": "Vector.concat",
+              "concepts": [
+                "seq.concat"
+              ]
+            },
+            {
+              "symbol": "Vector.exists",
+              "concepts": [
+                "seq.exists"
+              ]
+            },
+            {
+              "symbol": "Vector.fromList",
+              "concepts": [
+                "vec.from_list"
+              ]
+            },
+            {
+              "symbol": "Vector.length",
+              "concepts": [
+                "seq.length"
+              ]
+            },
+            {
+              "symbol": "Vector.sub",
+              "concepts": [
+                "seq.at"
+              ]
+            },
+            {
+              "symbol": "Vector.tabulate",
+              "concepts": [
+                "seq.tabulate"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Vector.appi",
+            "Vector.collate",
+            "Vector.findi",
+            "Vector.foldli",
+            "Vector.foldri",
+            "Vector.mapi",
+            "Vector.maxLen",
+            "Vector.update"
+          ]
+        },
+        {
+          "name": "VectorSlice",
+          "scope": "Basis",
+          "docUrl": "https://smlfamily.github.io/Basis/vector-slice.html",
+          "total": 18,
+          "covered": 1,
+          "percent": 5.6,
+          "coveredItems": [
+            {
+              "symbol": "VectorSlice.getItem",
+              "concepts": [
+                "seq.get_item"
+              ]
+            }
+          ],
+          "missingItems": [
+            "VectorSlice.all",
+            "VectorSlice.appi",
+            "VectorSlice.base",
+            "VectorSlice.collate",
+            "VectorSlice.concat",
+            "VectorSlice.exists",
+            "VectorSlice.findi",
+            "VectorSlice.foldli",
+            "VectorSlice.foldri",
+            "VectorSlice.full",
+            "VectorSlice.isEmpty",
+            "VectorSlice.length",
+            "VectorSlice.mapi",
+            "VectorSlice.slice",
+            "VectorSlice.sub",
+            "VectorSlice.subslice",
+            "VectorSlice.vector"
+          ]
+        },
+        {
+          "name": "Word",
+          "scope": "Basis",
+          "docUrl": "https://smlfamily.github.io/Basis/word.html",
+          "total": 25,
+          "covered": 5,
+          "percent": 20,
+          "coveredItems": [
+            {
+              "symbol": "Word.<<",
+              "concepts": [
+                "bit.shl"
+              ]
+            },
+            {
+              "symbol": "Word.>>",
+              "concepts": [
+                "bit.shr"
+              ]
+            },
+            {
+              "symbol": "Word.andb",
+              "concepts": [
+                "bit.and"
+              ]
+            },
+            {
+              "symbol": "Word.notb",
+              "concepts": [
+                "bit.not"
+              ]
+            },
+            {
+              "symbol": "Word.xorb",
+              "concepts": [
+                "bit.xor"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Word.*",
+            "Word.+",
+            "Word.-",
+            "Word.<=",
+            "Word.>=",
+            "Word.compare",
+            "Word.div",
+            "Word.fromInt",
+            "Word.fromLargeInt",
+            "Word.fromLargeWord",
+            "Word.max",
+            "Word.min",
+            "Word.mod",
+            "Word.toIntX",
+            "Word.toLargeIntX",
+            "Word.toLargeWordX",
+            "Word.toString",
+            "Word.wordSize",
+            "Word.~",
+            "Word.~>>"
+          ]
+        }
+      ]
+    },
+    {
+      "lang": "grain",
+      "label": "Grain stdlib",
+      "source": "github.com/grain-lang/grain/tree/main/stdlib",
+      "totalSymbols": 486,
+      "coveredSymbols": 107,
+      "percent": 22,
+      "modules": [
+        {
+          "name": "Array",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/array",
+          "total": 41,
+          "covered": 3,
+          "percent": 7.3,
+          "coveredItems": [
+            {
+              "symbol": "Array.fromList",
+              "concepts": [
+                "vec.from_list"
+              ]
+            },
+            {
+              "symbol": "Array.join",
+              "concepts": [
+                "str.join"
+              ]
+            },
+            {
+              "symbol": "Array.toList",
+              "concepts": [
+                "vec.to_list"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Array.append",
+            "Array.chunk",
+            "Array.concat",
+            "Array.contains",
+            "Array.copy",
+            "Array.count",
+            "Array.counti",
+            "Array.cycle",
+            "Array.every",
+            "Array.fill",
+            "Array.fillRange",
+            "Array.filter",
+            "Array.filteri",
+            "Array.find",
+            "Array.findIndex",
+            "Array.flatMap",
+            "Array.forEach",
+            "Array.forEachi",
+            "Array.get",
+            "Array.init",
+            "Array.make",
+            "Array.map",
+            "Array.mapi",
+            "Array.product",
+            "Array.reduce",
+            "Array.reduceRight",
+            "Array.reducei",
+            "Array.reverse",
+            "Array.rotate",
+            "Array.set",
+            "Array.slice",
+            "Array.some",
+            "Array.sort",
+            "Array.tryInit",
+            "Array.unique",
+            "Array.unzip",
+            "Array.zip",
+            "Array.zipWith"
+          ]
+        },
+        {
+          "name": "BigInt",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/bigint",
+          "total": 13,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "BigInt.abs",
+            "BigInt.clz",
+            "BigInt.ctz",
+            "BigInt.decr",
+            "BigInt.eqz",
+            "BigInt.gcd",
+            "BigInt.incr",
+            "BigInt.lnot",
+            "BigInt.neg",
+            "BigInt.popcnt",
+            "BigInt.quotRem",
+            "BigInt.rem",
+            "BigInt.toString"
+          ]
+        },
+        {
+          "name": "Buffer",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/buffer",
+          "total": 48,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Buffer.addBuffer",
+            "Buffer.addBufferSlice",
+            "Buffer.addBytes",
+            "Buffer.addBytesSlice",
+            "Buffer.addChar",
+            "Buffer.addCharFromCodePoint",
+            "Buffer.addFloat32",
+            "Buffer.addFloat64",
+            "Buffer.addInt16",
+            "Buffer.addInt32",
+            "Buffer.addInt64",
+            "Buffer.addInt8",
+            "Buffer.addString",
+            "Buffer.addStringSlice",
+            "Buffer.addUint16",
+            "Buffer.addUint32",
+            "Buffer.addUint64",
+            "Buffer.addUint8",
+            "Buffer.clear",
+            "Buffer.getChar",
+            "Buffer.getFloat32",
+            "Buffer.getFloat64",
+            "Buffer.getInt16",
+            "Buffer.getInt32",
+            "Buffer.getInt64",
+            "Buffer.getInt8",
+            "Buffer.getUint16",
+            "Buffer.getUint32",
+            "Buffer.getUint64",
+            "Buffer.getUint8",
+            "Buffer.length",
+            "Buffer.make",
+            "Buffer.reset",
+            "Buffer.setFloat32",
+            "Buffer.setFloat64",
+            "Buffer.setInt16",
+            "Buffer.setInt32",
+            "Buffer.setInt64",
+            "Buffer.setInt8",
+            "Buffer.setUint16",
+            "Buffer.setUint32",
+            "Buffer.setUint64",
+            "Buffer.setUint8",
+            "Buffer.toBytes",
+            "Buffer.toBytesSlice",
+            "Buffer.toString",
+            "Buffer.toStringSlice",
+            "Buffer.truncate"
+          ]
+        },
+        {
+          "name": "Bytes",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/bytes",
+          "total": 34,
+          "covered": 2,
+          "percent": 5.9,
+          "coveredItems": [
+            {
+              "symbol": "Bytes.fromString",
+              "concepts": [
+                "str.to_bytes"
+              ]
+            },
+            {
+              "symbol": "Bytes.toString",
+              "concepts": [
+                "str.from_bytes"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Bytes.clear",
+            "Bytes.concat",
+            "Bytes.copy",
+            "Bytes.empty",
+            "Bytes.fill",
+            "Bytes.getChar",
+            "Bytes.getFloat32",
+            "Bytes.getFloat64",
+            "Bytes.getInt16",
+            "Bytes.getInt32",
+            "Bytes.getInt64",
+            "Bytes.getInt8",
+            "Bytes.getUint16",
+            "Bytes.getUint32",
+            "Bytes.getUint64",
+            "Bytes.getUint8",
+            "Bytes.length",
+            "Bytes.make",
+            "Bytes.move",
+            "Bytes.resize",
+            "Bytes.setChar",
+            "Bytes.setFloat32",
+            "Bytes.setFloat64",
+            "Bytes.setInt16",
+            "Bytes.setInt32",
+            "Bytes.setInt64",
+            "Bytes.setInt8",
+            "Bytes.setUint16",
+            "Bytes.setUint32",
+            "Bytes.setUint64",
+            "Bytes.setUint8",
+            "Bytes.slice"
+          ]
+        },
+        {
+          "name": "Char",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/char",
+          "total": 9,
+          "covered": 3,
+          "percent": 33.3,
+          "coveredItems": [
+            {
+              "symbol": "Char.code",
+              "concepts": [
+                "char.to_code"
+              ]
+            },
+            {
+              "symbol": "Char.fromCode",
+              "concepts": [
+                "char.from_code"
+              ]
+            },
+            {
+              "symbol": "Char.toString",
+              "concepts": [
+                "str.from_char"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Char.encodedLength",
+            "Char.isValid",
+            "Char.max",
+            "Char.min",
+            "Char.pred",
+            "Char.succ"
+          ]
+        },
+        {
+          "name": "Float32",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/float32",
+          "total": 24,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Float32.abs",
+            "Float32.ceil",
+            "Float32.copySign",
+            "Float32.cos",
+            "Float32.e",
+            "Float32.floor",
+            "Float32.infinity",
+            "Float32.isClose",
+            "Float32.isFinite",
+            "Float32.isInfinite",
+            "Float32.isNaN",
+            "Float32.max",
+            "Float32.min",
+            "Float32.nan",
+            "Float32.neg",
+            "Float32.pi",
+            "Float32.reinterpretInt32",
+            "Float32.reinterpretUint32",
+            "Float32.round",
+            "Float32.sin",
+            "Float32.sqrt",
+            "Float32.tan",
+            "Float32.tau",
+            "Float32.trunc"
+          ]
+        },
+        {
+          "name": "Float64",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/float64",
+          "total": 24,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Float64.abs",
+            "Float64.ceil",
+            "Float64.copySign",
+            "Float64.cos",
+            "Float64.e",
+            "Float64.floor",
+            "Float64.infinity",
+            "Float64.isClose",
+            "Float64.isFinite",
+            "Float64.isInfinite",
+            "Float64.isNaN",
+            "Float64.max",
+            "Float64.min",
+            "Float64.nan",
+            "Float64.neg",
+            "Float64.pi",
+            "Float64.reinterpretInt64",
+            "Float64.reinterpretUint64",
+            "Float64.round",
+            "Float64.sin",
+            "Float64.sqrt",
+            "Float64.tan",
+            "Float64.tau",
+            "Float64.trunc"
+          ]
+        },
+        {
+          "name": "Int32",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/int32",
+          "total": 12,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Int32.clz",
+            "Int32.ctz",
+            "Int32.decr",
+            "Int32.eqz",
+            "Int32.fromUint32",
+            "Int32.incr",
+            "Int32.lnot",
+            "Int32.popcnt",
+            "Int32.reinterpretFloat32",
+            "Int32.rem",
+            "Int32.rotl",
+            "Int32.rotr"
+          ]
+        },
+        {
+          "name": "Int64",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/int64",
+          "total": 12,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Int64.clz",
+            "Int64.ctz",
+            "Int64.decr",
+            "Int64.eqz",
+            "Int64.fromUint64",
+            "Int64.incr",
+            "Int64.lnot",
+            "Int64.popcnt",
+            "Int64.reinterpretFloat64",
+            "Int64.rem",
+            "Int64.rotl",
+            "Int64.rotr"
+          ]
+        },
+        {
+          "name": "Json",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/json",
+          "total": 2,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Json.parse",
+            "Json.toString"
+          ]
+        },
+        {
+          "name": "List",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/list",
+          "total": 44,
+          "covered": 33,
+          "percent": 75,
+          "coveredItems": [
+            {
+              "symbol": "List.append",
+              "concepts": [
+                "seq.append"
+              ]
+            },
+            {
+              "symbol": "List.contains",
+              "concepts": [
+                "seq.contains"
+              ]
+            },
+            {
+              "symbol": "List.count",
+              "concepts": [
+                "seq.count"
+              ]
+            },
+            {
+              "symbol": "List.drop",
+              "concepts": [
+                "seq.drop"
+              ]
+            },
+            {
+              "symbol": "List.dropWhile",
+              "concepts": [
+                "seq.drop_while"
+              ]
+            },
+            {
+              "symbol": "List.every",
+              "concepts": [
+                "seq.all"
+              ]
+            },
+            {
+              "symbol": "List.filter",
+              "concepts": [
+                "seq.filter"
+              ]
+            },
+            {
+              "symbol": "List.filterMap",
+              "concepts": [
+                "seq.filter_map"
+              ]
+            },
+            {
+              "symbol": "List.find",
+              "concepts": [
+                "seq.find"
+              ]
+            },
+            {
+              "symbol": "List.findIndex",
+              "concepts": [
+                "seq.find_index"
+              ]
+            },
+            {
+              "symbol": "List.findMap",
+              "concepts": [
+                "seq.find_map"
+              ]
+            },
+            {
+              "symbol": "List.flatMap",
+              "concepts": [
+                "seq.flat_map"
+              ]
+            },
+            {
+              "symbol": "List.flatten",
+              "concepts": [
+                "seq.concat"
+              ]
+            },
+            {
+              "symbol": "List.forEach",
+              "concepts": [
+                "seq.for_each"
+              ]
+            },
+            {
+              "symbol": "List.head",
+              "concepts": [
+                "seq.head"
+              ]
+            },
+            {
+              "symbol": "List.init",
+              "concepts": [
+                "seq.repeat",
+                "seq.tabulate"
+              ]
+            },
+            {
+              "symbol": "List.isEmpty",
+              "concepts": [
+                "seq.is_empty"
+              ]
+            },
+            {
+              "symbol": "List.length",
+              "concepts": [
+                "seq.length"
+              ]
+            },
+            {
+              "symbol": "List.map",
+              "concepts": [
+                "seq.map"
+              ]
+            },
+            {
+              "symbol": "List.mapi",
+              "concepts": [
+                "seq.mapi"
+              ]
+            },
+            {
+              "symbol": "List.nth",
+              "concepts": [
+                "seq.at"
+              ]
+            },
+            {
+              "symbol": "List.part",
+              "concepts": [
+                "seq.partition"
+              ]
+            },
+            {
+              "symbol": "List.reduce",
+              "concepts": [
+                "seq.fold_left"
+              ]
+            },
+            {
+              "symbol": "List.reduceRight",
+              "concepts": [
+                "seq.fold_right"
+              ]
+            },
+            {
+              "symbol": "List.reverse",
+              "concepts": [
+                "seq.reverse"
+              ]
+            },
+            {
+              "symbol": "List.rotate",
+              "concepts": [
+                "seq.rotate"
+              ]
+            },
+            {
+              "symbol": "List.some",
+              "concepts": [
+                "seq.exists"
+              ]
+            },
+            {
+              "symbol": "List.sort",
+              "concepts": [
+                "seq.sort_by"
+              ]
+            },
+            {
+              "symbol": "List.tail",
+              "concepts": [
+                "seq.tail"
+              ]
+            },
+            {
+              "symbol": "List.take",
+              "concepts": [
+                "seq.take"
+              ]
+            },
+            {
+              "symbol": "List.takeWhile",
+              "concepts": [
+                "seq.take_while"
+              ]
+            },
+            {
+              "symbol": "List.unzip",
+              "concepts": [
+                "seq.unzip"
+              ]
+            },
+            {
+              "symbol": "List.zip",
+              "concepts": [
+                "seq.zip"
+              ]
+            }
+          ],
+          "missingItems": [
+            "List.filterMapi",
+            "List.filteri",
+            "List.forEachi",
+            "List.insert",
+            "List.join",
+            "List.product",
+            "List.reject",
+            "List.revAppend",
+            "List.sub",
+            "List.unique",
+            "List.zipWith"
+          ]
+        },
+        {
+          "name": "Map",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/map",
+          "total": 20,
+          "covered": 14,
+          "percent": 70,
+          "coveredItems": [
+            {
+              "symbol": "Map.contains",
+              "concepts": [
+                "map.has"
+              ]
+            },
+            {
+              "symbol": "Map.filter",
+              "concepts": [
+                "map.filter"
+              ]
+            },
+            {
+              "symbol": "Map.fromList",
+              "concepts": [
+                "map.from_list"
+              ]
+            },
+            {
+              "symbol": "Map.get",
+              "concepts": [
+                "map.get"
+              ]
+            },
+            {
+              "symbol": "Map.isEmpty",
+              "concepts": [
+                "map.is_empty"
+              ]
+            },
+            {
+              "symbol": "Map.keys",
+              "concepts": [
+                "map.keys"
+              ]
+            },
+            {
+              "symbol": "Map.make",
+              "concepts": [
+                "map.empty"
+              ]
+            },
+            {
+              "symbol": "Map.reduce",
+              "concepts": [
+                "map.fold_left"
+              ]
+            },
+            {
+              "symbol": "Map.remove",
+              "concepts": [
+                "map.remove"
+              ]
+            },
+            {
+              "symbol": "Map.set",
+              "concepts": [
+                "map.set"
+              ]
+            },
+            {
+              "symbol": "Map.size",
+              "concepts": [
+                "map.size"
+              ]
+            },
+            {
+              "symbol": "Map.toList",
+              "concepts": [
+                "map.to_list"
+              ]
+            },
+            {
+              "symbol": "Map.update",
+              "concepts": [
+                "map.update"
+              ]
+            },
+            {
+              "symbol": "Map.values",
+              "concepts": [
+                "map.values"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Map.clear",
+            "Map.forEach",
+            "Map.fromArray",
+            "Map.getInternalStats",
+            "Map.reject",
+            "Map.toArray"
+          ]
+        },
+        {
+          "name": "Number",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/number",
+          "total": 38,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Number.abs",
+            "Number.acos",
+            "Number.asin",
+            "Number.atan",
+            "Number.atan2",
+            "Number.ceil",
+            "Number.clamp",
+            "Number.cos",
+            "Number.e",
+            "Number.exp",
+            "Number.factorial",
+            "Number.floor",
+            "Number.gamma",
+            "Number.isClose",
+            "Number.isFinite",
+            "Number.isFloat",
+            "Number.isInfinite",
+            "Number.isInteger",
+            "Number.isNaN",
+            "Number.isRational",
+            "Number.linearInterpolate",
+            "Number.linearMap",
+            "Number.max",
+            "Number.min",
+            "Number.neg",
+            "Number.parse",
+            "Number.parseFloat",
+            "Number.parseInt",
+            "Number.pi",
+            "Number.round",
+            "Number.sign",
+            "Number.sin",
+            "Number.sqrt",
+            "Number.tan",
+            "Number.tau",
+            "Number.toDegrees",
+            "Number.toRadians",
+            "Number.trunc"
+          ]
+        },
+        {
+          "name": "Option",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/option",
+          "total": 19,
+          "covered": 9,
+          "percent": 47.4,
+          "coveredItems": [
+            {
+              "symbol": "Option.filter",
+              "concepts": [
+                "opt.filter"
+              ]
+            },
+            {
+              "symbol": "Option.flatMap",
+              "concepts": [
+                "opt.and_then"
+              ]
+            },
+            {
+              "symbol": "Option.flatten",
+              "concepts": [
+                "opt.join"
+              ]
+            },
+            {
+              "symbol": "Option.isNone",
+              "concepts": [
+                "opt.is_none"
+              ]
+            },
+            {
+              "symbol": "Option.isSome",
+              "concepts": [
+                "opt.is_some"
+              ]
+            },
+            {
+              "symbol": "Option.map",
+              "concepts": [
+                "opt.map"
+              ]
+            },
+            {
+              "symbol": "Option.sideEffect",
+              "concepts": [
+                "opt.for_each"
+              ]
+            },
+            {
+              "symbol": "Option.toResult",
+              "concepts": [
+                "opt.to_result"
+              ]
+            },
+            {
+              "symbol": "Option.unwrapWithDefault",
+              "concepts": [
+                "opt.get_or"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Option.contains",
+            "Option.expect",
+            "Option.mapWithDefault",
+            "Option.mapWithDefaultFn",
+            "Option.peek",
+            "Option.toArray",
+            "Option.toList",
+            "Option.unwrap",
+            "Option.zip",
+            "Option.zipWith"
+          ]
+        },
+        {
+          "name": "PriorityQueue",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/priorityqueue",
+          "total": 9,
+          "covered": 6,
+          "percent": 66.7,
+          "coveredItems": [
+            {
+              "symbol": "PriorityQueue.isEmpty",
+              "concepts": [
+                "heap.is_empty"
+              ]
+            },
+            {
+              "symbol": "PriorityQueue.make",
+              "concepts": [
+                "heap.empty"
+              ]
+            },
+            {
+              "symbol": "PriorityQueue.peek",
+              "concepts": [
+                "heap.peek"
+              ]
+            },
+            {
+              "symbol": "PriorityQueue.pop",
+              "concepts": [
+                "heap.pop"
+              ]
+            },
+            {
+              "symbol": "PriorityQueue.push",
+              "concepts": [
+                "heap.push"
+              ]
+            },
+            {
+              "symbol": "PriorityQueue.size",
+              "concepts": [
+                "heap.size"
+              ]
+            }
+          ],
+          "missingItems": [
+            "PriorityQueue.drain",
+            "PriorityQueue.fromArray",
+            "PriorityQueue.fromList"
+          ]
+        },
+        {
+          "name": "Queue",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/queue",
+          "total": 12,
+          "covered": 6,
+          "percent": 50,
+          "coveredItems": [
+            {
+              "symbol": "Queue.isEmpty",
+              "concepts": [
+                "queue.is_empty"
+              ]
+            },
+            {
+              "symbol": "Queue.make",
+              "concepts": [
+                "queue.empty"
+              ]
+            },
+            {
+              "symbol": "Queue.peek",
+              "concepts": [
+                "queue.peek"
+              ]
+            },
+            {
+              "symbol": "Queue.pop",
+              "concepts": [
+                "queue.pop"
+              ]
+            },
+            {
+              "symbol": "Queue.push",
+              "concepts": [
+                "queue.push"
+              ]
+            },
+            {
+              "symbol": "Queue.size",
+              "concepts": [
+                "queue.length"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Queue.clear",
+            "Queue.copy",
+            "Queue.fromArray",
+            "Queue.fromList",
+            "Queue.toArray",
+            "Queue.toList"
+          ]
+        },
+        {
+          "name": "Range",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/range",
+          "total": 4,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Range.forEach",
+            "Range.inRange",
+            "Range.intersection",
+            "Range.map"
+          ]
+        },
+        {
+          "name": "Rational",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/rational",
+          "total": 2,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Rational.fromIntegerRatio",
+            "Rational.toIntegerRatio"
+          ]
+        },
+        {
+          "name": "Regex",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/regex",
+          "total": 11,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Regex.find",
+            "Regex.findAll",
+            "Regex.findAllRange",
+            "Regex.findRange",
+            "Regex.isMatch",
+            "Regex.isMatchRange",
+            "Regex.make",
+            "Regex.replace",
+            "Regex.replaceAll",
+            "Regex.split",
+            "Regex.splitAll"
+          ]
+        },
+        {
+          "name": "Result",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/result",
+          "total": 14,
+          "covered": 6,
+          "percent": 42.9,
+          "coveredItems": [
+            {
+              "symbol": "Result.flatMap",
+              "concepts": [
+                "res.and_then"
+              ]
+            },
+            {
+              "symbol": "Result.isErr",
+              "concepts": [
+                "res.is_err"
+              ]
+            },
+            {
+              "symbol": "Result.isOk",
+              "concepts": [
+                "res.is_ok"
+              ]
+            },
+            {
+              "symbol": "Result.map",
+              "concepts": [
+                "res.map"
+              ]
+            },
+            {
+              "symbol": "Result.mapErr",
+              "concepts": [
+                "res.map_err"
+              ]
+            },
+            {
+              "symbol": "Result.toOption",
+              "concepts": [
+                "res.to_option"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Result.expect",
+            "Result.flatMapErr",
+            "Result.mapWithDefault",
+            "Result.mapWithDefaultFn",
+            "Result.peek",
+            "Result.peekErr",
+            "Result.peekOk",
+            "Result.unwrap"
+          ]
+        },
+        {
+          "name": "Set",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/set",
+          "total": 19,
+          "covered": 9,
+          "percent": 47.4,
+          "coveredItems": [
+            {
+              "symbol": "Set.contains",
+              "concepts": [
+                "set.has"
+              ]
+            },
+            {
+              "symbol": "Set.filter",
+              "concepts": [
+                "set.filter"
+              ]
+            },
+            {
+              "symbol": "Set.fromList",
+              "concepts": [
+                "set.from_list"
+              ]
+            },
+            {
+              "symbol": "Set.isEmpty",
+              "concepts": [
+                "set.is_empty"
+              ]
+            },
+            {
+              "symbol": "Set.make",
+              "concepts": [
+                "set.empty"
+              ]
+            },
+            {
+              "symbol": "Set.remove",
+              "concepts": [
+                "set.remove"
+              ]
+            },
+            {
+              "symbol": "Set.size",
+              "concepts": [
+                "set.size"
+              ]
+            },
+            {
+              "symbol": "Set.toList",
+              "concepts": [
+                "set.to_list"
+              ]
+            },
+            {
+              "symbol": "Set.union",
+              "concepts": [
+                "set.union"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Set.add",
+            "Set.clear",
+            "Set.diff",
+            "Set.forEach",
+            "Set.fromArray",
+            "Set.getInternalStats",
+            "Set.intersection",
+            "Set.reduce",
+            "Set.reject",
+            "Set.toArray"
+          ]
+        },
+        {
+          "name": "Stack",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/stack",
+          "total": 12,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Stack.clear",
+            "Stack.copy",
+            "Stack.fromArray",
+            "Stack.fromList",
+            "Stack.isEmpty",
+            "Stack.make",
+            "Stack.peek",
+            "Stack.pop",
+            "Stack.push",
+            "Stack.size",
+            "Stack.toArray",
+            "Stack.toList"
+          ]
+        },
+        {
+          "name": "String",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/string",
+          "total": 35,
+          "covered": 16,
+          "percent": 45.7,
+          "coveredItems": [
+            {
+              "symbol": "String.concat",
+              "concepts": [
+                "str.concat"
+              ]
+            },
+            {
+              "symbol": "String.contains",
+              "concepts": [
+                "str.contains"
+              ]
+            },
+            {
+              "symbol": "String.endsWith",
+              "concepts": [
+                "str.ends_with"
+              ]
+            },
+            {
+              "symbol": "String.explode",
+              "concepts": [
+                "str.explode"
+              ]
+            },
+            {
+              "symbol": "String.implode",
+              "concepts": [
+                "str.implode"
+              ]
+            },
+            {
+              "symbol": "String.indexOf",
+              "concepts": [
+                "str.index_of"
+              ]
+            },
+            {
+              "symbol": "String.length",
+              "concepts": [
+                "str.size"
+              ]
+            },
+            {
+              "symbol": "String.replaceAll",
+              "concepts": [
+                "str.replace"
+              ]
+            },
+            {
+              "symbol": "String.slice",
+              "concepts": [
+                "str.substring"
+              ]
+            },
+            {
+              "symbol": "String.split",
+              "concepts": [
+                "str.split"
+              ]
+            },
+            {
+              "symbol": "String.startsWith",
+              "concepts": [
+                "str.starts_with"
+              ]
+            },
+            {
+              "symbol": "String.toAsciiLowercase",
+              "concepts": [
+                "str.to_lower"
+              ]
+            },
+            {
+              "symbol": "String.toAsciiUppercase",
+              "concepts": [
+                "str.to_upper"
+              ]
+            },
+            {
+              "symbol": "String.trim",
+              "concepts": [
+                "str.trim_space"
+              ]
+            },
+            {
+              "symbol": "String.trimEnd",
+              "concepts": [
+                "str.trim_end"
+              ]
+            },
+            {
+              "symbol": "String.trimStart",
+              "concepts": [
+                "str.trim_start"
+              ]
+            }
+          ],
+          "missingItems": [
+            "String.byteLength",
+            "String.charAt",
+            "String.charCodeAt",
+            "String.decode",
+            "String.decodeRange",
+            "String.encode",
+            "String.encodeAt",
+            "String.forEachChar",
+            "String.forEachChari",
+            "String.forEachCodePoint",
+            "String.forEachCodePointi",
+            "String.isEmpty",
+            "String.lastIndexOf",
+            "String.map",
+            "String.mapi",
+            "String.repeat",
+            "String.replaceFirst",
+            "String.replaceLast",
+            "String.reverse"
+          ]
+        },
+        {
+          "name": "Uint32",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/uint32",
+          "total": 14,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Uint32.clz",
+            "Uint32.ctz",
+            "Uint32.decr",
+            "Uint32.eqz",
+            "Uint32.fromInt32",
+            "Uint32.fromNumber",
+            "Uint32.incr",
+            "Uint32.lnot",
+            "Uint32.popcnt",
+            "Uint32.reinterpretFloat32",
+            "Uint32.rem",
+            "Uint32.rotl",
+            "Uint32.rotr",
+            "Uint32.toNumber"
+          ]
+        },
+        {
+          "name": "Uint64",
+          "scope": "stdlib",
+          "docUrl": "https://grain-lang.org/docs/stdlib/uint64",
+          "total": 14,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Uint64.clz",
+            "Uint64.ctz",
+            "Uint64.decr",
+            "Uint64.eqz",
+            "Uint64.fromInt64",
+            "Uint64.fromNumber",
+            "Uint64.incr",
+            "Uint64.lnot",
+            "Uint64.popcnt",
+            "Uint64.reinterpretFloat64",
+            "Uint64.rem",
+            "Uint64.rotl",
+            "Uint64.rotr",
+            "Uint64.toNumber"
+          ]
+        }
+      ]
+    },
+    {
+      "lang": "workman",
+      "label": "Workman std & basis",
+      "source": "workman.petplay.fi/#/api",
+      "totalSymbols": 775,
+      "coveredSymbols": 280,
+      "percent": 36.1,
+      "modules": [
+        {
+          "name": "Bool",
+          "scope": "basis",
+          "docUrl": "https://workman.petplay.fi/#/api/basis-bool",
+          "total": 1,
+          "covered": 1,
+          "percent": 100,
+          "coveredItems": [
+            {
+              "symbol": "Bool.not",
+              "concepts": [
+                "bool.not"
+              ]
+            }
+          ],
+          "missingItems": []
+        },
+        {
+          "name": "Order",
+          "scope": "basis",
+          "docUrl": "https://workman.petplay.fi/#/api/basis-order",
+          "total": 3,
+          "covered": 2,
+          "percent": 66.7,
+          "coveredItems": [
+            {
+              "symbol": "Order.compareInt",
+              "concepts": [
+                "int.compare"
+              ]
+            },
+            {
+              "symbol": "Order.reverse",
+              "concepts": [
+                "order.reverse"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Order.compareReal"
+          ]
+        },
+        {
+          "name": "General",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/general",
+          "total": 3,
+          "covered": 3,
+          "percent": 100,
+          "coveredItems": [
+            {
+              "symbol": "General.before",
+              "concepts": [
+                "fn.before"
+              ]
+            },
+            {
+              "symbol": "General.ignore",
+              "concepts": [
+                "fn.ignore"
+              ]
+            },
+            {
+              "symbol": "General.o",
+              "concepts": [
+                "fn.compose"
+              ]
+            }
+          ],
+          "missingItems": []
+        },
+        {
+          "name": "Option",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/option",
+          "total": 14,
+          "covered": 12,
+          "percent": 85.7,
+          "coveredItems": [
+            {
+              "symbol": "Option.andThen",
+              "concepts": [
+                "opt.and_then"
+              ]
+            },
+            {
+              "symbol": "Option.collectList",
+              "concepts": [
+                "opt.traverse"
+              ]
+            },
+            {
+              "symbol": "Option.filter",
+              "concepts": [
+                "opt.filter"
+              ]
+            },
+            {
+              "symbol": "Option.forEach",
+              "concepts": [
+                "opt.for_each"
+              ]
+            },
+            {
+              "symbol": "Option.getOr",
+              "concepts": [
+                "opt.get_or"
+              ]
+            },
+            {
+              "symbol": "Option.isNone",
+              "concepts": [
+                "opt.is_none"
+              ]
+            },
+            {
+              "symbol": "Option.isSome",
+              "concepts": [
+                "opt.is_some"
+              ]
+            },
+            {
+              "symbol": "Option.join",
+              "concepts": [
+                "opt.join"
+              ]
+            },
+            {
+              "symbol": "Option.map",
+              "concepts": [
+                "opt.map"
+              ]
+            },
+            {
+              "symbol": "Option.map2",
+              "concepts": [
+                "opt.map2"
+              ]
+            },
+            {
+              "symbol": "Option.toResult",
+              "concepts": [
+                "opt.to_result"
+              ]
+            },
+            {
+              "symbol": "Option.traverse",
+              "concepts": [
+                "opt.traverse"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Option.compose",
+            "Option.composePartial"
+          ]
+        },
+        {
+          "name": "Result",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/result",
+          "total": 20,
+          "covered": 10,
+          "percent": 50,
+          "coveredItems": [
+            {
+              "symbol": "Result.andThen",
+              "concepts": [
+                "res.and_then"
+              ]
+            },
+            {
+              "symbol": "Result.collectList",
+              "concepts": [
+                "res.traverse"
+              ]
+            },
+            {
+              "symbol": "Result.getOr",
+              "concepts": [
+                "res.get_or"
+              ]
+            },
+            {
+              "symbol": "Result.isErr",
+              "concepts": [
+                "res.is_err"
+              ]
+            },
+            {
+              "symbol": "Result.isOk",
+              "concepts": [
+                "res.is_ok"
+              ]
+            },
+            {
+              "symbol": "Result.map",
+              "concepts": [
+                "res.map"
+              ]
+            },
+            {
+              "symbol": "Result.map2",
+              "concepts": [
+                "res.map2"
+              ]
+            },
+            {
+              "symbol": "Result.mapErr",
+              "concepts": [
+                "res.map_err"
+              ]
+            },
+            {
+              "symbol": "Result.toOption",
+              "concepts": [
+                "res.to_option"
+              ]
+            },
+            {
+              "symbol": "Result.traverse",
+              "concepts": [
+                "res.traverse"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Result.carrier",
+            "Result.debug",
+            "Result.fail",
+            "Result.filter",
+            "Result.loop",
+            "Result.map3",
+            "Result.map4",
+            "Result.succeed",
+            "Result.via",
+            "Result.viaErr"
+          ]
+        },
+        {
+          "name": "Heap",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/heap",
+          "total": 10,
+          "covered": 7,
+          "percent": 70,
+          "coveredItems": [
+            {
+              "symbol": "Heap.empty",
+              "concepts": [
+                "heap.empty"
+              ]
+            },
+            {
+              "symbol": "Heap.isEmpty",
+              "concepts": [
+                "heap.is_empty"
+              ]
+            },
+            {
+              "symbol": "Heap.merge",
+              "concepts": [
+                "heap.merge"
+              ]
+            },
+            {
+              "symbol": "Heap.peek",
+              "concepts": [
+                "heap.peek"
+              ]
+            },
+            {
+              "symbol": "Heap.pop",
+              "concepts": [
+                "heap.pop"
+              ]
+            },
+            {
+              "symbol": "Heap.push",
+              "concepts": [
+                "heap.push"
+              ]
+            },
+            {
+              "symbol": "Heap.size",
+              "concepts": [
+                "heap.size"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Heap.fromList",
+            "Heap.singleton",
+            "Heap.toList"
+          ]
+        },
+        {
+          "name": "JsArray",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/js-array",
+          "total": 1,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "JsArray.all"
+          ]
+        },
+        {
+          "name": "List",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/list",
+          "total": 71,
+          "covered": 56,
+          "percent": 78.9,
+          "coveredItems": [
+            {
+              "symbol": "List.all",
+              "concepts": [
+                "seq.all"
+              ]
+            },
+            {
+              "symbol": "List.append",
+              "concepts": [
+                "seq.append"
+              ]
+            },
+            {
+              "symbol": "List.at",
+              "concepts": [
+                "seq.at"
+              ]
+            },
+            {
+              "symbol": "List.at32",
+              "concepts": [
+                "seq.at"
+              ]
+            },
+            {
+              "symbol": "List.chunks",
+              "concepts": [
+                "seq.chunks"
+              ]
+            },
+            {
+              "symbol": "List.concat",
+              "concepts": [
+                "seq.concat"
+              ]
+            },
+            {
+              "symbol": "List.concatMap",
+              "concepts": [
+                "seq.flat_map"
+              ]
+            },
+            {
+              "symbol": "List.count",
+              "concepts": [
+                "seq.count"
+              ]
+            },
+            {
+              "symbol": "List.dedupBy",
+              "concepts": [
+                "seq.dedup_by"
+              ]
+            },
+            {
+              "symbol": "List.drop",
+              "concepts": [
+                "seq.drop"
+              ]
+            },
+            {
+              "symbol": "List.drop32",
+              "concepts": [
+                "seq.drop"
+              ]
+            },
+            {
+              "symbol": "List.dropWhile",
+              "concepts": [
+                "seq.drop_while"
+              ]
+            },
+            {
+              "symbol": "List.enumerate",
+              "concepts": [
+                "seq.enumerate"
+              ]
+            },
+            {
+              "symbol": "List.exists",
+              "concepts": [
+                "seq.exists"
+              ]
+            },
+            {
+              "symbol": "List.filter",
+              "concepts": [
+                "seq.filter"
+              ]
+            },
+            {
+              "symbol": "List.filterMap",
+              "concepts": [
+                "seq.filter_map"
+              ]
+            },
+            {
+              "symbol": "List.find",
+              "concepts": [
+                "seq.find"
+              ]
+            },
+            {
+              "symbol": "List.findIndex",
+              "concepts": [
+                "seq.find_index"
+              ]
+            },
+            {
+              "symbol": "List.findMap",
+              "concepts": [
+                "seq.find_map"
+              ]
+            },
+            {
+              "symbol": "List.foldLeft",
+              "concepts": [
+                "seq.fold_left"
+              ]
+            },
+            {
+              "symbol": "List.foldLefti",
+              "concepts": [
+                "seq.fold_lefti"
+              ]
+            },
+            {
+              "symbol": "List.foldRight",
+              "concepts": [
+                "seq.fold_right"
+              ]
+            },
+            {
+              "symbol": "List.forEach",
+              "concepts": [
+                "seq.for_each"
+              ]
+            },
+            {
+              "symbol": "List.getItem",
+              "concepts": [
+                "seq.get_item"
+              ]
+            },
+            {
+              "symbol": "List.head",
+              "concepts": [
+                "seq.head"
+              ]
+            },
+            {
+              "symbol": "List.intersperse",
+              "concepts": [
+                "seq.intersperse"
+              ]
+            },
+            {
+              "symbol": "List.isEmpty",
+              "concepts": [
+                "seq.is_empty"
+              ]
+            },
+            {
+              "symbol": "List.last",
+              "concepts": [
+                "seq.last"
+              ]
+            },
+            {
+              "symbol": "List.length",
+              "concepts": [
+                "seq.length"
+              ]
+            },
+            {
+              "symbol": "List.length32",
+              "concepts": [
+                "seq.length"
+              ]
+            },
+            {
+              "symbol": "List.map",
+              "concepts": [
+                "seq.map"
+              ]
+            },
+            {
+              "symbol": "List.mapi",
+              "concepts": [
+                "seq.mapi"
+              ]
+            },
+            {
+              "symbol": "List.maxBy",
+              "concepts": [
+                "seq.max_by"
+              ]
+            },
+            {
+              "symbol": "List.minBy",
+              "concepts": [
+                "seq.min_by"
+              ]
+            },
+            {
+              "symbol": "List.partition",
+              "concepts": [
+                "seq.partition"
+              ]
+            },
+            {
+              "symbol": "List.productWith",
+              "concepts": [
+                "seq.product"
+              ]
+            },
+            {
+              "symbol": "List.repeat",
+              "concepts": [
+                "seq.repeat"
+              ]
+            },
+            {
+              "symbol": "List.repeat32",
+              "concepts": [
+                "seq.repeat"
+              ]
+            },
+            {
+              "symbol": "List.reverse",
+              "concepts": [
+                "seq.reverse"
+              ]
+            },
+            {
+              "symbol": "List.reverseAppend",
+              "concepts": [
+                "seq.rev_append"
+              ]
+            },
+            {
+              "symbol": "List.scanLeft",
+              "concepts": [
+                "seq.scan_left"
+              ]
+            },
+            {
+              "symbol": "List.sortBy",
+              "concepts": [
+                "seq.sort_by"
+              ]
+            },
+            {
+              "symbol": "List.span",
+              "concepts": [
+                "seq.span"
+              ]
+            },
+            {
+              "symbol": "List.splitAt",
+              "concepts": [
+                "seq.split_at"
+              ]
+            },
+            {
+              "symbol": "List.splitAt32",
+              "concepts": [
+                "seq.split_at"
+              ]
+            },
+            {
+              "symbol": "List.sumWith",
+              "concepts": [
+                "seq.sum"
+              ]
+            },
+            {
+              "symbol": "List.tabulate",
+              "concepts": [
+                "seq.tabulate"
+              ]
+            },
+            {
+              "symbol": "List.tabulate32",
+              "concepts": [
+                "seq.tabulate"
+              ]
+            },
+            {
+              "symbol": "List.tail",
+              "concepts": [
+                "seq.tail"
+              ]
+            },
+            {
+              "symbol": "List.take",
+              "concepts": [
+                "seq.take"
+              ]
+            },
+            {
+              "symbol": "List.take32",
+              "concepts": [
+                "seq.take"
+              ]
+            },
+            {
+              "symbol": "List.takeWhile",
+              "concepts": [
+                "seq.take_while"
+              ]
+            },
+            {
+              "symbol": "List.transpose",
+              "concepts": [
+                "seq.transpose"
+              ]
+            },
+            {
+              "symbol": "List.unfold",
+              "concepts": [
+                "seq.unfold"
+              ]
+            },
+            {
+              "symbol": "List.windows",
+              "concepts": [
+                "seq.windows"
+              ]
+            },
+            {
+              "symbol": "List.zipWith",
+              "concepts": [
+                "seq.zip_with"
+              ]
+            }
+          ],
+          "missingItems": [
+            "List.Generator",
+            "List.annotate",
+            "List.collect",
+            "List.collectWith",
+            "List.compareWith",
+            "List.generate",
+            "List.generateState",
+            "List.lengthWith",
+            "List.repeatWith",
+            "List.splitAtWith",
+            "List.tabulateWith",
+            "List.toString",
+            "List.toStringRender",
+            "List.traverse",
+            "List.validCount32"
+          ]
+        },
+        {
+          "name": "ListPair",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/list-pair",
+          "total": 9,
+          "covered": 3,
+          "percent": 33.3,
+          "coveredItems": [
+            {
+              "symbol": "ListPair.map",
+              "concepts": [
+                "seq.zip_with"
+              ]
+            },
+            {
+              "symbol": "ListPair.unzip",
+              "concepts": [
+                "seq.unzip"
+              ]
+            },
+            {
+              "symbol": "ListPair.zip",
+              "concepts": [
+                "seq.zip"
+              ]
+            }
+          ],
+          "missingItems": [
+            "ListPair.all",
+            "ListPair.exists",
+            "ListPair.foldLeft",
+            "ListPair.foldRight",
+            "ListPair.forEach",
+            "ListPair.traverse"
+          ]
+        },
+        {
+          "name": "Map",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/map",
+          "total": 24,
+          "covered": 19,
+          "percent": 79.2,
+          "coveredItems": [
+            {
+              "symbol": "Map.empty",
+              "concepts": [
+                "map.empty"
+              ]
+            },
+            {
+              "symbol": "Map.filter",
+              "concepts": [
+                "map.filter"
+              ]
+            },
+            {
+              "symbol": "Map.foldLeft",
+              "concepts": [
+                "map.fold_left"
+              ]
+            },
+            {
+              "symbol": "Map.fromList",
+              "concepts": [
+                "map.from_list"
+              ]
+            },
+            {
+              "symbol": "Map.get",
+              "concepts": [
+                "map.get"
+              ]
+            },
+            {
+              "symbol": "Map.has",
+              "concepts": [
+                "map.has"
+              ]
+            },
+            {
+              "symbol": "Map.isEmpty",
+              "concepts": [
+                "map.is_empty"
+              ]
+            },
+            {
+              "symbol": "Map.keys",
+              "concepts": [
+                "map.keys"
+              ]
+            },
+            {
+              "symbol": "Map.map",
+              "concepts": [
+                "map.map"
+              ]
+            },
+            {
+              "symbol": "Map.mapWithKey",
+              "concepts": [
+                "map.map"
+              ]
+            },
+            {
+              "symbol": "Map.maxEntry",
+              "concepts": [
+                "map.max_entry"
+              ]
+            },
+            {
+              "symbol": "Map.minEntry",
+              "concepts": [
+                "map.min_entry"
+              ]
+            },
+            {
+              "symbol": "Map.remove",
+              "concepts": [
+                "map.remove"
+              ]
+            },
+            {
+              "symbol": "Map.set",
+              "concepts": [
+                "map.set"
+              ]
+            },
+            {
+              "symbol": "Map.size",
+              "concepts": [
+                "map.size"
+              ]
+            },
+            {
+              "symbol": "Map.toList",
+              "concepts": [
+                "map.to_list"
+              ]
+            },
+            {
+              "symbol": "Map.union",
+              "concepts": [
+                "map.union"
+              ]
+            },
+            {
+              "symbol": "Map.update",
+              "concepts": [
+                "map.update"
+              ]
+            },
+            {
+              "symbol": "Map.values",
+              "concepts": [
+                "map.values"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Map.debugHeight",
+            "Map.foldRight",
+            "Map.numberCompare",
+            "Map.singleton",
+            "Map.unionWith"
+          ]
+        },
+        {
+          "name": "Queue",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/queue",
+          "total": 8,
+          "covered": 6,
+          "percent": 75,
+          "coveredItems": [
+            {
+              "symbol": "Queue.empty",
+              "concepts": [
+                "queue.empty"
+              ]
+            },
+            {
+              "symbol": "Queue.isEmpty",
+              "concepts": [
+                "queue.is_empty"
+              ]
+            },
+            {
+              "symbol": "Queue.length",
+              "concepts": [
+                "queue.length"
+              ]
+            },
+            {
+              "symbol": "Queue.peek",
+              "concepts": [
+                "queue.peek"
+              ]
+            },
+            {
+              "symbol": "Queue.pop",
+              "concepts": [
+                "queue.pop"
+              ]
+            },
+            {
+              "symbol": "Queue.push",
+              "concepts": [
+                "queue.push"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Queue.fromList",
+            "Queue.toList"
+          ]
+        },
+        {
+          "name": "Set",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/set",
+          "total": 18,
+          "covered": 13,
+          "percent": 72.2,
+          "coveredItems": [
+            {
+              "symbol": "Set.add",
+              "concepts": [
+                "set.add"
+              ]
+            },
+            {
+              "symbol": "Set.diff",
+              "concepts": [
+                "set.diff"
+              ]
+            },
+            {
+              "symbol": "Set.empty",
+              "concepts": [
+                "set.empty"
+              ]
+            },
+            {
+              "symbol": "Set.filter",
+              "concepts": [
+                "set.filter"
+              ]
+            },
+            {
+              "symbol": "Set.fromList",
+              "concepts": [
+                "set.from_list"
+              ]
+            },
+            {
+              "symbol": "Set.has",
+              "concepts": [
+                "set.has"
+              ]
+            },
+            {
+              "symbol": "Set.intersect",
+              "concepts": [
+                "set.intersect"
+              ]
+            },
+            {
+              "symbol": "Set.isEmpty",
+              "concepts": [
+                "set.is_empty"
+              ]
+            },
+            {
+              "symbol": "Set.isSubset",
+              "concepts": [
+                "set.is_subset"
+              ]
+            },
+            {
+              "symbol": "Set.remove",
+              "concepts": [
+                "set.remove"
+              ]
+            },
+            {
+              "symbol": "Set.size",
+              "concepts": [
+                "set.size"
+              ]
+            },
+            {
+              "symbol": "Set.toList",
+              "concepts": [
+                "set.to_list"
+              ]
+            },
+            {
+              "symbol": "Set.union",
+              "concepts": [
+                "set.union"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Set.foldLeft",
+            "Set.foldRight",
+            "Set.max",
+            "Set.min",
+            "Set.singleton"
+          ]
+        },
+        {
+          "name": "Vector",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/vector",
+          "total": 21,
+          "covered": 15,
+          "percent": 71.4,
+          "coveredItems": [
+            {
+              "symbol": "Vector.all",
+              "concepts": [
+                "seq.all"
+              ]
+            },
+            {
+              "symbol": "Vector.at",
+              "concepts": [
+                "seq.at"
+              ]
+            },
+            {
+              "symbol": "Vector.concat",
+              "concepts": [
+                "seq.concat"
+              ]
+            },
+            {
+              "symbol": "Vector.exists",
+              "concepts": [
+                "seq.exists"
+              ]
+            },
+            {
+              "symbol": "Vector.find",
+              "concepts": [
+                "seq.find"
+              ]
+            },
+            {
+              "symbol": "Vector.foldLeft",
+              "concepts": [
+                "seq.fold_left"
+              ]
+            },
+            {
+              "symbol": "Vector.foldLefti",
+              "concepts": [
+                "seq.fold_lefti"
+              ]
+            },
+            {
+              "symbol": "Vector.foldRight",
+              "concepts": [
+                "seq.fold_right"
+              ]
+            },
+            {
+              "symbol": "Vector.forEach",
+              "concepts": [
+                "seq.for_each"
+              ]
+            },
+            {
+              "symbol": "Vector.fromList",
+              "concepts": [
+                "vec.from_list"
+              ]
+            },
+            {
+              "symbol": "Vector.length",
+              "concepts": [
+                "seq.length"
+              ]
+            },
+            {
+              "symbol": "Vector.map",
+              "concepts": [
+                "seq.map"
+              ]
+            },
+            {
+              "symbol": "Vector.mapi",
+              "concepts": [
+                "seq.mapi"
+              ]
+            },
+            {
+              "symbol": "Vector.tabulate",
+              "concepts": [
+                "seq.tabulate"
+              ]
+            },
+            {
+              "symbol": "Vector.toList",
+              "concepts": [
+                "vec.to_list"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Vector.compareWith",
+            "Vector.findi",
+            "Vector.foldRighti",
+            "Vector.forEachi",
+            "Vector.maxLen",
+            "Vector.update"
+          ]
+        },
+        {
+          "name": "VectorSlice",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/vector-slice",
+          "total": 23,
+          "covered": 1,
+          "percent": 4.3,
+          "coveredItems": [
+            {
+              "symbol": "VectorSlice.getItem",
+              "concepts": [
+                "seq.get_item"
+              ]
+            }
+          ],
+          "missingItems": [
+            "VectorSlice.all",
+            "VectorSlice.at",
+            "VectorSlice.base",
+            "VectorSlice.compareWith",
+            "VectorSlice.concat",
+            "VectorSlice.exists",
+            "VectorSlice.find",
+            "VectorSlice.findi",
+            "VectorSlice.foldLeft",
+            "VectorSlice.foldLefti",
+            "VectorSlice.foldRight",
+            "VectorSlice.foldRighti",
+            "VectorSlice.forEach",
+            "VectorSlice.forEachi",
+            "VectorSlice.full",
+            "VectorSlice.isEmpty",
+            "VectorSlice.length",
+            "VectorSlice.map",
+            "VectorSlice.mapi",
+            "VectorSlice.slice",
+            "VectorSlice.subslice",
+            "VectorSlice.vector"
+          ]
+        },
+        {
+          "name": "Word8Vector",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/word8-vector",
+          "total": 10,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Word8Vector.at",
+            "Word8Vector.concat",
+            "Word8Vector.empty",
+            "Word8Vector.fromList",
+            "Word8Vector.length",
+            "Word8Vector.mapi",
+            "Word8Vector.tabulate",
+            "Word8Vector.toList",
+            "Word8Vector.unfoldN",
+            "Word8Vector.update"
+          ]
+        },
+        {
+          "name": "Word8VectorSlice",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/word8-vector-slice",
+          "total": 9,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Word8VectorSlice.at",
+            "Word8VectorSlice.base",
+            "Word8VectorSlice.concat",
+            "Word8VectorSlice.full",
+            "Word8VectorSlice.isEmpty",
+            "Word8VectorSlice.length",
+            "Word8VectorSlice.slice",
+            "Word8VectorSlice.subslice",
+            "Word8VectorSlice.vector"
+          ]
+        },
+        {
+          "name": "Bytes",
+          "scope": "basis",
+          "docUrl": "https://workman.petplay.fi/#/api/basis-bytes",
+          "total": 16,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Bytes.at",
+            "Bytes.compare",
+            "Bytes.compareWith",
+            "Bytes.fields",
+            "Bytes.isPrefix",
+            "Bytes.isSubstring",
+            "Bytes.isSuffix",
+            "Bytes.length",
+            "Bytes.next",
+            "Bytes.peek",
+            "Bytes.position",
+            "Bytes.reader",
+            "Bytes.slice",
+            "Bytes.splitAt",
+            "Bytes.trim",
+            "Bytes.validate"
+          ]
+        },
+        {
+          "name": "Char",
+          "scope": "basis",
+          "docUrl": "https://workman.petplay.fi/#/api/basis-char",
+          "total": 31,
+          "covered": 15,
+          "percent": 48.4,
+          "coveredItems": [
+            {
+              "symbol": "Char.fromCode",
+              "concepts": [
+                "char.from_code"
+              ]
+            },
+            {
+              "symbol": "Char.isAlpha",
+              "concepts": [
+                "char.is_alpha"
+              ]
+            },
+            {
+              "symbol": "Char.isAlphaNum",
+              "concepts": [
+                "char.is_alnum"
+              ]
+            },
+            {
+              "symbol": "Char.isAscii",
+              "concepts": [
+                "char.is_ascii"
+              ]
+            },
+            {
+              "symbol": "Char.isCntrl",
+              "concepts": [
+                "char.is_cntrl"
+              ]
+            },
+            {
+              "symbol": "Char.isDigit",
+              "concepts": [
+                "char.is_digit"
+              ]
+            },
+            {
+              "symbol": "Char.isHexDigit",
+              "concepts": [
+                "char.is_hex_digit"
+              ]
+            },
+            {
+              "symbol": "Char.isLower",
+              "concepts": [
+                "char.is_lower"
+              ]
+            },
+            {
+              "symbol": "Char.isPrint",
+              "concepts": [
+                "char.is_print"
+              ]
+            },
+            {
+              "symbol": "Char.isPunct",
+              "concepts": [
+                "char.is_punct"
+              ]
+            },
+            {
+              "symbol": "Char.isSpace",
+              "concepts": [
+                "char.is_space"
+              ]
+            },
+            {
+              "symbol": "Char.isUpper",
+              "concepts": [
+                "char.is_upper"
+              ]
+            },
+            {
+              "symbol": "Char.toCode",
+              "concepts": [
+                "char.to_code"
+              ]
+            },
+            {
+              "symbol": "Char.toLower",
+              "concepts": [
+                "char.to_lower"
+              ]
+            },
+            {
+              "symbol": "Char.toUpper",
+              "concepts": [
+                "char.to_upper"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Char.byteChars",
+            "Char.compareAscii",
+            "Char.contains",
+            "Char.convert",
+            "Char.isAsciiChars",
+            "Char.isCntrlChars",
+            "Char.isDigitChars",
+            "Char.isGraph",
+            "Char.isGraphChars",
+            "Char.isLowerChars",
+            "Char.isPrintChars",
+            "Char.isSpaceChars",
+            "Char.isUpperChars",
+            "Char.lower",
+            "Char.member",
+            "Char.upper"
+          ]
+        },
+        {
+          "name": "Source",
+          "scope": "basis",
+          "docUrl": "https://workman.petplay.fi/#/api/basis-source",
+          "total": 8,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Source.at",
+            "Source.boundary",
+            "Source.build",
+            "Source.fromBytes",
+            "Source.fromNative",
+            "Source.join",
+            "Source.length",
+            "Source.slice"
+          ]
+        },
+        {
+          "name": "Unicode",
+          "scope": "basis",
+          "docUrl": "https://workman.petplay.fi/#/api/basis-unicode",
+          "total": 4,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Unicode.encodeCodes",
+            "Unicode.isScalar",
+            "Unicode.scalarError",
+            "Unicode.split"
+          ]
+        },
+        {
+          "name": "Utf16",
+          "scope": "basis",
+          "docUrl": "https://workman.petplay.fi/#/api/basis-utf16",
+          "total": 6,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Utf16.decode",
+            "Utf16.decodeOne",
+            "Utf16.encode",
+            "Utf16.encodeOne",
+            "Utf16.readUnit",
+            "Utf16.unitCodes"
+          ]
+        },
+        {
+          "name": "Utf8",
+          "scope": "basis",
+          "docUrl": "https://workman.petplay.fi/#/api/basis-utf8",
+          "total": 4,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Utf8.decode",
+            "Utf8.decodeOne",
+            "Utf8.encode",
+            "Utf8.encodeOne"
+          ]
+        },
+        {
+          "name": "Byte",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/byte",
+          "total": 2,
+          "covered": 2,
+          "percent": 100,
+          "coveredItems": [
+            {
+              "symbol": "Byte.bytesToString",
+              "concepts": [
+                "str.from_bytes"
+              ]
+            },
+            {
+              "symbol": "Byte.stringToBytes",
+              "concepts": [
+                "str.to_bytes"
+              ]
+            }
+          ],
+          "missingItems": []
+        },
+        {
+          "name": "String",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/string",
+          "total": 31,
+          "covered": 24,
+          "percent": 77.4,
+          "coveredItems": [
+            {
+              "symbol": "String.compare",
+              "concepts": [
+                "str.compare"
+              ]
+            },
+            {
+              "symbol": "String.concat",
+              "concepts": [
+                "str.concat"
+              ]
+            },
+            {
+              "symbol": "String.concatWith",
+              "concepts": [
+                "str.join"
+              ]
+            },
+            {
+              "symbol": "String.fields",
+              "concepts": [
+                "str.fields"
+              ]
+            },
+            {
+              "symbol": "String.fromChar",
+              "concepts": [
+                "str.from_char"
+              ]
+            },
+            {
+              "symbol": "String.isPrefix",
+              "concepts": [
+                "str.starts_with"
+              ]
+            },
+            {
+              "symbol": "String.isSubstring",
+              "concepts": [
+                "str.contains"
+              ]
+            },
+            {
+              "symbol": "String.isSuffix",
+              "concepts": [
+                "str.ends_with"
+              ]
+            },
+            {
+              "symbol": "String.lines",
+              "concepts": [
+                "str.lines"
+              ]
+            },
+            {
+              "symbol": "String.map",
+              "concepts": [
+                "str.map"
+              ]
+            },
+            {
+              "symbol": "String.replace",
+              "concepts": [
+                "str.replace"
+              ]
+            },
+            {
+              "symbol": "String.size",
+              "concepts": [
+                "str.size"
+              ]
+            },
+            {
+              "symbol": "String.size32",
+              "concepts": [
+                "str.size"
+              ]
+            },
+            {
+              "symbol": "String.split",
+              "concepts": [
+                "str.split"
+              ]
+            },
+            {
+              "symbol": "String.str",
+              "concepts": [
+                "str.from_char"
+              ]
+            },
+            {
+              "symbol": "String.stripPrefix",
+              "concepts": [
+                "str.strip_prefix"
+              ]
+            },
+            {
+              "symbol": "String.stripSuffix",
+              "concepts": [
+                "str.strip_suffix"
+              ]
+            },
+            {
+              "symbol": "String.substring",
+              "concepts": [
+                "str.substring"
+              ]
+            },
+            {
+              "symbol": "String.substring32",
+              "concepts": [
+                "str.substring"
+              ]
+            },
+            {
+              "symbol": "String.toList",
+              "concepts": [
+                "str.explode"
+              ]
+            },
+            {
+              "symbol": "String.tokens",
+              "concepts": [
+                "str.tokens"
+              ]
+            },
+            {
+              "symbol": "String.trimEnd",
+              "concepts": [
+                "str.trim_end"
+              ]
+            },
+            {
+              "symbol": "String.trimSpace",
+              "concepts": [
+                "str.trim_space"
+              ]
+            },
+            {
+              "symbol": "String.trimStart",
+              "concepts": [
+                "str.trim_start"
+              ]
+            }
+          ],
+          "missingItems": [
+            "String.extract",
+            "String.extract32",
+            "String.fromNative",
+            "String.isSubsequence",
+            "String.toNative",
+            "String.translate",
+            "String.trim"
+          ]
+        },
+        {
+          "name": "StringCvt",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/string-cvt",
+          "total": 10,
+          "covered": 5,
+          "percent": 50,
+          "coveredItems": [
+            {
+              "symbol": "StringCvt.padLeft",
+              "concepts": [
+                "str.pad_left"
+              ]
+            },
+            {
+              "symbol": "StringCvt.padLeft32",
+              "concepts": [
+                "str.pad_left"
+              ]
+            },
+            {
+              "symbol": "StringCvt.padRight",
+              "concepts": [
+                "str.pad_right"
+              ]
+            },
+            {
+              "symbol": "StringCvt.padRight32",
+              "concepts": [
+                "str.pad_right"
+              ]
+            },
+            {
+              "symbol": "StringCvt.repeat32",
+              "concepts": [
+                "str.repeat"
+              ]
+            }
+          ],
+          "missingItems": [
+            "StringCvt.pad32",
+            "StringCvt.padTextLeft",
+            "StringCvt.padTextLeft32",
+            "StringCvt.padTextRight",
+            "StringCvt.padTextRight32"
+          ]
+        },
+        {
+          "name": "Text",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/text",
+          "total": 28,
+          "covered": 23,
+          "percent": 82.1,
+          "coveredItems": [
+            {
+              "symbol": "Text.compare",
+              "concepts": [
+                "str.compare"
+              ]
+            },
+            {
+              "symbol": "Text.explode",
+              "concepts": [
+                "str.explode"
+              ]
+            },
+            {
+              "symbol": "Text.fields",
+              "concepts": [
+                "str.fields"
+              ]
+            },
+            {
+              "symbol": "Text.fromUtf8",
+              "concepts": [
+                "str.from_bytes"
+              ]
+            },
+            {
+              "symbol": "Text.implode",
+              "concepts": [
+                "str.implode"
+              ]
+            },
+            {
+              "symbol": "Text.isPrefix",
+              "concepts": [
+                "str.starts_with"
+              ]
+            },
+            {
+              "symbol": "Text.isSubstring",
+              "concepts": [
+                "str.contains"
+              ]
+            },
+            {
+              "symbol": "Text.isSuffix",
+              "concepts": [
+                "str.ends_with"
+              ]
+            },
+            {
+              "symbol": "Text.lines",
+              "concepts": [
+                "str.lines"
+              ]
+            },
+            {
+              "symbol": "Text.map",
+              "concepts": [
+                "str.map"
+              ]
+            },
+            {
+              "symbol": "Text.replace",
+              "concepts": [
+                "str.replace"
+              ]
+            },
+            {
+              "symbol": "Text.size",
+              "concepts": [
+                "str.size"
+              ]
+            },
+            {
+              "symbol": "Text.size32",
+              "concepts": [
+                "str.size"
+              ]
+            },
+            {
+              "symbol": "Text.split",
+              "concepts": [
+                "str.split"
+              ]
+            },
+            {
+              "symbol": "Text.str",
+              "concepts": [
+                "str.from_char"
+              ]
+            },
+            {
+              "symbol": "Text.stripPrefix",
+              "concepts": [
+                "str.strip_prefix"
+              ]
+            },
+            {
+              "symbol": "Text.stripSuffix",
+              "concepts": [
+                "str.strip_suffix"
+              ]
+            },
+            {
+              "symbol": "Text.substring",
+              "concepts": [
+                "str.substring"
+              ]
+            },
+            {
+              "symbol": "Text.toUtf8",
+              "concepts": [
+                "str.to_bytes"
+              ]
+            },
+            {
+              "symbol": "Text.tokens",
+              "concepts": [
+                "str.tokens"
+              ]
+            },
+            {
+              "symbol": "Text.trimEnd",
+              "concepts": [
+                "str.trim_end"
+              ]
+            },
+            {
+              "symbol": "Text.trimSpace",
+              "concepts": [
+                "str.trim_space"
+              ]
+            },
+            {
+              "symbol": "Text.trimStart",
+              "concepts": [
+                "str.trim_start"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Text.extract",
+            "Text.extract32",
+            "Text.substring32",
+            "Text.translate",
+            "Text.trim"
+          ]
+        },
+        {
+          "name": "Natural",
+          "scope": "basis",
+          "docUrl": "https://workman.petplay.fi/#/api/basis-natural",
+          "total": 4,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Natural.divide",
+            "Natural.isValid",
+            "Natural.split",
+            "Natural.toString"
+          ]
+        },
+        {
+          "name": "Numeric",
+          "scope": "basis",
+          "docUrl": "https://workman.petplay.fi/#/api/basis-numeric",
+          "total": 1,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Numeric.Arithmetic"
+          ]
+        },
+        {
+          "name": "Int32",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/int32",
+          "total": 28,
+          "covered": 13,
+          "percent": 46.4,
+          "coveredItems": [
+            {
+              "symbol": "Int32.abs",
+              "concepts": [
+                "int.abs"
+              ]
+            },
+            {
+              "symbol": "Int32.clamp",
+              "concepts": [
+                "int.clamp"
+              ]
+            },
+            {
+              "symbol": "Int32.compare",
+              "concepts": [
+                "int.compare"
+              ]
+            },
+            {
+              "symbol": "Int32.fromString",
+              "concepts": [
+                "int.parse"
+              ]
+            },
+            {
+              "symbol": "Int32.gcd",
+              "concepts": [
+                "int.gcd"
+              ]
+            },
+            {
+              "symbol": "Int32.lcm",
+              "concepts": [
+                "int.lcm"
+              ]
+            },
+            {
+              "symbol": "Int32.max",
+              "concepts": [
+                "int.max"
+              ]
+            },
+            {
+              "symbol": "Int32.min",
+              "concepts": [
+                "int.min"
+              ]
+            },
+            {
+              "symbol": "Int32.pow",
+              "concepts": [
+                "int.pow"
+              ]
+            },
+            {
+              "symbol": "Int32.range",
+              "concepts": [
+                "int.range"
+              ]
+            },
+            {
+              "symbol": "Int32.rem",
+              "concepts": [
+                "int.rem"
+              ]
+            },
+            {
+              "symbol": "Int32.sign",
+              "concepts": [
+                "int.sign"
+              ]
+            },
+            {
+              "symbol": "Int32.toString",
+              "concepts": [
+                "int.to_string"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Int32.carrier",
+            "Int32.checkedAdd",
+            "Int32.checkedMul",
+            "Int32.checkedSub",
+            "Int32.complete",
+            "Int32.digits",
+            "Int32.foldRange",
+            "Int32.fromReal64",
+            "Int32.math",
+            "Int32.maximum",
+            "Int32.minimum",
+            "Int32.parseDecimal",
+            "Int32.parseNatural",
+            "Int32.signed",
+            "Int32.toReal64"
+          ]
+        },
+        {
+          "name": "Int64",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/int64",
+          "total": 29,
+          "covered": 13,
+          "percent": 44.8,
+          "coveredItems": [
+            {
+              "symbol": "Int64.abs",
+              "concepts": [
+                "int.abs"
+              ]
+            },
+            {
+              "symbol": "Int64.clamp",
+              "concepts": [
+                "int.clamp"
+              ]
+            },
+            {
+              "symbol": "Int64.compare",
+              "concepts": [
+                "int.compare"
+              ]
+            },
+            {
+              "symbol": "Int64.fromString",
+              "concepts": [
+                "int.parse"
+              ]
+            },
+            {
+              "symbol": "Int64.gcd",
+              "concepts": [
+                "int.gcd"
+              ]
+            },
+            {
+              "symbol": "Int64.lcm",
+              "concepts": [
+                "int.lcm"
+              ]
+            },
+            {
+              "symbol": "Int64.max",
+              "concepts": [
+                "int.max"
+              ]
+            },
+            {
+              "symbol": "Int64.min",
+              "concepts": [
+                "int.min"
+              ]
+            },
+            {
+              "symbol": "Int64.pow",
+              "concepts": [
+                "int.pow"
+              ]
+            },
+            {
+              "symbol": "Int64.range",
+              "concepts": [
+                "int.range"
+              ]
+            },
+            {
+              "symbol": "Int64.rem",
+              "concepts": [
+                "int.rem"
+              ]
+            },
+            {
+              "symbol": "Int64.sign",
+              "concepts": [
+                "int.sign"
+              ]
+            },
+            {
+              "symbol": "Int64.toString",
+              "concepts": [
+                "int.to_string"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Int64.carrier",
+            "Int64.checkedAdd",
+            "Int64.checkedMul",
+            "Int64.checkedSub",
+            "Int64.div",
+            "Int64.foldRange",
+            "Int64.fromInt32",
+            "Int64.fromReal64",
+            "Int64.math",
+            "Int64.maximum",
+            "Int64.minimum",
+            "Int64.mod",
+            "Int64.parseDecimal",
+            "Int64.parseNatural",
+            "Int64.toInt32",
+            "Int64.toReal64"
+          ]
+        },
+        {
+          "name": "Math",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/math",
+          "total": 17,
+          "covered": 8,
+          "percent": 47.1,
+          "coveredItems": [
+            {
+              "symbol": "Math.cos",
+              "concepts": [
+                "float.cos"
+              ]
+            },
+            {
+              "symbol": "Math.exp",
+              "concepts": [
+                "float.exp"
+              ]
+            },
+            {
+              "symbol": "Math.ln",
+              "concepts": [
+                "float.ln"
+              ]
+            },
+            {
+              "symbol": "Math.log10",
+              "concepts": [
+                "float.log10"
+              ]
+            },
+            {
+              "symbol": "Math.pow",
+              "concepts": [
+                "int.pow"
+              ]
+            },
+            {
+              "symbol": "Math.sin",
+              "concepts": [
+                "float.sin"
+              ]
+            },
+            {
+              "symbol": "Math.sqrt",
+              "concepts": [
+                "float.sqrt"
+              ]
+            },
+            {
+              "symbol": "Math.tan",
+              "concepts": [
+                "float.tan"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Math.acos",
+            "Math.asin",
+            "Math.atan",
+            "Math.atan2",
+            "Math.cosh",
+            "Math.e",
+            "Math.pi",
+            "Math.sinh",
+            "Math.tanh"
+          ]
+        },
+        {
+          "name": "Real32",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/real32",
+          "total": 9,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Real32.add",
+            "Real32.carrier",
+            "Real32.div",
+            "Real32.fromReal64",
+            "Real32.math",
+            "Real32.mul",
+            "Real32.neg",
+            "Real32.sub",
+            "Real32.toReal64"
+          ]
+        },
+        {
+          "name": "Real64",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/real64",
+          "total": 40,
+          "covered": 13,
+          "percent": 32.5,
+          "coveredItems": [
+            {
+              "symbol": "Real64.abs",
+              "concepts": [
+                "int.abs",
+                "float.abs"
+              ]
+            },
+            {
+              "symbol": "Real64.ceil",
+              "concepts": [
+                "float.ceil"
+              ]
+            },
+            {
+              "symbol": "Real64.floor",
+              "concepts": [
+                "float.floor"
+              ]
+            },
+            {
+              "symbol": "Real64.isFinite",
+              "concepts": [
+                "float.is_finite"
+              ]
+            },
+            {
+              "symbol": "Real64.isNan",
+              "concepts": [
+                "float.is_nan"
+              ]
+            },
+            {
+              "symbol": "Real64.max",
+              "concepts": [
+                "int.max"
+              ]
+            },
+            {
+              "symbol": "Real64.min",
+              "concepts": [
+                "int.min"
+              ]
+            },
+            {
+              "symbol": "Real64.realCeil",
+              "concepts": [
+                "float.ceil"
+              ]
+            },
+            {
+              "symbol": "Real64.realFloor",
+              "concepts": [
+                "float.floor"
+              ]
+            },
+            {
+              "symbol": "Real64.realRound",
+              "concepts": [
+                "float.round"
+              ]
+            },
+            {
+              "symbol": "Real64.realTrunc",
+              "concepts": [
+                "float.trunc"
+              ]
+            },
+            {
+              "symbol": "Real64.round",
+              "concepts": [
+                "float.round"
+              ]
+            },
+            {
+              "symbol": "Real64.trunc",
+              "concepts": [
+                "float.trunc"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Real64.ManExp",
+            "Real64.Split",
+            "Real64.carrier",
+            "Real64.checkFloat",
+            "Real64.compare",
+            "Real64.copySign",
+            "Real64.equal",
+            "Real64.fromManExp",
+            "Real64.isNormal",
+            "Real64.math",
+            "Real64.maxFinite",
+            "Real64.minNormalPos",
+            "Real64.minPos",
+            "Real64.negInf",
+            "Real64.nextAfter",
+            "Real64.posInf",
+            "Real64.precision",
+            "Real64.radix",
+            "Real64.realMod",
+            "Real64.rem",
+            "Real64.sameSign",
+            "Real64.sign",
+            "Real64.signBit",
+            "Real64.split",
+            "Real64.toManExp",
+            "Real64.toString",
+            "Real64.unordered"
+          ]
+        },
+        {
+          "name": "Word16",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/word16",
+          "total": 17,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Word16.add",
+            "Word16.andb",
+            "Word16.carrier",
+            "Word16.div",
+            "Word16.fromReal64",
+            "Word16.math",
+            "Word16.mod",
+            "Word16.mul",
+            "Word16.notb",
+            "Word16.orb",
+            "Word16.shiftLeft",
+            "Word16.shiftRight",
+            "Word16.shiftRightArithmetic",
+            "Word16.sub",
+            "Word16.toReal64",
+            "Word16.wordSize",
+            "Word16.xorb"
+          ]
+        },
+        {
+          "name": "Word32",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/word32",
+          "total": 17,
+          "covered": 6,
+          "percent": 35.3,
+          "coveredItems": [
+            {
+              "symbol": "Word32.andb",
+              "concepts": [
+                "bit.and"
+              ]
+            },
+            {
+              "symbol": "Word32.notb",
+              "concepts": [
+                "bit.not"
+              ]
+            },
+            {
+              "symbol": "Word32.orb",
+              "concepts": [
+                "bit.or"
+              ]
+            },
+            {
+              "symbol": "Word32.shiftLeft",
+              "concepts": [
+                "bit.shl"
+              ]
+            },
+            {
+              "symbol": "Word32.shiftRight",
+              "concepts": [
+                "bit.shr"
+              ]
+            },
+            {
+              "symbol": "Word32.xorb",
+              "concepts": [
+                "bit.xor"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Word32.add",
+            "Word32.carrier",
+            "Word32.div",
+            "Word32.fromReal64",
+            "Word32.math",
+            "Word32.mod",
+            "Word32.mul",
+            "Word32.shiftRightArithmetic",
+            "Word32.sub",
+            "Word32.toReal64",
+            "Word32.wordSize"
+          ]
+        },
+        {
+          "name": "Word64",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/word64",
+          "total": 17,
+          "covered": 6,
+          "percent": 35.3,
+          "coveredItems": [
+            {
+              "symbol": "Word64.andb",
+              "concepts": [
+                "bit.and"
+              ]
+            },
+            {
+              "symbol": "Word64.notb",
+              "concepts": [
+                "bit.not"
+              ]
+            },
+            {
+              "symbol": "Word64.orb",
+              "concepts": [
+                "bit.or"
+              ]
+            },
+            {
+              "symbol": "Word64.shiftLeft",
+              "concepts": [
+                "bit.shl"
+              ]
+            },
+            {
+              "symbol": "Word64.shiftRight",
+              "concepts": [
+                "bit.shr"
+              ]
+            },
+            {
+              "symbol": "Word64.xorb",
+              "concepts": [
+                "bit.xor"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Word64.add",
+            "Word64.carrier",
+            "Word64.div",
+            "Word64.fromReal64",
+            "Word64.math",
+            "Word64.mod",
+            "Word64.mul",
+            "Word64.shiftRightArithmetic",
+            "Word64.sub",
+            "Word64.toReal64",
+            "Word64.wordSize"
+          ]
+        },
+        {
+          "name": "Word8",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/word8",
+          "total": 17,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Word8.add",
+            "Word8.andb",
+            "Word8.carrier",
+            "Word8.div",
+            "Word8.fromReal64",
+            "Word8.math",
+            "Word8.mod",
+            "Word8.mul",
+            "Word8.notb",
+            "Word8.orb",
+            "Word8.shiftLeft",
+            "Word8.shiftRight",
+            "Word8.shiftRightArithmetic",
+            "Word8.sub",
+            "Word8.toReal64",
+            "Word8.wordSize",
+            "Word8.xorb"
+          ]
+        },
+        {
+          "name": "Binary",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/binary",
+          "total": 32,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Binary.Cursor",
+            "Binary.asciiZ",
+            "Binary.bounds",
+            "Binary.cursor",
+            "Binary.cursorAt",
+            "Binary.f32be",
+            "Binary.f32le",
+            "Binary.f64be",
+            "Binary.f64le",
+            "Binary.position",
+            "Binary.readF32be",
+            "Binary.readF32le",
+            "Binary.readF64be",
+            "Binary.readF64le",
+            "Binary.readFirst",
+            "Binary.readU16be",
+            "Binary.readU16le",
+            "Binary.readU32be",
+            "Binary.readU32le",
+            "Binary.readU64be",
+            "Binary.readU64le",
+            "Binary.readU8",
+            "Binary.remaining",
+            "Binary.skip",
+            "Binary.take",
+            "Binary.u16be",
+            "Binary.u16le",
+            "Binary.u32be",
+            "Binary.u32le",
+            "Binary.u64be",
+            "Binary.u64le",
+            "Binary.u8"
+          ]
+        },
+        {
+          "name": "PackReal32Big",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/pack-real32-big",
+          "total": 5,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "PackReal32Big.bytesPerElem",
+            "PackReal32Big.isBigEndian",
+            "PackReal32Big.pack",
+            "PackReal32Big.subSlice",
+            "PackReal32Big.subVec"
+          ]
+        },
+        {
+          "name": "PackReal32Little",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/pack-real32-little",
+          "total": 5,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "PackReal32Little.bytesPerElem",
+            "PackReal32Little.isBigEndian",
+            "PackReal32Little.pack",
+            "PackReal32Little.subSlice",
+            "PackReal32Little.subVec"
+          ]
+        },
+        {
+          "name": "PackReal64Big",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/pack-real64-big",
+          "total": 5,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "PackReal64Big.bytesPerElem",
+            "PackReal64Big.isBigEndian",
+            "PackReal64Big.pack",
+            "PackReal64Big.subSlice",
+            "PackReal64Big.subVec"
+          ]
+        },
+        {
+          "name": "PackReal64Little",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/pack-real64-little",
+          "total": 5,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "PackReal64Little.bytesPerElem",
+            "PackReal64Little.isBigEndian",
+            "PackReal64Little.pack",
+            "PackReal64Little.subSlice",
+            "PackReal64Little.subVec"
+          ]
+        },
+        {
+          "name": "PackWord16Big",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/pack-word16-big",
+          "total": 5,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "PackWord16Big.bytesPerElem",
+            "PackWord16Big.isBigEndian",
+            "PackWord16Big.pack",
+            "PackWord16Big.subSlice",
+            "PackWord16Big.subVec"
+          ]
+        },
+        {
+          "name": "PackWord16Little",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/pack-word16-little",
+          "total": 5,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "PackWord16Little.bytesPerElem",
+            "PackWord16Little.isBigEndian",
+            "PackWord16Little.pack",
+            "PackWord16Little.subSlice",
+            "PackWord16Little.subVec"
+          ]
+        },
+        {
+          "name": "PackWord32Big",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/pack-word32-big",
+          "total": 5,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "PackWord32Big.bytesPerElem",
+            "PackWord32Big.isBigEndian",
+            "PackWord32Big.pack",
+            "PackWord32Big.subSlice",
+            "PackWord32Big.subVec"
+          ]
+        },
+        {
+          "name": "PackWord32Little",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/pack-word32-little",
+          "total": 5,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "PackWord32Little.bytesPerElem",
+            "PackWord32Little.isBigEndian",
+            "PackWord32Little.pack",
+            "PackWord32Little.subSlice",
+            "PackWord32Little.subVec"
+          ]
+        },
+        {
+          "name": "PackWord64Big",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/pack-word64-big",
+          "total": 5,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "PackWord64Big.bytesPerElem",
+            "PackWord64Big.isBigEndian",
+            "PackWord64Big.pack",
+            "PackWord64Big.subSlice",
+            "PackWord64Big.subVec"
+          ]
+        },
+        {
+          "name": "PackWord64Little",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/pack-word64-little",
+          "total": 5,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "PackWord64Little.bytesPerElem",
+            "PackWord64Little.isBigEndian",
+            "PackWord64Little.pack",
+            "PackWord64Little.subSlice",
+            "PackWord64Little.subVec"
+          ]
+        },
+        {
+          "name": "Monad",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/monad",
+          "total": 9,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Monad.Applicative",
+            "Monad.Carrier",
+            "Monad.andThen",
+            "Monad.loop",
+            "Monad.map",
+            "Monad.mapErr",
+            "Monad.traverse",
+            "Monad.via",
+            "Monad.viaErr"
+          ]
+        },
+        {
+          "name": "Primitive",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/primitive",
+          "total": 12,
+          "covered": 4,
+          "percent": 33.3,
+          "coveredItems": [
+            {
+              "symbol": "Primitive.concatMap",
+              "concepts": [
+                "seq.flat_map"
+              ]
+            },
+            {
+              "symbol": "Primitive.filterMap",
+              "concepts": [
+                "seq.filter_map"
+              ]
+            },
+            {
+              "symbol": "Primitive.find",
+              "concepts": [
+                "seq.find"
+              ]
+            },
+            {
+              "symbol": "Primitive.findMap",
+              "concepts": [
+                "seq.find_map"
+              ]
+            }
+          ],
+          "missingItems": [
+            "Primitive.Consumer",
+            "Primitive.all",
+            "Primitive.exists",
+            "Primitive.filter",
+            "Primitive.lastOr",
+            "Primitive.map",
+            "Primitive.partition",
+            "Primitive.takeWhile"
+          ]
+        },
+        {
+          "name": "Task",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/task",
+          "total": 19,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Task.all",
+            "Task.andThen",
+            "Task.carrier",
+            "Task.collectList",
+            "Task.fail",
+            "Task.fromCallback",
+            "Task.fromResult",
+            "Task.loop",
+            "Task.map",
+            "Task.map2",
+            "Task.mapErr",
+            "Task.new",
+            "Task.orElse",
+            "Task.race",
+            "Task.recover",
+            "Task.succeed",
+            "Task.traverse",
+            "Task.via",
+            "Task.viaErr"
+          ]
+        },
+        {
+          "name": "Traverse",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/traverse",
+          "total": 1,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Traverse.with"
+          ]
+        },
+        {
+          "name": "Io",
+          "scope": "basis",
+          "docUrl": "https://workman.petplay.fi/#/api/basis-io",
+          "total": 11,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Io.bytes",
+            "Io.canonicalPath",
+            "Io.errorText",
+            "Io.host",
+            "Io.native",
+            "Io.path",
+            "Io.printLine",
+            "Io.readFile",
+            "Io.writeFile",
+            "Io.writeStderr",
+            "Io.writeStdout"
+          ]
+        },
+        {
+          "name": "Path",
+          "scope": "basis",
+          "docUrl": "https://workman.petplay.fi/#/api/basis-path",
+          "total": 1,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Path.dir"
+          ]
+        },
+        {
+          "name": "Process",
+          "scope": "basis",
+          "docUrl": "https://workman.petplay.fi/#/api/basis-process",
+          "total": 9,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Process.arguments",
+            "Process.exit",
+            "Process.failure",
+            "Process.getEnv",
+            "Process.isSuccess",
+            "Process.panic",
+            "Process.success",
+            "Process.system",
+            "Process.terminate"
+          ]
+        },
+        {
+          "name": "Won",
+          "scope": "basis",
+          "docUrl": "https://workman.petplay.fi/#/api/basis-won",
+          "total": 25,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Won.attribute",
+            "Won.blob",
+            "Won.boolean",
+            "Won.decode",
+            "Won.encode",
+            "Won.entries",
+            "Won.get",
+            "Won.index",
+            "Won.indexStep",
+            "Won.items",
+            "Won.keyStep",
+            "Won.lookup",
+            "Won.mismatch",
+            "Won.number",
+            "Won.optional",
+            "Won.pathText",
+            "Won.payload",
+            "Won.problemText",
+            "Won.read",
+            "Won.render",
+            "Won.root",
+            "Won.tagName",
+            "Won.text",
+            "Won.textString",
+            "Won.value"
+          ]
+        },
+        {
+          "name": "Json",
+          "scope": "std",
+          "docUrl": "https://workman.petplay.fi/#/api/json",
+          "total": 25,
+          "covered": 0,
+          "percent": 0,
+          "coveredItems": [],
+          "missingItems": [
+            "Json.at",
+            "Json.boolean",
+            "Json.decode",
+            "Json.decodeBytes",
+            "Json.decodeWithLimit",
+            "Json.encode",
+            "Json.encodeBytes",
+            "Json.entries",
+            "Json.fields",
+            "Json.get",
+            "Json.index",
+            "Json.integer",
+            "Json.isNull",
+            "Json.items",
+            "Json.keys",
+            "Json.nodes",
+            "Json.number",
+            "Json.optional",
+            "Json.pathText",
+            "Json.problemText",
+            "Json.read",
+            "Json.readBytes",
+            "Json.root",
+            "Json.text",
+            "Json.value"
+          ]
+        }
+      ]
+    }
+  ]
+}

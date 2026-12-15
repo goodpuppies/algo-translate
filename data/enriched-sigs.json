@@ -5265,5 +5265,3652 @@
       "doc": "https://smlfamily.github.io/Basis/string-cvt.html#SIG:STRING_CVT.scanString:VAL",
       "lib": "Basis"
     }
+  },
+  "js": {
+    "String.prototype.charCodeAt": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/charCodeAt",
+      "lib": "ES"
+    },
+    "String.prototype.codePointAt": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/codePointAt",
+      "lib": "ES"
+    },
+    "String.fromCharCode": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/fromCharCode",
+      "lib": "ES"
+    },
+    "String.fromCodePoint": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/fromCodePoint",
+      "lib": "ES"
+    },
+    "String.prototype.toLowerCase": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/toLowerCase",
+      "lib": "ES"
+    },
+    "String.prototype.toUpperCase": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/toUpperCase",
+      "lib": "ES"
+    },
+    "Map.prototype.has": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/has",
+      "lib": "ES"
+    },
+    "Map.prototype.set": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/set",
+      "lib": "ES"
+    },
+    "Map.prototype.delete": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/delete",
+      "lib": "ES"
+    },
+    "Set.prototype.has": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set/has",
+      "lib": "ES"
+    },
+    "Set.prototype.add": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set/add",
+      "lib": "ES"
+    },
+    "Map.prototype.get": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/get",
+      "lib": "ES"
+    },
+    "Map.prototype.keys": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/keys",
+      "lib": "ES"
+    },
+    "Map.prototype.values": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/values",
+      "lib": "ES"
+    },
+    "Map.prototype.entries": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/entries",
+      "lib": "ES"
+    },
+    "Set.prototype.delete": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set/delete",
+      "lib": "ES"
+    },
+    "parseInt": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseInt",
+      "lib": "ES"
+    },
+    "Math.abs": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/abs",
+      "lib": "ES"
+    },
+    "Math.min": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min",
+      "lib": "ES"
+    },
+    "Math.max": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max",
+      "lib": "ES"
+    },
+    "Math.pow": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/pow",
+      "lib": "ES"
+    },
+    "Math.sign": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/sign",
+      "lib": "ES"
+    },
+    "Math.floor": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/floor",
+      "lib": "ES"
+    },
+    "Math.ceil": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/ceil",
+      "lib": "ES"
+    },
+    "Math.round": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/round",
+      "lib": "ES"
+    },
+    "Math.trunc": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/trunc",
+      "lib": "ES"
+    },
+    "Math.sqrt": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/sqrt",
+      "lib": "ES"
+    },
+    "Math.exp": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/exp",
+      "lib": "ES"
+    },
+    "Math.log": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/log",
+      "lib": "ES"
+    },
+    "Math.log10": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/log10",
+      "lib": "ES"
+    },
+    "Math.sin": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/sin",
+      "lib": "ES"
+    },
+    "Math.cos": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/cos",
+      "lib": "ES"
+    },
+    "Math.tan": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/tan",
+      "lib": "ES"
+    },
+    "Number.isNaN": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isNaN",
+      "lib": "ES"
+    },
+    "Number.isFinite": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isFinite",
+      "lib": "ES"
+    },
+    "Array.prototype.shift": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift",
+      "lib": "ES"
+    },
+    "Array.prototype.map": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map",
+      "lib": "ES"
+    },
+    "Array.prototype.filter": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter",
+      "lib": "ES"
+    },
+    "Array.prototype.flatMap": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flatMap",
+      "lib": "ES"
+    },
+    "Array.prototype.reduce": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce",
+      "lib": "ES"
+    },
+    "Array.prototype.reduceRight": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduceRight",
+      "lib": "ES"
+    },
+    "Array.prototype.forEach": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach",
+      "lib": "ES"
+    },
+    "Array.prototype.reverse": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reverse",
+      "lib": "ES"
+    },
+    "Array.prototype.flat": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flat",
+      "lib": "ES"
+    },
+    "Array.prototype.at": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/at",
+      "lib": "ES"
+    },
+    "Array.prototype.some": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some",
+      "lib": "ES"
+    },
+    "Array.prototype.every": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every",
+      "lib": "ES"
+    },
+    "Array.prototype.sort": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort",
+      "lib": "ES"
+    },
+    "Array.prototype.toSorted": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/toSorted",
+      "lib": "ES"
+    },
+    "Array.prototype.findIndex": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/findIndex",
+      "lib": "ES"
+    },
+    "Array.prototype.find": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find",
+      "lib": "ES"
+    },
+    "Array.prototype.concat": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat",
+      "lib": "ES"
+    },
+    "Array.from": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from",
+      "lib": "ES"
+    },
+    "Object.groupBy": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/groupBy",
+      "lib": "ES"
+    },
+    "Array.prototype.includes": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes",
+      "lib": "ES"
+    },
+    "Array.prototype.join": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join",
+      "lib": "ES"
+    },
+    "String.prototype.startsWith": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/startsWith",
+      "lib": "ES"
+    },
+    "String.prototype.endsWith": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/endsWith",
+      "lib": "ES"
+    },
+    "String.prototype.includes": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/includes",
+      "lib": "ES"
+    },
+    "String.prototype.split": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split",
+      "lib": "ES"
+    },
+    "String.prototype.trim": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/trim",
+      "lib": "ES"
+    },
+    "String.prototype.replaceAll": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replaceAll",
+      "lib": "ES"
+    },
+    "String.prototype.trimStart": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/trimStart",
+      "lib": "ES"
+    },
+    "String.prototype.trimEnd": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/trimEnd",
+      "lib": "ES"
+    },
+    "String.prototype.padStart": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/padStart",
+      "lib": "ES"
+    },
+    "String.prototype.padEnd": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/padEnd",
+      "lib": "ES"
+    },
+    "String.prototype.slice": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/slice",
+      "lib": "ES"
+    },
+    "String.prototype.localeCompare": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare",
+      "lib": "ES"
+    },
+    "String.prototype.repeat": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/repeat",
+      "lib": "ES"
+    },
+    "String.prototype.indexOf": {
+      "doc": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/indexOf",
+      "lib": "ES"
+    }
+  },
+  "python": {
+    "ord": {
+      "doc": "https://docs.python.org/3/library/functions.html#ord",
+      "sig": "ord(character, /)",
+      "desc": "Return the ordinal value of a character."
+    },
+    "chr": {
+      "doc": "https://docs.python.org/3/library/functions.html#chr",
+      "sig": "chr(i, /)",
+      "desc": "Return a Unicode string of one character with ordinal i; 0 <= i <= 0x10ffff."
+    },
+    "str.isalpha": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.isalpha",
+      "sig": "isalpha(self, /)",
+      "desc": "Return True if the string is an alphabetic string, False otherwise."
+    },
+    "str.isdigit": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.isdigit",
+      "sig": "isdigit(self, /)",
+      "desc": "Return True if the string is a digit string, False otherwise."
+    },
+    "str.isalnum": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.isalnum",
+      "sig": "isalnum(self, /)",
+      "desc": "Return True if the string is an alpha-numeric string, False otherwise."
+    },
+    "str.isspace": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.isspace",
+      "sig": "isspace(self, /)",
+      "desc": "Return True if the string is a whitespace string, False otherwise."
+    },
+    "str.lower": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.lower",
+      "sig": "lower(self, /)",
+      "desc": "Return a copy of the string converted to lowercase."
+    },
+    "str.upper": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.upper",
+      "sig": "upper(self, /)",
+      "desc": "Return a copy of the string converted to uppercase."
+    },
+    "str.isascii": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.isascii",
+      "sig": "isascii(self, /)",
+      "desc": "Return True if all characters in the string are ASCII, False otherwise."
+    },
+    "str.islower": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.islower",
+      "sig": "islower(self, /)",
+      "desc": "Return True if the string is a lowercase string, False otherwise."
+    },
+    "str.isupper": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.isupper",
+      "sig": "isupper(self, /)",
+      "desc": "Return True if the string is an uppercase string, False otherwise."
+    },
+    "str.isprintable": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.isprintable",
+      "sig": "isprintable(self, /)",
+      "desc": "Return True if all characters in the string are printable, False otherwise."
+    },
+    "operator.not_": {
+      "doc": "https://docs.python.org/3/library/operator.html#operator.not_",
+      "sig": "not_(a, /)",
+      "desc": "Same as not a."
+    },
+    "set.add": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#set.add",
+      "sig": "add(self, object, /)",
+      "desc": "Add an element to a set."
+    },
+    "set.difference": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#set.difference",
+      "sig": "difference(self, /, *others)",
+      "desc": "Return a new set with elements in the set that are not in the others."
+    },
+    "set.intersection": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#set.intersection",
+      "sig": "intersection(self, /, *others)",
+      "desc": "Return a new set with elements common to the set and all others."
+    },
+    "dict.get": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#dict.get",
+      "sig": "get(self, key, default=None, /)",
+      "desc": "Return the value for key if key is in the dictionary, else default."
+    },
+    "dict.keys": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#dict.keys",
+      "sig": "keys(self, /)",
+      "desc": "Return a set-like object providing a view on the dict's keys."
+    },
+    "dict.values": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#dict.values",
+      "sig": "values(self, /)",
+      "desc": "Return an object providing a view on the dict's values."
+    },
+    "dict.items": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#dict.items",
+      "sig": "items(self, /)",
+      "desc": "Return a set-like object providing a view on the dict's items."
+    },
+    "set.discard": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#set.discard",
+      "sig": "discard(self, object, /)",
+      "desc": "Remove an element from a set if it is a member."
+    },
+    "set.union": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#set.union",
+      "sig": "union(self, /, *others)",
+      "desc": "Return a new set with elements from the set and all others."
+    },
+    "set.issubset": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#set.issubset",
+      "sig": "issubset(self, other, /)",
+      "desc": "Report whether another set contains this set."
+    },
+    "int": {
+      "doc": "https://docs.python.org/3/library/functions.html#int",
+      "sig": "int([x]) -> integer",
+      "desc": "int(x, base=10) -> integer"
+    },
+    "math.gcd": {
+      "doc": "https://docs.python.org/3/library/math.html#math.gcd",
+      "sig": "gcd(*integers)",
+      "desc": "Greatest Common Divisor."
+    },
+    "math.lcm": {
+      "doc": "https://docs.python.org/3/library/math.html#math.lcm",
+      "sig": "lcm(*integers)",
+      "desc": "Least Common Multiple."
+    },
+    "abs": {
+      "doc": "https://docs.python.org/3/library/functions.html#abs",
+      "sig": "abs(x, /)",
+      "desc": "Return the absolute value of the argument."
+    },
+    "min": {
+      "doc": "https://docs.python.org/3/library/functions.html#min",
+      "sig": "min(iterable, *[, default=obj, key=func]) -> value",
+      "desc": "min(arg1, arg2, *args, *[, key=func]) -> value"
+    },
+    "max": {
+      "doc": "https://docs.python.org/3/library/functions.html#max",
+      "sig": "max(iterable, *[, default=obj, key=func]) -> value",
+      "desc": "max(arg1, arg2, *args, *[, key=func]) -> value"
+    },
+    "pow": {
+      "doc": "https://docs.python.org/3/library/functions.html#pow",
+      "sig": "pow(base, exp, mod=None)",
+      "desc": "Equivalent to base**exp with 2 arguments or base**exp % mod with 3 arguments"
+    },
+    "str": {
+      "doc": "https://docs.python.org/3/library/functions.html#str",
+      "sig": "str(object='') -> str",
+      "desc": "str(bytes_or_buffer[, encoding[, errors]]) -> str"
+    },
+    "range": {
+      "doc": "https://docs.python.org/3/library/functions.html#range",
+      "sig": "range(stop) -> range object",
+      "desc": "range(start, stop[, step]) -> range object"
+    },
+    "math.fabs": {
+      "doc": "https://docs.python.org/3/library/math.html#math.fabs",
+      "sig": "fabs(x, /)",
+      "desc": "Return the absolute value of the float x."
+    },
+    "math.floor": {
+      "doc": "https://docs.python.org/3/library/math.html#math.floor",
+      "sig": "floor(x, /)",
+      "desc": "Return the floor of x as an Integral."
+    },
+    "math.ceil": {
+      "doc": "https://docs.python.org/3/library/math.html#math.ceil",
+      "sig": "ceil(x, /)",
+      "desc": "Return the ceiling of x as an Integral."
+    },
+    "round": {
+      "doc": "https://docs.python.org/3/library/functions.html#round",
+      "sig": "round(number, ndigits=None)",
+      "desc": "Round a number to a given precision in decimal digits."
+    },
+    "math.trunc": {
+      "doc": "https://docs.python.org/3/library/math.html#math.trunc",
+      "sig": "trunc(x, /)",
+      "desc": "Truncates the Real x to the nearest Integral toward 0."
+    },
+    "math.sqrt": {
+      "doc": "https://docs.python.org/3/library/math.html#math.sqrt",
+      "sig": "sqrt(x, /)",
+      "desc": "Return the square root of x."
+    },
+    "math.exp": {
+      "doc": "https://docs.python.org/3/library/math.html#math.exp",
+      "sig": "exp(x, /)",
+      "desc": "Return e raised to the power of x."
+    },
+    "math.log": {
+      "doc": "https://docs.python.org/3/library/math.html#math.log",
+      "sig": "log(x, [base=math.e])",
+      "desc": "Return the logarithm of x to the given base."
+    },
+    "math.log10": {
+      "doc": "https://docs.python.org/3/library/math.html#math.log10",
+      "sig": "log10(x, /)",
+      "desc": "Return the base 10 logarithm of x."
+    },
+    "math.sin": {
+      "doc": "https://docs.python.org/3/library/math.html#math.sin",
+      "sig": "sin(x, /)",
+      "desc": "Return the sine of x (measured in radians)."
+    },
+    "math.cos": {
+      "doc": "https://docs.python.org/3/library/math.html#math.cos",
+      "sig": "cos(x, /)",
+      "desc": "Return the cosine of x (measured in radians)."
+    },
+    "math.tan": {
+      "doc": "https://docs.python.org/3/library/math.html#math.tan",
+      "sig": "tan(x, /)",
+      "desc": "Return the tangent of x (measured in radians)."
+    },
+    "math.isnan": {
+      "doc": "https://docs.python.org/3/library/math.html#math.isnan",
+      "sig": "isnan(x, /)",
+      "desc": "Return True if x is a NaN (not a number), and False otherwise."
+    },
+    "math.isfinite": {
+      "doc": "https://docs.python.org/3/library/math.html#math.isfinite",
+      "sig": "isfinite(x, /)",
+      "desc": "Return True if x is neither an infinity nor a NaN, and False otherwise."
+    },
+    "operator.and_": {
+      "doc": "https://docs.python.org/3/library/operator.html#operator.and_",
+      "sig": "and_(a, b, /)",
+      "desc": "Same as a & b."
+    },
+    "operator.or_": {
+      "doc": "https://docs.python.org/3/library/operator.html#operator.or_",
+      "sig": "or_(a, b, /)",
+      "desc": "Same as a | b."
+    },
+    "operator.xor": {
+      "doc": "https://docs.python.org/3/library/operator.html#operator.xor",
+      "sig": "xor(a, b, /)",
+      "desc": "Same as a ^ b."
+    },
+    "operator.invert": {
+      "doc": "https://docs.python.org/3/library/operator.html#operator.invert",
+      "sig": "invert(a, /)",
+      "desc": "Same as ~a."
+    },
+    "operator.lshift": {
+      "doc": "https://docs.python.org/3/library/operator.html#operator.lshift",
+      "sig": "lshift(a, b, /)",
+      "desc": "Same as a << b."
+    },
+    "operator.rshift": {
+      "doc": "https://docs.python.org/3/library/operator.html#operator.rshift",
+      "sig": "rshift(a, b, /)",
+      "desc": "Same as a >> b."
+    },
+    "collections.deque.append": {
+      "doc": "https://docs.python.org/3/library/collections.html#collections.deque.append",
+      "sig": "append(self, item, /)",
+      "desc": "Add an element to the right side of the deque."
+    },
+    "collections.deque.popleft": {
+      "doc": "https://docs.python.org/3/library/collections.html#collections.deque.popleft",
+      "sig": "popleft(self, /)",
+      "desc": "Remove and return the leftmost element."
+    },
+    "heapq.heappush": {
+      "doc": "https://docs.python.org/3/library/heapq.html#heapq.heappush",
+      "sig": "heappush(heap, item, /)",
+      "desc": "Push item onto heap, maintaining the heap invariant."
+    },
+    "heapq.heappop": {
+      "doc": "https://docs.python.org/3/library/heapq.html#heapq.heappop",
+      "sig": "heappop(heap, /)",
+      "desc": "Pop the smallest item off the heap, maintaining the heap invariant."
+    },
+    "collections.deque": {
+      "doc": "https://docs.python.org/3/library/collections.html#collections.deque",
+      "desc": "A list-like sequence optimized for data accesses near its endpoints."
+    },
+    "map": {
+      "doc": "https://docs.python.org/3/library/functions.html#map",
+      "sig": "map(function, iterable, /, *iterables, strict=False)",
+      "desc": "Make an iterator that computes the function using arguments from"
+    },
+    "filter": {
+      "doc": "https://docs.python.org/3/library/functions.html#filter",
+      "sig": "filter(function, iterable, /)",
+      "desc": "Return an iterator yielding those items of iterable for which"
+    },
+    "functools.reduce": {
+      "doc": "https://docs.python.org/3/library/functools.html#functools.reduce",
+      "desc": "Apply a function of two arguments cumulatively to the items of an iterable, from left to right."
+    },
+    "reversed": {
+      "doc": "https://docs.python.org/3/library/functions.html#reversed",
+      "sig": "reversed(sequence, /)",
+      "desc": "Return a reverse iterator over the values of the given sequence."
+    },
+    "itertools.chain.from_iterable": {
+      "doc": "https://docs.python.org/3/library/itertools.html#itertools.chain.from_iterable",
+      "sig": "from_iterable(iterable, /)",
+      "desc": "Alternative chain() constructor taking a single iterable argument that evaluates lazily."
+    },
+    "len": {
+      "doc": "https://docs.python.org/3/library/functions.html#len",
+      "sig": "len(obj, /)",
+      "desc": "Return the number of items in a container."
+    },
+    "itertools.takewhile": {
+      "doc": "https://docs.python.org/3/library/itertools.html#itertools.takewhile",
+      "sig": "takewhile(predicate, iterable, /)",
+      "desc": "Return successive entries from an iterable as long as the predicate evaluates to true for each entry."
+    },
+    "itertools.dropwhile": {
+      "doc": "https://docs.python.org/3/library/itertools.html#itertools.dropwhile",
+      "sig": "dropwhile(predicate, iterable, /)",
+      "desc": "Drop items from the iterable while predicate(item) is true."
+    },
+    "any": {
+      "doc": "https://docs.python.org/3/library/functions.html#any",
+      "sig": "any(iterable, /)",
+      "desc": "Return True if bool(x) is True for any x in the iterable."
+    },
+    "all": {
+      "doc": "https://docs.python.org/3/library/functions.html#all",
+      "sig": "all(iterable, /)",
+      "desc": "Return True if bool(x) is True for all values x in the iterable."
+    },
+    "sorted": {
+      "doc": "https://docs.python.org/3/library/functions.html#sorted",
+      "sig": "sorted(iterable, /, *, key=None, reverse=False)",
+      "desc": "Return a new list containing all items from the iterable in ascending order."
+    },
+    "enumerate": {
+      "doc": "https://docs.python.org/3/library/functions.html#enumerate",
+      "sig": "enumerate(iterable, start=0)",
+      "desc": "Return an enumerate object."
+    },
+    "itertools.accumulate": {
+      "doc": "https://docs.python.org/3/library/itertools.html#itertools.accumulate",
+      "sig": "accumulate(iterable, func=None, *, initial=None)",
+      "desc": "Return series of accumulated sums (or other binary function results)."
+    },
+    "itertools.chain": {
+      "doc": "https://docs.python.org/3/library/itertools.html#itertools.chain",
+      "sig": "chain(*iterables)",
+      "desc": "Return a chain object whose .__next__() method returns elements from the"
+    },
+    "zip": {
+      "doc": "https://docs.python.org/3/library/functions.html#zip",
+      "sig": "zip(*iterables, strict=False)",
+      "desc": "The zip object yields n-length tuples, where n is the number of"
+    },
+    "sum": {
+      "doc": "https://docs.python.org/3/library/functions.html#sum",
+      "sig": "sum(iterable, /, start=0)",
+      "desc": "Return the sum of a 'start' value (default: 0) plus an iterable of numbers"
+    },
+    "math.prod": {
+      "doc": "https://docs.python.org/3/library/math.html#math.prod",
+      "sig": "prod(iterable, /, *, start=1)",
+      "desc": "Calculate the product of all the elements in the input iterable."
+    },
+    "itertools.pairwise": {
+      "doc": "https://docs.python.org/3/library/itertools.html#itertools.pairwise",
+      "sig": "pairwise(iterable, /)",
+      "desc": "Return an iterator of overlapping pairs taken from the input iterator."
+    },
+    "itertools.groupby": {
+      "doc": "https://docs.python.org/3/library/itertools.html#itertools.groupby",
+      "sig": "groupby(iterable, key=None)",
+      "desc": "make an iterator that returns consecutive keys and groups from the iterable"
+    },
+    "itertools.product": {
+      "doc": "https://docs.python.org/3/library/itertools.html#itertools.product",
+      "sig": "product(*iterables, repeat=1)",
+      "desc": "Cartesian product of input iterables.  Equivalent to nested for-loops."
+    },
+    "collections.deque.rotate": {
+      "doc": "https://docs.python.org/3/library/collections.html#collections.deque.rotate",
+      "sig": "rotate(self, n=1, /)",
+      "desc": "Rotate the deque n steps to the right.  If n is negative, rotates left."
+    },
+    "str.join": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.join",
+      "sig": "join(self, iterable, /)",
+      "desc": "Concatenate any number of strings."
+    },
+    "str.startswith": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.startswith",
+      "desc": "Return True if the string starts with the specified prefix, False otherwise."
+    },
+    "str.endswith": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.endswith",
+      "desc": "Return True if the string ends with the specified suffix, False otherwise."
+    },
+    "str.split": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.split",
+      "sig": "split(self, /, sep=None, maxsplit=-1)",
+      "desc": "Return a list of the substrings in the string, using sep as the separator string."
+    },
+    "str.splitlines": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.splitlines",
+      "sig": "splitlines(self, /, keepends=False)",
+      "desc": "Return a list of the lines in the string, breaking at line boundaries."
+    },
+    "str.strip": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.strip",
+      "sig": "strip(self, chars=None, /)",
+      "desc": "Return a copy of the string with leading and trailing whitespace removed."
+    },
+    "str.replace": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.replace",
+      "sig": "replace(self, old, new, /, count=-1)",
+      "desc": "Return a copy with all occurrences of substring old replaced by new."
+    },
+    "str.removeprefix": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.removeprefix",
+      "sig": "removeprefix(self, prefix, /)",
+      "desc": "Return a str with the given prefix string removed if present."
+    },
+    "str.removesuffix": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.removesuffix",
+      "sig": "removesuffix(self, suffix, /)",
+      "desc": "Return a str with the given suffix string removed if present."
+    },
+    "str.lstrip": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.lstrip",
+      "sig": "lstrip(self, chars=None, /)",
+      "desc": "Return a copy of the string with leading whitespace removed."
+    },
+    "str.rstrip": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.rstrip",
+      "sig": "rstrip(self, chars=None, /)",
+      "desc": "Return a copy of the string with trailing whitespace removed."
+    },
+    "str.rjust": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.rjust",
+      "sig": "rjust(self, width, fillchar=' ', /)",
+      "desc": "Return a right-justified string of length width."
+    },
+    "str.ljust": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.ljust",
+      "sig": "ljust(self, width, fillchar=' ', /)",
+      "desc": "Return a left-justified string of length width."
+    },
+    "str.encode": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.encode",
+      "sig": "encode(self, /, encoding='utf-8', errors='strict')",
+      "desc": "Encode the string using the codec registered for encoding."
+    },
+    "bytes.decode": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#bytes.decode",
+      "sig": "decode(self, /, encoding='utf-8', errors='strict')",
+      "desc": "Decode the bytes using the codec registered for encoding."
+    },
+    "str.find": {
+      "doc": "https://docs.python.org/3/library/stdtypes.html#str.find",
+      "desc": "Return the lowest index in S where substring sub is found, such that sub is contained within S[start:end]."
+    }
+  },
+  "ocaml": {
+    "Char.code": {
+      "doc": "https://ocaml.org/manual/latest/api/Char.html#VALcode",
+      "lib": "Stdlib"
+    },
+    "Char.chr": {
+      "doc": "https://ocaml.org/manual/latest/api/Char.html#VALchr",
+      "lib": "Stdlib"
+    },
+    "Char.lowercase_ascii": {
+      "doc": "https://ocaml.org/manual/latest/api/Char.html#VALlowercase_ascii",
+      "lib": "Stdlib"
+    },
+    "Char.uppercase_ascii": {
+      "doc": "https://ocaml.org/manual/latest/api/Char.html#VALuppercase_ascii",
+      "lib": "Stdlib"
+    },
+    "Fun.compose": {
+      "doc": "https://ocaml.org/manual/latest/api/Fun.html#VALcompose",
+      "lib": "Stdlib"
+    },
+    "Fun.id": {
+      "doc": "https://ocaml.org/manual/latest/api/Fun.html#VALid",
+      "lib": "Stdlib"
+    },
+    "Fun.const": {
+      "doc": "https://ocaml.org/manual/latest/api/Fun.html#VALconst",
+      "lib": "Stdlib"
+    },
+    "Fun.flip": {
+      "doc": "https://ocaml.org/manual/latest/api/Fun.html#VALflip",
+      "lib": "Stdlib"
+    },
+    "ignore": {
+      "doc": "https://ocaml.org/manual/latest/api/Stdlib.html#VALignore",
+      "lib": "Stdlib"
+    },
+    "Bool.not": {
+      "doc": "https://ocaml.org/manual/latest/api/Bool.html#VALnot",
+      "lib": "Stdlib"
+    },
+    "Int.neg": {
+      "doc": "https://ocaml.org/manual/latest/api/Int.html#VALneg",
+      "lib": "Stdlib"
+    },
+    "fst": {
+      "doc": "https://ocaml.org/manual/latest/api/Stdlib.html#VALfst",
+      "lib": "Stdlib"
+    },
+    "snd": {
+      "doc": "https://ocaml.org/manual/latest/api/Stdlib.html#VALsnd",
+      "lib": "Stdlib"
+    },
+    "Map.S.mem": {
+      "doc": "https://ocaml.org/manual/latest/api/Map.S.html#VALmem",
+      "lib": "Stdlib"
+    },
+    "Map.S.add": {
+      "doc": "https://ocaml.org/manual/latest/api/Map.S.html#VALadd",
+      "lib": "Stdlib"
+    },
+    "Map.S.remove": {
+      "doc": "https://ocaml.org/manual/latest/api/Map.S.html#VALremove",
+      "lib": "Stdlib"
+    },
+    "Map.S.update": {
+      "doc": "https://ocaml.org/manual/latest/api/Map.S.html#VALupdate",
+      "lib": "Stdlib"
+    },
+    "Set.S.mem": {
+      "doc": "https://ocaml.org/manual/latest/api/Set.S.html#VALmem",
+      "lib": "Stdlib"
+    },
+    "Set.S.add": {
+      "doc": "https://ocaml.org/manual/latest/api/Set.S.html#VALadd",
+      "lib": "Stdlib"
+    },
+    "Set.S.diff": {
+      "doc": "https://ocaml.org/manual/latest/api/Set.S.html#VALdiff",
+      "lib": "Stdlib"
+    },
+    "Set.S.inter": {
+      "doc": "https://ocaml.org/manual/latest/api/Set.S.html#VALinter",
+      "lib": "Stdlib"
+    },
+    "Map.S.empty": {
+      "doc": "https://ocaml.org/manual/latest/api/Map.S.html#VALempty",
+      "lib": "Stdlib"
+    },
+    "Map.S.find_opt": {
+      "doc": "https://ocaml.org/manual/latest/api/Map.S.html#VALfind_opt",
+      "lib": "Stdlib"
+    },
+    "Map.S.is_empty": {
+      "doc": "https://ocaml.org/manual/latest/api/Map.S.html#VALis_empty",
+      "lib": "Stdlib"
+    },
+    "Map.S.cardinal": {
+      "doc": "https://ocaml.org/manual/latest/api/Map.S.html#VALcardinal",
+      "lib": "Stdlib"
+    },
+    "Map.S.map": {
+      "doc": "https://ocaml.org/manual/latest/api/Map.S.html#VALmap",
+      "lib": "Stdlib"
+    },
+    "Map.S.mapi": {
+      "doc": "https://ocaml.org/manual/latest/api/Map.S.html#VALmapi",
+      "lib": "Stdlib"
+    },
+    "Map.S.filter": {
+      "doc": "https://ocaml.org/manual/latest/api/Map.S.html#VALfilter",
+      "lib": "Stdlib"
+    },
+    "Map.S.fold": {
+      "doc": "https://ocaml.org/manual/latest/api/Map.S.html#VALfold",
+      "lib": "Stdlib"
+    },
+    "Map.S.of_list": {
+      "doc": "https://ocaml.org/manual/latest/api/Map.S.html#VALof_list",
+      "lib": "Stdlib"
+    },
+    "Map.S.bindings": {
+      "doc": "https://ocaml.org/manual/latest/api/Map.S.html#VALbindings",
+      "lib": "Stdlib"
+    },
+    "Map.S.min_binding_opt": {
+      "doc": "https://ocaml.org/manual/latest/api/Map.S.html#VALmin_binding_opt",
+      "lib": "Stdlib"
+    },
+    "Map.S.max_binding_opt": {
+      "doc": "https://ocaml.org/manual/latest/api/Map.S.html#VALmax_binding_opt",
+      "lib": "Stdlib"
+    },
+    "Set.S.empty": {
+      "doc": "https://ocaml.org/manual/latest/api/Set.S.html#VALempty",
+      "lib": "Stdlib"
+    },
+    "Set.S.remove": {
+      "doc": "https://ocaml.org/manual/latest/api/Set.S.html#VALremove",
+      "lib": "Stdlib"
+    },
+    "Set.S.union": {
+      "doc": "https://ocaml.org/manual/latest/api/Set.S.html#VALunion",
+      "lib": "Stdlib"
+    },
+    "Set.S.is_empty": {
+      "doc": "https://ocaml.org/manual/latest/api/Set.S.html#VALis_empty",
+      "lib": "Stdlib"
+    },
+    "Set.S.cardinal": {
+      "doc": "https://ocaml.org/manual/latest/api/Set.S.html#VALcardinal",
+      "lib": "Stdlib"
+    },
+    "Set.S.subset": {
+      "doc": "https://ocaml.org/manual/latest/api/Set.S.html#VALsubset",
+      "lib": "Stdlib"
+    },
+    "Set.S.filter": {
+      "doc": "https://ocaml.org/manual/latest/api/Set.S.html#VALfilter",
+      "lib": "Stdlib"
+    },
+    "Set.S.of_list": {
+      "doc": "https://ocaml.org/manual/latest/api/Set.S.html#VALof_list",
+      "lib": "Stdlib"
+    },
+    "Set.S.elements": {
+      "doc": "https://ocaml.org/manual/latest/api/Set.S.html#VALelements",
+      "lib": "Stdlib"
+    },
+    "int_of_string_opt": {
+      "doc": "https://ocaml.org/manual/latest/api/Stdlib.html#VALint_of_string_opt",
+      "lib": "Stdlib"
+    },
+    "Int.abs": {
+      "doc": "https://ocaml.org/manual/latest/api/Int.html#VALabs",
+      "lib": "Stdlib"
+    },
+    "Int.min": {
+      "doc": "https://ocaml.org/manual/latest/api/Int.html#VALmin",
+      "lib": "Stdlib"
+    },
+    "Int.max": {
+      "doc": "https://ocaml.org/manual/latest/api/Int.html#VALmax",
+      "lib": "Stdlib"
+    },
+    "Int.to_string": {
+      "doc": "https://ocaml.org/manual/latest/api/Int.html#VALto_string",
+      "lib": "Stdlib"
+    },
+    "Int.rem": {
+      "doc": "https://ocaml.org/manual/latest/api/Int.html#VALrem",
+      "lib": "Stdlib"
+    },
+    "Int.compare": {
+      "doc": "https://ocaml.org/manual/latest/api/Int.html#VALcompare",
+      "lib": "Stdlib"
+    },
+    "Float.abs": {
+      "doc": "https://ocaml.org/manual/latest/api/Float.html#VALabs",
+      "lib": "Stdlib"
+    },
+    "Float.floor": {
+      "doc": "https://ocaml.org/manual/latest/api/Float.html#VALfloor",
+      "lib": "Stdlib"
+    },
+    "Float.ceil": {
+      "doc": "https://ocaml.org/manual/latest/api/Float.html#VALceil",
+      "lib": "Stdlib"
+    },
+    "Float.round": {
+      "doc": "https://ocaml.org/manual/latest/api/Float.html#VALround",
+      "lib": "Stdlib"
+    },
+    "Float.trunc": {
+      "doc": "https://ocaml.org/manual/latest/api/Float.html#VALtrunc",
+      "lib": "Stdlib"
+    },
+    "Float.sqrt": {
+      "doc": "https://ocaml.org/manual/latest/api/Float.html#VALsqrt",
+      "lib": "Stdlib"
+    },
+    "Float.exp": {
+      "doc": "https://ocaml.org/manual/latest/api/Float.html#VALexp",
+      "lib": "Stdlib"
+    },
+    "Float.log": {
+      "doc": "https://ocaml.org/manual/latest/api/Float.html#VALlog",
+      "lib": "Stdlib"
+    },
+    "Float.log10": {
+      "doc": "https://ocaml.org/manual/latest/api/Float.html#VALlog10",
+      "lib": "Stdlib"
+    },
+    "Float.sin": {
+      "doc": "https://ocaml.org/manual/latest/api/Float.html#VALsin",
+      "lib": "Stdlib"
+    },
+    "Float.cos": {
+      "doc": "https://ocaml.org/manual/latest/api/Float.html#VALcos",
+      "lib": "Stdlib"
+    },
+    "Float.tan": {
+      "doc": "https://ocaml.org/manual/latest/api/Float.html#VALtan",
+      "lib": "Stdlib"
+    },
+    "Float.is_nan": {
+      "doc": "https://ocaml.org/manual/latest/api/Float.html#VALis_nan",
+      "lib": "Stdlib"
+    },
+    "Float.is_finite": {
+      "doc": "https://ocaml.org/manual/latest/api/Float.html#VALis_finite",
+      "lib": "Stdlib"
+    },
+    "Int.logand": {
+      "doc": "https://ocaml.org/manual/latest/api/Int.html#VALlogand",
+      "lib": "Stdlib"
+    },
+    "Int.logor": {
+      "doc": "https://ocaml.org/manual/latest/api/Int.html#VALlogor",
+      "lib": "Stdlib"
+    },
+    "Int.logxor": {
+      "doc": "https://ocaml.org/manual/latest/api/Int.html#VALlogxor",
+      "lib": "Stdlib"
+    },
+    "Int.lognot": {
+      "doc": "https://ocaml.org/manual/latest/api/Int.html#VALlognot",
+      "lib": "Stdlib"
+    },
+    "Int.shift_left": {
+      "doc": "https://ocaml.org/manual/latest/api/Int.html#VALshift_left",
+      "lib": "Stdlib"
+    },
+    "Int.shift_right_logical": {
+      "doc": "https://ocaml.org/manual/latest/api/Int.html#VALshift_right_logical",
+      "lib": "Stdlib"
+    },
+    "Option.value": {
+      "doc": "https://ocaml.org/manual/latest/api/Option.html#VALvalue",
+      "lib": "Stdlib"
+    },
+    "Option.bind": {
+      "doc": "https://ocaml.org/manual/latest/api/Option.html#VALbind",
+      "lib": "Stdlib"
+    },
+    "Option.join": {
+      "doc": "https://ocaml.org/manual/latest/api/Option.html#VALjoin",
+      "lib": "Stdlib"
+    },
+    "Result.value": {
+      "doc": "https://ocaml.org/manual/latest/api/Result.html#VALvalue",
+      "lib": "Stdlib"
+    },
+    "Option.map": {
+      "doc": "https://ocaml.org/manual/latest/api/Option.html#VALmap",
+      "lib": "Stdlib"
+    },
+    "Option.iter": {
+      "doc": "https://ocaml.org/manual/latest/api/Option.html#VALiter",
+      "lib": "Stdlib"
+    },
+    "Result.map": {
+      "doc": "https://ocaml.org/manual/latest/api/Result.html#VALmap",
+      "lib": "Stdlib"
+    },
+    "Result.map_error": {
+      "doc": "https://ocaml.org/manual/latest/api/Result.html#VALmap_error",
+      "lib": "Stdlib"
+    },
+    "Result.bind": {
+      "doc": "https://ocaml.org/manual/latest/api/Result.html#VALbind",
+      "lib": "Stdlib"
+    },
+    "Option.is_some": {
+      "doc": "https://ocaml.org/manual/latest/api/Option.html#VALis_some",
+      "lib": "Stdlib"
+    },
+    "Option.is_none": {
+      "doc": "https://ocaml.org/manual/latest/api/Option.html#VALis_none",
+      "lib": "Stdlib"
+    },
+    "Option.to_result": {
+      "doc": "https://ocaml.org/manual/latest/api/Option.html#VALto_result",
+      "lib": "Stdlib"
+    },
+    "Result.is_ok": {
+      "doc": "https://ocaml.org/manual/latest/api/Result.html#VALis_ok",
+      "lib": "Stdlib"
+    },
+    "Result.is_error": {
+      "doc": "https://ocaml.org/manual/latest/api/Result.html#VALis_error",
+      "lib": "Stdlib"
+    },
+    "Result.to_option": {
+      "doc": "https://ocaml.org/manual/latest/api/Result.html#VALto_option",
+      "lib": "Stdlib"
+    },
+    "Queue.add": {
+      "doc": "https://ocaml.org/manual/latest/api/Queue.html#VALadd",
+      "lib": "Stdlib"
+    },
+    "Queue.push": {
+      "doc": "https://ocaml.org/manual/latest/api/Queue.html#VALpush",
+      "lib": "Stdlib"
+    },
+    "Queue.create": {
+      "doc": "https://ocaml.org/manual/latest/api/Queue.html#VALcreate",
+      "lib": "Stdlib"
+    },
+    "Queue.is_empty": {
+      "doc": "https://ocaml.org/manual/latest/api/Queue.html#VALis_empty",
+      "lib": "Stdlib"
+    },
+    "Queue.peek_opt": {
+      "doc": "https://ocaml.org/manual/latest/api/Queue.html#VALpeek_opt",
+      "lib": "Stdlib"
+    },
+    "Queue.length": {
+      "doc": "https://ocaml.org/manual/latest/api/Queue.html#VALlength",
+      "lib": "Stdlib"
+    },
+    "Array.of_list": {
+      "doc": "https://ocaml.org/manual/latest/api/Array.html#VALof_list",
+      "lib": "Stdlib"
+    },
+    "Array.to_list": {
+      "doc": "https://ocaml.org/manual/latest/api/Array.html#VALto_list",
+      "lib": "Stdlib"
+    },
+    "List.map": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALmap",
+      "lib": "Stdlib"
+    },
+    "List.filter": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALfilter",
+      "lib": "Stdlib"
+    },
+    "List.filter_map": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALfilter_map",
+      "lib": "Stdlib"
+    },
+    "List.concat_map": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALconcat_map",
+      "lib": "Stdlib"
+    },
+    "List.fold_left": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALfold_left",
+      "lib": "Stdlib"
+    },
+    "List.fold_right": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALfold_right",
+      "lib": "Stdlib"
+    },
+    "List.iter": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALiter",
+      "lib": "Stdlib"
+    },
+    "List.is_empty": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALis_empty",
+      "lib": "Stdlib"
+    },
+    "List.hd": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALhd",
+      "lib": "Stdlib"
+    },
+    "List.tl": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALtl",
+      "lib": "Stdlib"
+    },
+    "List.rev": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALrev",
+      "lib": "Stdlib"
+    },
+    "List.concat": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALconcat",
+      "lib": "Stdlib"
+    },
+    "List.flatten": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALflatten",
+      "lib": "Stdlib"
+    },
+    "List.length": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALlength",
+      "lib": "Stdlib"
+    },
+    "List.nth_opt": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALnth_opt",
+      "lib": "Stdlib"
+    },
+    "List.partition": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALpartition",
+      "lib": "Stdlib"
+    },
+    "List.exists": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALexists",
+      "lib": "Stdlib"
+    },
+    "List.for_all": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALfor_all",
+      "lib": "Stdlib"
+    },
+    "List.sort": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALsort",
+      "lib": "Stdlib"
+    },
+    "List.map2": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALmap2",
+      "lib": "Stdlib"
+    },
+    "List.find_index": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALfind_index",
+      "lib": "Stdlib"
+    },
+    "List.find_opt": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALfind_opt",
+      "lib": "Stdlib"
+    },
+    "List.find_map": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALfind_map",
+      "lib": "Stdlib"
+    },
+    "List.append": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALappend",
+      "lib": "Stdlib"
+    },
+    "List.rev_append": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALrev_append",
+      "lib": "Stdlib"
+    },
+    "List.init": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALinit",
+      "lib": "Stdlib"
+    },
+    "List.combine": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALcombine",
+      "lib": "Stdlib"
+    },
+    "List.split": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALsplit",
+      "lib": "Stdlib"
+    },
+    "List.mapi": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALmapi",
+      "lib": "Stdlib"
+    },
+    "List.mem": {
+      "doc": "https://ocaml.org/manual/latest/api/List.html#VALmem",
+      "lib": "Stdlib"
+    },
+    "String.concat": {
+      "doc": "https://ocaml.org/manual/latest/api/String.html#VALconcat",
+      "lib": "Stdlib"
+    },
+    "String.starts_with": {
+      "doc": "https://ocaml.org/manual/latest/api/String.html#VALstarts_with",
+      "lib": "Stdlib"
+    },
+    "String.ends_with": {
+      "doc": "https://ocaml.org/manual/latest/api/String.html#VALends_with",
+      "lib": "Stdlib"
+    },
+    "String.trim": {
+      "doc": "https://ocaml.org/manual/latest/api/String.html#VALtrim",
+      "lib": "Stdlib"
+    },
+    "String.length": {
+      "doc": "https://ocaml.org/manual/latest/api/String.html#VALlength",
+      "lib": "Stdlib"
+    },
+    "String.sub": {
+      "doc": "https://ocaml.org/manual/latest/api/String.html#VALsub",
+      "lib": "Stdlib"
+    },
+    "String.make": {
+      "doc": "https://ocaml.org/manual/latest/api/String.html#VALmake",
+      "lib": "Stdlib"
+    },
+    "String.map": {
+      "doc": "https://ocaml.org/manual/latest/api/String.html#VALmap",
+      "lib": "Stdlib"
+    },
+    "String.compare": {
+      "doc": "https://ocaml.org/manual/latest/api/String.html#VALcompare",
+      "lib": "Stdlib"
+    },
+    "Bytes.of_string": {
+      "doc": "https://ocaml.org/manual/latest/api/Bytes.html#VALof_string",
+      "lib": "Stdlib"
+    },
+    "Bytes.to_string": {
+      "doc": "https://ocaml.org/manual/latest/api/Bytes.html#VALto_string",
+      "lib": "Stdlib"
+    },
+    "String.lowercase_ascii": {
+      "doc": "https://ocaml.org/manual/latest/api/String.html#VALlowercase_ascii",
+      "lib": "Stdlib"
+    },
+    "String.uppercase_ascii": {
+      "doc": "https://ocaml.org/manual/latest/api/String.html#VALuppercase_ascii",
+      "lib": "Stdlib"
+    }
+  },
+  "haskell": {
+    "ord": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Char.html#v:ord"
+    },
+    "chr": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Char.html#v:chr"
+    },
+    "isAlpha": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Char.html#v:isAlpha"
+    },
+    "isDigit": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Char.html#v:isDigit"
+    },
+    "isAlphaNum": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Char.html#v:isAlphaNum"
+    },
+    "isSpace": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Char.html#v:isSpace"
+    },
+    "toLower": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Char.html#v:toLower"
+    },
+    "toUpper": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Char.html#v:toUpper"
+    },
+    "isAscii": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Char.html#v:isAscii"
+    },
+    "isHexDigit": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Char.html#v:isHexDigit"
+    },
+    "isLower": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Char.html#v:isLower"
+    },
+    "isUpper": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Char.html#v:isUpper"
+    },
+    "isPrint": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Char.html#v:isPrint"
+    },
+    "isPunctuation": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Char.html#v:isPunctuation"
+    },
+    "isControl": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Char.html#v:isControl"
+    },
+    ".": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:."
+    },
+    "id": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:id"
+    },
+    "const": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:const"
+    },
+    "flip": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:flip"
+    },
+    "Data.Functor.void": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:Data.Functor.void"
+    },
+    "not": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:not"
+    },
+    "Data.Ord.Down": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:Data.Ord.Down"
+    },
+    "fst": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:fst"
+    },
+    "snd": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:snd"
+    },
+    "Data.Tuple.swap": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:Data.Tuple.swap"
+    },
+    "member": {
+      "doc": "https://hackage.haskell.org/package/containers/docs/Data-Set.html#v:member"
+    },
+    "insert": {
+      "doc": "https://hackage.haskell.org/package/containers/docs/Data-Set.html#v:insert"
+    },
+    "delete": {
+      "doc": "https://hackage.haskell.org/package/containers/docs/Data-Set.html#v:delete"
+    },
+    "alter": {
+      "doc": "https://hackage.haskell.org/package/containers/docs/Data-Map.html#v:alter"
+    },
+    "union": {
+      "doc": "https://hackage.haskell.org/package/containers/docs/Data-Set.html#v:union"
+    },
+    "difference": {
+      "doc": "https://hackage.haskell.org/package/containers/docs/Data-Set.html#v:difference"
+    },
+    "intersection": {
+      "doc": "https://hackage.haskell.org/package/containers/docs/Data-Set.html#v:intersection"
+    },
+    "empty": {
+      "doc": "https://hackage.haskell.org/package/containers/docs/Data-Set.html#v:empty"
+    },
+    "lookup": {
+      "doc": "https://hackage.haskell.org/package/containers/docs/Data-Map.html#v:lookup"
+    },
+    "null": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:null"
+    },
+    "size": {
+      "doc": "https://hackage.haskell.org/package/containers/docs/Data-Set.html#v:size"
+    },
+    "keys": {
+      "doc": "https://hackage.haskell.org/package/containers/docs/Data-Map.html#v:keys"
+    },
+    "elems": {
+      "doc": "https://hackage.haskell.org/package/containers/docs/Data-Map.html#v:elems"
+    },
+    "map": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:map"
+    },
+    "filterWithKey": {
+      "doc": "https://hackage.haskell.org/package/containers/docs/Data-Map.html#v:filterWithKey"
+    },
+    "foldlWithKey": {
+      "doc": "https://hackage.haskell.org/package/containers/docs/Data-Map.html#v:foldlWithKey"
+    },
+    "fromList": {
+      "doc": "https://hackage.haskell.org/package/containers/docs/Data-Set.html#v:fromList"
+    },
+    "toList": {
+      "doc": "https://hackage.haskell.org/package/containers/docs/Data-Set.html#v:toList"
+    },
+    "lookupMin": {
+      "doc": "https://hackage.haskell.org/package/containers/docs/Data-Map.html#v:lookupMin"
+    },
+    "lookupMax": {
+      "doc": "https://hackage.haskell.org/package/containers/docs/Data-Map.html#v:lookupMax"
+    },
+    "isSubsetOf": {
+      "doc": "https://hackage.haskell.org/package/containers/docs/Data-Set.html#v:isSubsetOf"
+    },
+    "filter": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:filter"
+    },
+    "gcd": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:gcd"
+    },
+    "lcm": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:lcm"
+    },
+    "abs": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:abs"
+    },
+    "min": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:min"
+    },
+    "max": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:max"
+    },
+    "show": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:show"
+    },
+    "rem": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:rem"
+    },
+    "signum": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:signum"
+    },
+    "compare": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:compare"
+    },
+    "floor": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:floor"
+    },
+    "ceiling": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:ceiling"
+    },
+    "round": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:round"
+    },
+    "truncate": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:truncate"
+    },
+    "sqrt": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:sqrt"
+    },
+    "exp": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:exp"
+    },
+    "log": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:log"
+    },
+    "sin": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:sin"
+    },
+    "cos": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:cos"
+    },
+    "tan": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:tan"
+    },
+    "isNaN": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:isNaN"
+    },
+    "Data.Bits..&.": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:Data.Bits..&."
+    },
+    "Data.Bits..|.": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:Data.Bits..|."
+    },
+    "xor": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Bits.html#v:xor"
+    },
+    "complement": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Bits.html#v:complement"
+    },
+    "shiftL": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Bits.html#v:shiftL"
+    },
+    "shiftR": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Bits.html#v:shiftR"
+    },
+    "fromMaybe": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Maybe.html#v:fromMaybe"
+    },
+    "fmap": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Prelude.html#v:fmap"
+    },
+    "isJust": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Maybe.html#v:isJust"
+    },
+    "isNothing": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Maybe.html#v:isNothing"
+    },
+    "liftA2": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Control-Applicative.html#v:liftA2"
+    },
+    "traverse": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Traversable.html#v:traverse"
+    },
+    "isRight": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Either.html#v:isRight"
+    },
+    "isLeft": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Either.html#v:isLeft"
+    },
+    "mapMaybe": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-Maybe.html#v:mapMaybe"
+    },
+    "concatMap": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:concatMap"
+    },
+    "foldl": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:foldl"
+    },
+    "foldl'": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:foldl'"
+    },
+    "foldr": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:foldr"
+    },
+    "mapM_": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Control-Monad.html#v:mapM_"
+    },
+    "head": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:head"
+    },
+    "tail": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:tail"
+    },
+    "reverse": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:reverse"
+    },
+    "concat": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:concat"
+    },
+    "length": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:length"
+    },
+    "take": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:take"
+    },
+    "drop": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:drop"
+    },
+    "takeWhile": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:takeWhile"
+    },
+    "dropWhile": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:dropWhile"
+    },
+    "partition": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:partition"
+    },
+    "any": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:any"
+    },
+    "all": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:all"
+    },
+    "sortBy": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:sortBy"
+    },
+    "zipWith": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:zipWith"
+    },
+    "chunksOf": {
+      "doc": "https://hackage.haskell.org/package/split/docs/Data-List-Split.html#v:chunksOf"
+    },
+    "transpose": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:transpose"
+    },
+    "findIndex": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:findIndex"
+    },
+    "scanl": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:scanl"
+    },
+    "intersperse": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:intersperse"
+    },
+    "replicate": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:replicate"
+    },
+    "find": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:find"
+    },
+    "last": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:last"
+    },
+    "init": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:init"
+    },
+    "++": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:++"
+    },
+    "zip": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:zip"
+    },
+    "unzip": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:unzip"
+    },
+    "span": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:span"
+    },
+    "splitAt": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:splitAt"
+    },
+    "sum": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:sum"
+    },
+    "product": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:product"
+    },
+    "minimumBy": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:minimumBy"
+    },
+    "maximumBy": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:maximumBy"
+    },
+    "unfoldr": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:unfoldr"
+    },
+    "groupBy": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:groupBy"
+    },
+    "elem": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:elem"
+    },
+    "intercalate": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:intercalate"
+    },
+    "uncons": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:uncons"
+    },
+    "isPrefixOf": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:isPrefixOf"
+    },
+    "isSuffixOf": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:isSuffixOf"
+    },
+    "isInfixOf": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:isInfixOf"
+    },
+    "lines": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-String.html#v:lines"
+    },
+    "stripPrefix": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:stripPrefix"
+    },
+    "words": {
+      "doc": "https://hackage.haskell.org/package/base/docs/Data-List.html#v:words"
+    }
+  },
+  "grain": {
+    "Char.code": {
+      "doc": "https://grain-lang.org/docs/stdlib/char#charcode",
+      "lib": "stdlib"
+    },
+    "Char.fromCode": {
+      "doc": "https://grain-lang.org/docs/stdlib/char#charfromcode",
+      "lib": "stdlib"
+    },
+    "Function.compose": {
+      "doc": "https://grain-lang.org/docs/stdlib/function#functioncompose",
+      "lib": "stdlib"
+    },
+    "Function.identity": {
+      "doc": "https://grain-lang.org/docs/stdlib/function#functionidentity",
+      "lib": "stdlib"
+    },
+    "Function.flip": {
+      "doc": "https://grain-lang.org/docs/stdlib/function#functionflip",
+      "lib": "stdlib"
+    },
+    "Map.contains": {
+      "doc": "https://grain-lang.org/docs/stdlib/map#mapcontains",
+      "lib": "stdlib"
+    },
+    "Map.set": {
+      "doc": "https://grain-lang.org/docs/stdlib/map#mapset",
+      "lib": "stdlib"
+    },
+    "Map.remove": {
+      "doc": "https://grain-lang.org/docs/stdlib/map#mapremove",
+      "lib": "stdlib"
+    },
+    "Map.update": {
+      "doc": "https://grain-lang.org/docs/stdlib/map#mapupdate",
+      "lib": "stdlib"
+    },
+    "Set.contains": {
+      "doc": "https://grain-lang.org/docs/stdlib/set#setcontains",
+      "lib": "stdlib"
+    },
+    "Map.make": {
+      "doc": "https://grain-lang.org/docs/stdlib/map#mapmake",
+      "lib": "stdlib"
+    },
+    "Map.get": {
+      "doc": "https://grain-lang.org/docs/stdlib/map#mapget",
+      "lib": "stdlib"
+    },
+    "Map.isEmpty": {
+      "doc": "https://grain-lang.org/docs/stdlib/map#mapisempty",
+      "lib": "stdlib"
+    },
+    "Map.size": {
+      "doc": "https://grain-lang.org/docs/stdlib/map#mapsize",
+      "lib": "stdlib"
+    },
+    "Map.keys": {
+      "doc": "https://grain-lang.org/docs/stdlib/map#mapkeys",
+      "lib": "stdlib"
+    },
+    "Map.values": {
+      "doc": "https://grain-lang.org/docs/stdlib/map#mapvalues",
+      "lib": "stdlib"
+    },
+    "Map.filter": {
+      "doc": "https://grain-lang.org/docs/stdlib/map#mapfilter",
+      "lib": "stdlib"
+    },
+    "Map.reduce": {
+      "doc": "https://grain-lang.org/docs/stdlib/map#mapreduce",
+      "lib": "stdlib"
+    },
+    "Map.fromList": {
+      "doc": "https://grain-lang.org/docs/stdlib/map#mapfromlist",
+      "lib": "stdlib"
+    },
+    "Map.toList": {
+      "doc": "https://grain-lang.org/docs/stdlib/map#maptolist",
+      "lib": "stdlib"
+    },
+    "Set.make": {
+      "doc": "https://grain-lang.org/docs/stdlib/set#setmake",
+      "lib": "stdlib"
+    },
+    "Set.remove": {
+      "doc": "https://grain-lang.org/docs/stdlib/set#setremove",
+      "lib": "stdlib"
+    },
+    "Set.union": {
+      "doc": "https://grain-lang.org/docs/stdlib/set#setunion",
+      "lib": "stdlib"
+    },
+    "Set.isEmpty": {
+      "doc": "https://grain-lang.org/docs/stdlib/set#setisempty",
+      "lib": "stdlib"
+    },
+    "Set.size": {
+      "doc": "https://grain-lang.org/docs/stdlib/set#setsize",
+      "lib": "stdlib"
+    },
+    "Set.filter": {
+      "doc": "https://grain-lang.org/docs/stdlib/set#setfilter",
+      "lib": "stdlib"
+    },
+    "Set.fromList": {
+      "doc": "https://grain-lang.org/docs/stdlib/set#setfromlist",
+      "lib": "stdlib"
+    },
+    "Set.toList": {
+      "doc": "https://grain-lang.org/docs/stdlib/set#settolist",
+      "lib": "stdlib"
+    },
+    "Option.unwrapWithDefault": {
+      "doc": "https://grain-lang.org/docs/stdlib/option#optionunwrapwithdefault",
+      "lib": "stdlib"
+    },
+    "Option.flatMap": {
+      "doc": "https://grain-lang.org/docs/stdlib/option#optionflatmap",
+      "lib": "stdlib"
+    },
+    "Option.flatten": {
+      "doc": "https://grain-lang.org/docs/stdlib/option#optionflatten",
+      "lib": "stdlib"
+    },
+    "Result.unwrapWithDefault": {
+      "doc": "https://grain-lang.org/docs/stdlib/result#resultunwrapwithdefault",
+      "lib": "stdlib"
+    },
+    "Option.map": {
+      "doc": "https://grain-lang.org/docs/stdlib/option#optionmap",
+      "lib": "stdlib"
+    },
+    "Option.filter": {
+      "doc": "https://grain-lang.org/docs/stdlib/option#optionfilter",
+      "lib": "stdlib"
+    },
+    "Option.sideEffect": {
+      "doc": "https://grain-lang.org/docs/stdlib/option#optionsideeffect",
+      "lib": "stdlib"
+    },
+    "Result.map": {
+      "doc": "https://grain-lang.org/docs/stdlib/result#resultmap",
+      "lib": "stdlib"
+    },
+    "Result.mapErr": {
+      "doc": "https://grain-lang.org/docs/stdlib/result#resultmaperr",
+      "lib": "stdlib"
+    },
+    "Result.flatMap": {
+      "doc": "https://grain-lang.org/docs/stdlib/result#resultflatmap",
+      "lib": "stdlib"
+    },
+    "Option.isSome": {
+      "doc": "https://grain-lang.org/docs/stdlib/option#optionissome",
+      "lib": "stdlib"
+    },
+    "Option.isNone": {
+      "doc": "https://grain-lang.org/docs/stdlib/option#optionisnone",
+      "lib": "stdlib"
+    },
+    "Option.toResult": {
+      "doc": "https://grain-lang.org/docs/stdlib/option#optiontoresult",
+      "lib": "stdlib"
+    },
+    "Result.isOk": {
+      "doc": "https://grain-lang.org/docs/stdlib/result#resultisok",
+      "lib": "stdlib"
+    },
+    "Result.isErr": {
+      "doc": "https://grain-lang.org/docs/stdlib/result#resultiserr",
+      "lib": "stdlib"
+    },
+    "Result.toOption": {
+      "doc": "https://grain-lang.org/docs/stdlib/result#resulttooption",
+      "lib": "stdlib"
+    },
+    "Queue.push": {
+      "doc": "https://grain-lang.org/docs/stdlib/queue#queuepush",
+      "lib": "stdlib"
+    },
+    "Queue.pop": {
+      "doc": "https://grain-lang.org/docs/stdlib/queue#queuepop",
+      "lib": "stdlib"
+    },
+    "PriorityQueue.push": {
+      "doc": "https://grain-lang.org/docs/stdlib/priorityqueue#priorityqueuepush",
+      "lib": "stdlib"
+    },
+    "PriorityQueue.pop": {
+      "doc": "https://grain-lang.org/docs/stdlib/priorityqueue#priorityqueuepop",
+      "lib": "stdlib"
+    },
+    "PriorityQueue.peek": {
+      "doc": "https://grain-lang.org/docs/stdlib/priorityqueue#priorityqueuepeek",
+      "lib": "stdlib"
+    },
+    "Queue.make": {
+      "doc": "https://grain-lang.org/docs/stdlib/queue#queuemake",
+      "lib": "stdlib"
+    },
+    "Queue.isEmpty": {
+      "doc": "https://grain-lang.org/docs/stdlib/queue#queueisempty",
+      "lib": "stdlib"
+    },
+    "Queue.peek": {
+      "doc": "https://grain-lang.org/docs/stdlib/queue#queuepeek",
+      "lib": "stdlib"
+    },
+    "Queue.size": {
+      "doc": "https://grain-lang.org/docs/stdlib/queue#queuesize",
+      "lib": "stdlib"
+    },
+    "PriorityQueue.make": {
+      "doc": "https://grain-lang.org/docs/stdlib/priorityqueue#priorityqueuemake",
+      "lib": "stdlib"
+    },
+    "PriorityQueue.isEmpty": {
+      "doc": "https://grain-lang.org/docs/stdlib/priorityqueue#priorityqueueisempty",
+      "lib": "stdlib"
+    },
+    "PriorityQueue.size": {
+      "doc": "https://grain-lang.org/docs/stdlib/priorityqueue#priorityqueuesize",
+      "lib": "stdlib"
+    },
+    "Array.fromList": {
+      "doc": "https://grain-lang.org/docs/stdlib/array#arrayfromlist",
+      "lib": "stdlib"
+    },
+    "Array.toList": {
+      "doc": "https://grain-lang.org/docs/stdlib/array#arraytolist",
+      "lib": "stdlib"
+    },
+    "List.map": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listmap",
+      "lib": "stdlib"
+    },
+    "List.filter": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listfilter",
+      "lib": "stdlib"
+    },
+    "List.filterMap": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listfiltermap",
+      "lib": "stdlib"
+    },
+    "List.flatMap": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listflatmap",
+      "lib": "stdlib"
+    },
+    "List.reduce": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listreduce",
+      "lib": "stdlib"
+    },
+    "List.reduceRight": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listreduceright",
+      "lib": "stdlib"
+    },
+    "List.forEach": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listforeach",
+      "lib": "stdlib"
+    },
+    "List.isEmpty": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listisempty",
+      "lib": "stdlib"
+    },
+    "List.head": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listhead",
+      "lib": "stdlib"
+    },
+    "List.tail": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listtail",
+      "lib": "stdlib"
+    },
+    "List.reverse": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listreverse",
+      "lib": "stdlib"
+    },
+    "List.flatten": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listflatten",
+      "lib": "stdlib"
+    },
+    "List.length": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listlength",
+      "lib": "stdlib"
+    },
+    "List.nth": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listnth",
+      "lib": "stdlib"
+    },
+    "List.take": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listtake",
+      "lib": "stdlib"
+    },
+    "List.drop": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listdrop",
+      "lib": "stdlib"
+    },
+    "List.takeWhile": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listtakewhile",
+      "lib": "stdlib"
+    },
+    "List.dropWhile": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listdropwhile",
+      "lib": "stdlib"
+    },
+    "List.part": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listpart",
+      "lib": "stdlib"
+    },
+    "List.some": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listsome",
+      "lib": "stdlib"
+    },
+    "List.every": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listevery",
+      "lib": "stdlib"
+    },
+    "List.sort": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listsort",
+      "lib": "stdlib"
+    },
+    "List.count": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listcount",
+      "lib": "stdlib"
+    },
+    "List.findIndex": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listfindindex",
+      "lib": "stdlib"
+    },
+    "List.init": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listinit",
+      "lib": "stdlib"
+    },
+    "List.find": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listfind",
+      "lib": "stdlib"
+    },
+    "List.findMap": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listfindmap",
+      "lib": "stdlib"
+    },
+    "List.last": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listlast",
+      "lib": "stdlib"
+    },
+    "List.append": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listappend",
+      "lib": "stdlib"
+    },
+    "List.reverseAppend": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listreverseappend",
+      "lib": "stdlib"
+    },
+    "List.zip": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listzip",
+      "lib": "stdlib"
+    },
+    "List.unzip": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listunzip",
+      "lib": "stdlib"
+    },
+    "List.mapi": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listmapi",
+      "lib": "stdlib"
+    },
+    "List.reducei": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listreducei",
+      "lib": "stdlib"
+    },
+    "List.rotate": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listrotate",
+      "lib": "stdlib"
+    },
+    "List.contains": {
+      "doc": "https://grain-lang.org/docs/stdlib/list#listcontains",
+      "lib": "stdlib"
+    },
+    "Array.join": {
+      "doc": "https://grain-lang.org/docs/stdlib/array#arrayjoin",
+      "lib": "stdlib"
+    },
+    "String.startsWith": {
+      "doc": "https://grain-lang.org/docs/stdlib/string#stringstartswith",
+      "lib": "stdlib"
+    },
+    "String.endsWith": {
+      "doc": "https://grain-lang.org/docs/stdlib/string#stringendswith",
+      "lib": "stdlib"
+    },
+    "String.contains": {
+      "doc": "https://grain-lang.org/docs/stdlib/string#stringcontains",
+      "lib": "stdlib"
+    },
+    "String.split": {
+      "doc": "https://grain-lang.org/docs/stdlib/string#stringsplit",
+      "lib": "stdlib"
+    },
+    "String.trim": {
+      "doc": "https://grain-lang.org/docs/stdlib/string#stringtrim",
+      "lib": "stdlib"
+    },
+    "String.replaceAll": {
+      "doc": "https://grain-lang.org/docs/stdlib/string#stringreplaceall",
+      "lib": "stdlib"
+    },
+    "String.length": {
+      "doc": "https://grain-lang.org/docs/stdlib/string#stringlength",
+      "lib": "stdlib"
+    },
+    "String.trimStart": {
+      "doc": "https://grain-lang.org/docs/stdlib/string#stringtrimstart",
+      "lib": "stdlib"
+    },
+    "String.trimEnd": {
+      "doc": "https://grain-lang.org/docs/stdlib/string#stringtrimend",
+      "lib": "stdlib"
+    },
+    "String.slice": {
+      "doc": "https://grain-lang.org/docs/stdlib/string#stringslice",
+      "lib": "stdlib"
+    },
+    "String.concat": {
+      "doc": "https://grain-lang.org/docs/stdlib/string#stringconcat",
+      "lib": "stdlib"
+    },
+    "Char.toString": {
+      "doc": "https://grain-lang.org/docs/stdlib/char#chartostring",
+      "lib": "stdlib"
+    },
+    "String.explode": {
+      "doc": "https://grain-lang.org/docs/stdlib/string#stringexplode",
+      "lib": "stdlib"
+    },
+    "String.implode": {
+      "doc": "https://grain-lang.org/docs/stdlib/string#stringimplode",
+      "lib": "stdlib"
+    },
+    "Bytes.fromString": {
+      "doc": "https://grain-lang.org/docs/stdlib/bytes#bytesfromstring",
+      "lib": "stdlib"
+    },
+    "Bytes.toString": {
+      "doc": "https://grain-lang.org/docs/stdlib/bytes#bytestostring",
+      "lib": "stdlib"
+    },
+    "String.indexOf": {
+      "doc": "https://grain-lang.org/docs/stdlib/string#stringindexof",
+      "lib": "stdlib"
+    },
+    "String.toAsciiLowercase": {
+      "doc": "https://grain-lang.org/docs/stdlib/string#stringtoasciilowercase",
+      "lib": "stdlib"
+    },
+    "String.toAsciiUppercase": {
+      "doc": "https://grain-lang.org/docs/stdlib/string#stringtoasciiuppercase",
+      "lib": "stdlib"
+    }
+  },
+  "rust": {
+    "char::from_u32": {
+      "doc": "https://doc.rust-lang.org/std/primitive.char.html#method.from_u32",
+      "lib": "std"
+    },
+    "char::is_alphabetic": {
+      "doc": "https://doc.rust-lang.org/std/primitive.char.html#method.is_alphabetic",
+      "lib": "std"
+    },
+    "char::is_ascii_alphabetic": {
+      "doc": "https://doc.rust-lang.org/std/primitive.char.html#method.is_ascii_alphabetic",
+      "lib": "std"
+    },
+    "char::is_ascii_digit": {
+      "doc": "https://doc.rust-lang.org/std/primitive.char.html#method.is_ascii_digit",
+      "lib": "std"
+    },
+    "char::is_alphanumeric": {
+      "doc": "https://doc.rust-lang.org/std/primitive.char.html#method.is_alphanumeric",
+      "lib": "std"
+    },
+    "char::is_ascii_alphanumeric": {
+      "doc": "https://doc.rust-lang.org/std/primitive.char.html#method.is_ascii_alphanumeric",
+      "lib": "std"
+    },
+    "char::is_whitespace": {
+      "doc": "https://doc.rust-lang.org/std/primitive.char.html#method.is_whitespace",
+      "lib": "std"
+    },
+    "char::is_ascii_whitespace": {
+      "doc": "https://doc.rust-lang.org/std/primitive.char.html#method.is_ascii_whitespace",
+      "lib": "std"
+    },
+    "char::to_ascii_lowercase": {
+      "doc": "https://doc.rust-lang.org/std/primitive.char.html#method.to_ascii_lowercase",
+      "lib": "std"
+    },
+    "char::to_ascii_uppercase": {
+      "doc": "https://doc.rust-lang.org/std/primitive.char.html#method.to_ascii_uppercase",
+      "lib": "std"
+    },
+    "char::is_ascii": {
+      "doc": "https://doc.rust-lang.org/std/primitive.char.html#method.is_ascii",
+      "lib": "std"
+    },
+    "char::is_ascii_hexdigit": {
+      "doc": "https://doc.rust-lang.org/std/primitive.char.html#method.is_ascii_hexdigit",
+      "lib": "std"
+    },
+    "char::is_lowercase": {
+      "doc": "https://doc.rust-lang.org/std/primitive.char.html#method.is_lowercase",
+      "lib": "std"
+    },
+    "char::is_uppercase": {
+      "doc": "https://doc.rust-lang.org/std/primitive.char.html#method.is_uppercase",
+      "lib": "std"
+    },
+    "char::is_ascii_punctuation": {
+      "doc": "https://doc.rust-lang.org/std/primitive.char.html#method.is_ascii_punctuation",
+      "lib": "std"
+    },
+    "char::is_control": {
+      "doc": "https://doc.rust-lang.org/std/primitive.char.html#method.is_control",
+      "lib": "std"
+    },
+    "Ordering::reverse": {
+      "doc": "https://doc.rust-lang.org/std/cmp/enum.Ordering.html#method.reverse",
+      "lib": "std"
+    },
+    "BTreeMap::contains_key": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BTreeMap.html#method.contains_key",
+      "lib": "std"
+    },
+    "BTreeMap::insert": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BTreeMap.html#method.insert",
+      "lib": "std"
+    },
+    "BTreeMap::remove": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BTreeMap.html#method.remove",
+      "lib": "std"
+    },
+    "BTreeSet::contains": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BTreeSet.html#method.contains",
+      "lib": "std"
+    },
+    "BTreeSet::insert": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BTreeSet.html#method.insert",
+      "lib": "std"
+    },
+    "BTreeSet::difference": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BTreeSet.html#method.difference",
+      "lib": "std"
+    },
+    "BTreeSet::intersection": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BTreeSet.html#method.intersection",
+      "lib": "std"
+    },
+    "HashMap::new": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.HashMap.html#method.new",
+      "lib": "std"
+    },
+    "BTreeMap::new": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BTreeMap.html#method.new",
+      "lib": "std"
+    },
+    "HashMap::get": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.HashMap.html#method.get",
+      "lib": "std"
+    },
+    "BTreeMap::get": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BTreeMap.html#method.get",
+      "lib": "std"
+    },
+    "HashMap::is_empty": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.HashMap.html#method.is_empty",
+      "lib": "std"
+    },
+    "HashMap::len": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.HashMap.html#method.len",
+      "lib": "std"
+    },
+    "HashMap::keys": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.HashMap.html#method.keys",
+      "lib": "std"
+    },
+    "HashMap::values": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.HashMap.html#method.values",
+      "lib": "std"
+    },
+    "HashMap::retain": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.HashMap.html#method.retain",
+      "lib": "std"
+    },
+    "BTreeMap::first_key_value": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BTreeMap.html#method.first_key_value",
+      "lib": "std"
+    },
+    "BTreeMap::last_key_value": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BTreeMap.html#method.last_key_value",
+      "lib": "std"
+    },
+    "HashSet::new": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.HashSet.html#method.new",
+      "lib": "std"
+    },
+    "BTreeSet::new": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BTreeSet.html#method.new",
+      "lib": "std"
+    },
+    "HashSet::remove": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.HashSet.html#method.remove",
+      "lib": "std"
+    },
+    "BTreeSet::remove": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BTreeSet.html#method.remove",
+      "lib": "std"
+    },
+    "BTreeSet::union": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BTreeSet.html#method.union",
+      "lib": "std"
+    },
+    "HashSet::is_empty": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.HashSet.html#method.is_empty",
+      "lib": "std"
+    },
+    "HashSet::len": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.HashSet.html#method.len",
+      "lib": "std"
+    },
+    "BTreeSet::is_subset": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BTreeSet.html#method.is_subset",
+      "lib": "std"
+    },
+    "HashSet::retain": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.HashSet.html#method.retain",
+      "lib": "std"
+    },
+    "str::parse": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.parse",
+      "lib": "std"
+    },
+    "Ord::clamp": {
+      "doc": "https://doc.rust-lang.org/std/cmp/trait.Ord.html#method.clamp",
+      "lib": "std"
+    },
+    "i64::rem_euclid": {
+      "doc": "https://doc.rust-lang.org/std/primitive.i64.html#method.rem_euclid",
+      "lib": "std"
+    },
+    "i64::signum": {
+      "doc": "https://doc.rust-lang.org/std/primitive.i64.html#method.signum",
+      "lib": "std"
+    },
+    "f64::abs": {
+      "doc": "https://doc.rust-lang.org/std/primitive.f64.html#method.abs",
+      "lib": "std"
+    },
+    "f64::floor": {
+      "doc": "https://doc.rust-lang.org/std/primitive.f64.html#method.floor",
+      "lib": "std"
+    },
+    "f64::ceil": {
+      "doc": "https://doc.rust-lang.org/std/primitive.f64.html#method.ceil",
+      "lib": "std"
+    },
+    "f64::round": {
+      "doc": "https://doc.rust-lang.org/std/primitive.f64.html#method.round",
+      "lib": "std"
+    },
+    "f64::trunc": {
+      "doc": "https://doc.rust-lang.org/std/primitive.f64.html#method.trunc",
+      "lib": "std"
+    },
+    "f64::sqrt": {
+      "doc": "https://doc.rust-lang.org/std/primitive.f64.html#method.sqrt",
+      "lib": "std"
+    },
+    "f64::exp": {
+      "doc": "https://doc.rust-lang.org/std/primitive.f64.html#method.exp",
+      "lib": "std"
+    },
+    "f64::ln": {
+      "doc": "https://doc.rust-lang.org/std/primitive.f64.html#method.ln",
+      "lib": "std"
+    },
+    "f64::log10": {
+      "doc": "https://doc.rust-lang.org/std/primitive.f64.html#method.log10",
+      "lib": "std"
+    },
+    "f64::sin": {
+      "doc": "https://doc.rust-lang.org/std/primitive.f64.html#method.sin",
+      "lib": "std"
+    },
+    "f64::cos": {
+      "doc": "https://doc.rust-lang.org/std/primitive.f64.html#method.cos",
+      "lib": "std"
+    },
+    "f64::tan": {
+      "doc": "https://doc.rust-lang.org/std/primitive.f64.html#method.tan",
+      "lib": "std"
+    },
+    "f64::is_nan": {
+      "doc": "https://doc.rust-lang.org/std/primitive.f64.html#method.is_nan",
+      "lib": "std"
+    },
+    "f64::is_finite": {
+      "doc": "https://doc.rust-lang.org/std/primitive.f64.html#method.is_finite",
+      "lib": "std"
+    },
+    "Option::unwrap_or": {
+      "doc": "https://doc.rust-lang.org/std/option/enum.Option.html#method.unwrap_or",
+      "lib": "std"
+    },
+    "Option::and_then": {
+      "doc": "https://doc.rust-lang.org/std/option/enum.Option.html#method.and_then",
+      "lib": "std"
+    },
+    "Option::flatten": {
+      "doc": "https://doc.rust-lang.org/std/option/enum.Option.html#method.flatten",
+      "lib": "std"
+    },
+    "Result::unwrap_or": {
+      "doc": "https://doc.rust-lang.org/std/result/enum.Result.html#method.unwrap_or",
+      "lib": "std"
+    },
+    "Option::map": {
+      "doc": "https://doc.rust-lang.org/std/option/enum.Option.html#method.map",
+      "lib": "std"
+    },
+    "Option::filter": {
+      "doc": "https://doc.rust-lang.org/std/option/enum.Option.html#method.filter",
+      "lib": "std"
+    },
+    "Result::map": {
+      "doc": "https://doc.rust-lang.org/std/result/enum.Result.html#method.map",
+      "lib": "std"
+    },
+    "Result::map_err": {
+      "doc": "https://doc.rust-lang.org/std/result/enum.Result.html#method.map_err",
+      "lib": "std"
+    },
+    "Result::and_then": {
+      "doc": "https://doc.rust-lang.org/std/result/enum.Result.html#method.and_then",
+      "lib": "std"
+    },
+    "Option::is_some": {
+      "doc": "https://doc.rust-lang.org/std/option/enum.Option.html#method.is_some",
+      "lib": "std"
+    },
+    "Option::is_none": {
+      "doc": "https://doc.rust-lang.org/std/option/enum.Option.html#method.is_none",
+      "lib": "std"
+    },
+    "Option::ok_or": {
+      "doc": "https://doc.rust-lang.org/std/option/enum.Option.html#method.ok_or",
+      "lib": "std"
+    },
+    "Option::zip_with": {
+      "doc": "https://doc.rust-lang.org/std/option/enum.Option.html#method.zip_with",
+      "lib": "std"
+    },
+    "Result::is_ok": {
+      "doc": "https://doc.rust-lang.org/std/result/enum.Result.html#method.is_ok",
+      "lib": "std"
+    },
+    "Result::is_err": {
+      "doc": "https://doc.rust-lang.org/std/result/enum.Result.html#method.is_err",
+      "lib": "std"
+    },
+    "Result::ok": {
+      "doc": "https://doc.rust-lang.org/std/result/enum.Result.html#method.ok",
+      "lib": "std"
+    },
+    "VecDeque::push_back": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.VecDeque.html#method.push_back",
+      "lib": "std"
+    },
+    "VecDeque::pop_front": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.VecDeque.html#method.pop_front",
+      "lib": "std"
+    },
+    "BinaryHeap::push": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BinaryHeap.html#method.push",
+      "lib": "std"
+    },
+    "BinaryHeap::pop": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BinaryHeap.html#method.pop",
+      "lib": "std"
+    },
+    "BinaryHeap::peek": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BinaryHeap.html#method.peek",
+      "lib": "std"
+    },
+    "VecDeque::new": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.VecDeque.html#method.new",
+      "lib": "std"
+    },
+    "VecDeque::is_empty": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.VecDeque.html#method.is_empty",
+      "lib": "std"
+    },
+    "VecDeque::front": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.VecDeque.html#method.front",
+      "lib": "std"
+    },
+    "VecDeque::len": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.VecDeque.html#method.len",
+      "lib": "std"
+    },
+    "BinaryHeap::new": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BinaryHeap.html#method.new",
+      "lib": "std"
+    },
+    "BinaryHeap::is_empty": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BinaryHeap.html#method.is_empty",
+      "lib": "std"
+    },
+    "BinaryHeap::len": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BinaryHeap.html#method.len",
+      "lib": "std"
+    },
+    "BinaryHeap::append": {
+      "doc": "https://doc.rust-lang.org/std/collections/struct.BinaryHeap.html#method.append",
+      "lib": "std"
+    },
+    "Iterator::map": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.map",
+      "lib": "std"
+    },
+    "Iterator::filter": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.filter",
+      "lib": "std"
+    },
+    "Iterator::filter_map": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.filter_map",
+      "lib": "std"
+    },
+    "Iterator::flat_map": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.flat_map",
+      "lib": "std"
+    },
+    "Iterator::fold": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.fold",
+      "lib": "std"
+    },
+    "DoubleEndedIterator::rfold": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.DoubleEndedIterator.html#method.rfold",
+      "lib": "std"
+    },
+    "Iterator::for_each": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.for_each",
+      "lib": "std"
+    },
+    "Vec::is_empty": {
+      "doc": "https://doc.rust-lang.org/std/vec/struct.Vec.html#method.is_empty",
+      "lib": "std"
+    },
+    "slice::first": {
+      "doc": "https://doc.rust-lang.org/std/primitive.slice.html#method.first",
+      "lib": "std"
+    },
+    "Iterator::rev": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.rev",
+      "lib": "std"
+    },
+    "Iterator::flatten": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.flatten",
+      "lib": "std"
+    },
+    "Vec::len": {
+      "doc": "https://doc.rust-lang.org/std/vec/struct.Vec.html#method.len",
+      "lib": "std"
+    },
+    "slice::get": {
+      "doc": "https://doc.rust-lang.org/std/primitive.slice.html#method.get",
+      "lib": "std"
+    },
+    "Iterator::take": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.take",
+      "lib": "std"
+    },
+    "Iterator::skip": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.skip",
+      "lib": "std"
+    },
+    "Iterator::take_while": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.take_while",
+      "lib": "std"
+    },
+    "Iterator::skip_while": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.skip_while",
+      "lib": "std"
+    },
+    "Iterator::partition": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.partition",
+      "lib": "std"
+    },
+    "Iterator::any": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.any",
+      "lib": "std"
+    },
+    "Iterator::all": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.all",
+      "lib": "std"
+    },
+    "slice::sort_by": {
+      "doc": "https://doc.rust-lang.org/std/primitive.slice.html#method.sort_by",
+      "lib": "std"
+    },
+    "Iterator::enumerate": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.enumerate",
+      "lib": "std"
+    },
+    "slice::chunks": {
+      "doc": "https://doc.rust-lang.org/std/primitive.slice.html#method.chunks",
+      "lib": "std"
+    },
+    "slice::windows": {
+      "doc": "https://doc.rust-lang.org/std/primitive.slice.html#method.windows",
+      "lib": "std"
+    },
+    "Vec::dedup_by": {
+      "doc": "https://doc.rust-lang.org/std/vec/struct.Vec.html#method.dedup_by",
+      "lib": "std"
+    },
+    "Vec::dedup": {
+      "doc": "https://doc.rust-lang.org/std/vec/struct.Vec.html#method.dedup",
+      "lib": "std"
+    },
+    "Iterator::count": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.count",
+      "lib": "std"
+    },
+    "Iterator::position": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.position",
+      "lib": "std"
+    },
+    "Iterator::scan": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.scan",
+      "lib": "std"
+    },
+    "Iterator::find": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.find",
+      "lib": "std"
+    },
+    "Iterator::find_map": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.find_map",
+      "lib": "std"
+    },
+    "Iterator::last": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.last",
+      "lib": "std"
+    },
+    "Iterator::chain": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.chain",
+      "lib": "std"
+    },
+    "Iterator::zip": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.zip",
+      "lib": "std"
+    },
+    "Iterator::unzip": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.unzip",
+      "lib": "std"
+    },
+    "slice::split_at": {
+      "doc": "https://doc.rust-lang.org/std/primitive.slice.html#method.split_at",
+      "lib": "std"
+    },
+    "Iterator::sum": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.sum",
+      "lib": "std"
+    },
+    "Iterator::product": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.product",
+      "lib": "std"
+    },
+    "Iterator::min_by": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.min_by",
+      "lib": "std"
+    },
+    "Iterator::max_by": {
+      "doc": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.max_by",
+      "lib": "std"
+    },
+    "slice::rotate_left": {
+      "doc": "https://doc.rust-lang.org/std/primitive.slice.html#method.rotate_left",
+      "lib": "std"
+    },
+    "slice::contains": {
+      "doc": "https://doc.rust-lang.org/std/primitive.slice.html#method.contains",
+      "lib": "std"
+    },
+    "slice::join": {
+      "doc": "https://doc.rust-lang.org/std/primitive.slice.html#method.join",
+      "lib": "std"
+    },
+    "slice::split_first": {
+      "doc": "https://doc.rust-lang.org/std/primitive.slice.html#method.split_first",
+      "lib": "std"
+    },
+    "str::starts_with": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.starts_with",
+      "lib": "std"
+    },
+    "str::ends_with": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.ends_with",
+      "lib": "std"
+    },
+    "str::contains": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.contains",
+      "lib": "std"
+    },
+    "str::split": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.split",
+      "lib": "std"
+    },
+    "str::lines": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.lines",
+      "lib": "std"
+    },
+    "str::trim": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.trim",
+      "lib": "std"
+    },
+    "str::replace": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.replace",
+      "lib": "std"
+    },
+    "str::len": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.len",
+      "lib": "std"
+    },
+    "str::strip_prefix": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.strip_prefix",
+      "lib": "std"
+    },
+    "str::strip_suffix": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.strip_suffix",
+      "lib": "std"
+    },
+    "str::trim_start": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.trim_start",
+      "lib": "std"
+    },
+    "str::trim_end": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.trim_end",
+      "lib": "std"
+    },
+    "char::to_string": {
+      "doc": "https://doc.rust-lang.org/std/primitive.char.html#method.to_string",
+      "lib": "std"
+    },
+    "str::chars": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.chars",
+      "lib": "std"
+    },
+    "str::split_whitespace": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.split_whitespace",
+      "lib": "std"
+    },
+    "str::as_bytes": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.as_bytes",
+      "lib": "std"
+    },
+    "str::repeat": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.repeat",
+      "lib": "std"
+    },
+    "str::find": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.find",
+      "lib": "std"
+    },
+    "str::to_lowercase": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.to_lowercase",
+      "lib": "std"
+    },
+    "str::to_uppercase": {
+      "doc": "https://doc.rust-lang.org/std/primitive.str.html#method.to_uppercase",
+      "lib": "std"
+    }
+  },
+  "gleam": {
+    "function.compose": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/function.html#compose",
+      "lib": "gleam_stdlib"
+    },
+    "function.identity": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/function.html#identity",
+      "lib": "gleam_stdlib"
+    },
+    "function.constant": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/function.html#constant",
+      "lib": "gleam_stdlib"
+    },
+    "function.flip": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/function.html#flip",
+      "lib": "gleam_stdlib"
+    },
+    "function.tap": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/function.html#tap",
+      "lib": "gleam_stdlib"
+    },
+    "bool.negate": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/bool.html#negate",
+      "lib": "gleam_stdlib"
+    },
+    "order.negate": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/order.html#negate",
+      "lib": "gleam_stdlib"
+    },
+    "pair.first": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/pair.html#first",
+      "lib": "gleam_stdlib"
+    },
+    "pair.second": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/pair.html#second",
+      "lib": "gleam_stdlib"
+    },
+    "pair.swap": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/pair.html#swap",
+      "lib": "gleam_stdlib"
+    },
+    "dict.has_key": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/dict.html#has_key",
+      "lib": "gleam_stdlib"
+    },
+    "dict.insert": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/dict.html#insert",
+      "lib": "gleam_stdlib"
+    },
+    "dict.delete": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/dict.html#delete",
+      "lib": "gleam_stdlib"
+    },
+    "dict.upsert": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/dict.html#upsert",
+      "lib": "gleam_stdlib"
+    },
+    "dict.merge": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/dict.html#merge",
+      "lib": "gleam_stdlib"
+    },
+    "set.contains": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/set.html#contains",
+      "lib": "gleam_stdlib"
+    },
+    "set.insert": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/set.html#insert",
+      "lib": "gleam_stdlib"
+    },
+    "set.difference": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/set.html#difference",
+      "lib": "gleam_stdlib"
+    },
+    "set.intersection": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/set.html#intersection",
+      "lib": "gleam_stdlib"
+    },
+    "dict.new": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/dict.html#new",
+      "lib": "gleam_stdlib"
+    },
+    "dict.get": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/dict.html#get",
+      "lib": "gleam_stdlib"
+    },
+    "dict.is_empty": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/dict.html#is_empty",
+      "lib": "gleam_stdlib"
+    },
+    "dict.size": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/dict.html#size",
+      "lib": "gleam_stdlib"
+    },
+    "dict.keys": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/dict.html#keys",
+      "lib": "gleam_stdlib"
+    },
+    "dict.values": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/dict.html#values",
+      "lib": "gleam_stdlib"
+    },
+    "dict.map_values": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/dict.html#map_values",
+      "lib": "gleam_stdlib"
+    },
+    "dict.filter": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/dict.html#filter",
+      "lib": "gleam_stdlib"
+    },
+    "dict.fold": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/dict.html#fold",
+      "lib": "gleam_stdlib"
+    },
+    "dict.from_list": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/dict.html#from_list",
+      "lib": "gleam_stdlib"
+    },
+    "dict.to_list": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/dict.html#to_list",
+      "lib": "gleam_stdlib"
+    },
+    "set.new": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/set.html#new",
+      "lib": "gleam_stdlib"
+    },
+    "set.delete": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/set.html#delete",
+      "lib": "gleam_stdlib"
+    },
+    "set.union": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/set.html#union",
+      "lib": "gleam_stdlib"
+    },
+    "set.is_empty": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/set.html#is_empty",
+      "lib": "gleam_stdlib"
+    },
+    "set.size": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/set.html#size",
+      "lib": "gleam_stdlib"
+    },
+    "set.is_subset": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/set.html#is_subset",
+      "lib": "gleam_stdlib"
+    },
+    "set.filter": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/set.html#filter",
+      "lib": "gleam_stdlib"
+    },
+    "set.from_list": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/set.html#from_list",
+      "lib": "gleam_stdlib"
+    },
+    "set.to_list": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/set.html#to_list",
+      "lib": "gleam_stdlib"
+    },
+    "int.parse": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/int.html#parse",
+      "lib": "gleam_stdlib"
+    },
+    "int.clamp": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/int.html#clamp",
+      "lib": "gleam_stdlib"
+    },
+    "int.absolute_value": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/int.html#absolute_value",
+      "lib": "gleam_stdlib"
+    },
+    "int.min": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/int.html#min",
+      "lib": "gleam_stdlib"
+    },
+    "int.max": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/int.html#max",
+      "lib": "gleam_stdlib"
+    },
+    "int.to_string": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/int.html#to_string",
+      "lib": "gleam_stdlib"
+    },
+    "list.range": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#range",
+      "lib": "gleam_stdlib"
+    },
+    "int.remainder": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/int.html#remainder",
+      "lib": "gleam_stdlib"
+    },
+    "int.compare": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/int.html#compare",
+      "lib": "gleam_stdlib"
+    },
+    "float.absolute_value": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/float.html#absolute_value",
+      "lib": "gleam_stdlib"
+    },
+    "float.floor": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/float.html#floor",
+      "lib": "gleam_stdlib"
+    },
+    "float.ceiling": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/float.html#ceiling",
+      "lib": "gleam_stdlib"
+    },
+    "float.round": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/float.html#round",
+      "lib": "gleam_stdlib"
+    },
+    "float.truncate": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/float.html#truncate",
+      "lib": "gleam_stdlib"
+    },
+    "float.square_root": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/float.html#square_root",
+      "lib": "gleam_stdlib"
+    },
+    "int.bitwise_and": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/int.html#bitwise_and",
+      "lib": "gleam_stdlib"
+    },
+    "int.bitwise_or": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/int.html#bitwise_or",
+      "lib": "gleam_stdlib"
+    },
+    "int.bitwise_exclusive_or": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/int.html#bitwise_exclusive_or",
+      "lib": "gleam_stdlib"
+    },
+    "int.bitwise_not": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/int.html#bitwise_not",
+      "lib": "gleam_stdlib"
+    },
+    "int.bitwise_shift_left": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/int.html#bitwise_shift_left",
+      "lib": "gleam_stdlib"
+    },
+    "int.bitwise_shift_right": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/int.html#bitwise_shift_right",
+      "lib": "gleam_stdlib"
+    },
+    "option.unwrap": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/option.html#unwrap",
+      "lib": "gleam_stdlib"
+    },
+    "option.then": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/option.html#then",
+      "lib": "gleam_stdlib"
+    },
+    "option.flatten": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/option.html#flatten",
+      "lib": "gleam_stdlib"
+    },
+    "result.unwrap": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/result.html#unwrap",
+      "lib": "gleam_stdlib"
+    },
+    "option.map": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/option.html#map",
+      "lib": "gleam_stdlib"
+    },
+    "result.map": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/result.html#map",
+      "lib": "gleam_stdlib"
+    },
+    "result.map_error": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/result.html#map_error",
+      "lib": "gleam_stdlib"
+    },
+    "result.try": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/result.html#try",
+      "lib": "gleam_stdlib"
+    },
+    "option.is_some": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/option.html#is_some",
+      "lib": "gleam_stdlib"
+    },
+    "option.is_none": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/option.html#is_none",
+      "lib": "gleam_stdlib"
+    },
+    "option.to_result": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/option.html#to_result",
+      "lib": "gleam_stdlib"
+    },
+    "option.all": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/option.html#all",
+      "lib": "gleam_stdlib"
+    },
+    "result.is_ok": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/result.html#is_ok",
+      "lib": "gleam_stdlib"
+    },
+    "result.is_error": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/result.html#is_error",
+      "lib": "gleam_stdlib"
+    },
+    "option.from_result": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/option.html#from_result",
+      "lib": "gleam_stdlib"
+    },
+    "list.try_map": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#try_map",
+      "lib": "gleam_stdlib"
+    },
+    "list.map": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#map",
+      "lib": "gleam_stdlib"
+    },
+    "list.filter": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#filter",
+      "lib": "gleam_stdlib"
+    },
+    "list.filter_map": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#filter_map",
+      "lib": "gleam_stdlib"
+    },
+    "list.flat_map": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#flat_map",
+      "lib": "gleam_stdlib"
+    },
+    "list.fold": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#fold",
+      "lib": "gleam_stdlib"
+    },
+    "list.fold_right": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#fold_right",
+      "lib": "gleam_stdlib"
+    },
+    "list.each": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#each",
+      "lib": "gleam_stdlib"
+    },
+    "list.is_empty": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#is_empty",
+      "lib": "gleam_stdlib"
+    },
+    "list.first": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#first",
+      "lib": "gleam_stdlib"
+    },
+    "list.rest": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#rest",
+      "lib": "gleam_stdlib"
+    },
+    "list.reverse": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#reverse",
+      "lib": "gleam_stdlib"
+    },
+    "list.flatten": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#flatten",
+      "lib": "gleam_stdlib"
+    },
+    "list.length": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#length",
+      "lib": "gleam_stdlib"
+    },
+    "list.take": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#take",
+      "lib": "gleam_stdlib"
+    },
+    "list.drop": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#drop",
+      "lib": "gleam_stdlib"
+    },
+    "list.take_while": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#take_while",
+      "lib": "gleam_stdlib"
+    },
+    "list.drop_while": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#drop_while",
+      "lib": "gleam_stdlib"
+    },
+    "list.partition": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#partition",
+      "lib": "gleam_stdlib"
+    },
+    "list.any": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#any",
+      "lib": "gleam_stdlib"
+    },
+    "list.all": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#all",
+      "lib": "gleam_stdlib"
+    },
+    "list.sort": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#sort",
+      "lib": "gleam_stdlib"
+    },
+    "list.map2": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#map2",
+      "lib": "gleam_stdlib"
+    },
+    "list.index_map": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#index_map",
+      "lib": "gleam_stdlib"
+    },
+    "list.sized_chunk": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#sized_chunk",
+      "lib": "gleam_stdlib"
+    },
+    "list.window": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#window",
+      "lib": "gleam_stdlib"
+    },
+    "list.transpose": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#transpose",
+      "lib": "gleam_stdlib"
+    },
+    "list.count": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#count",
+      "lib": "gleam_stdlib"
+    },
+    "list.scan": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#scan",
+      "lib": "gleam_stdlib"
+    },
+    "list.intersperse": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#intersperse",
+      "lib": "gleam_stdlib"
+    },
+    "list.repeat": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#repeat",
+      "lib": "gleam_stdlib"
+    },
+    "list.find": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#find",
+      "lib": "gleam_stdlib"
+    },
+    "list.find_map": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#find_map",
+      "lib": "gleam_stdlib"
+    },
+    "list.last": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#last",
+      "lib": "gleam_stdlib"
+    },
+    "list.append": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#append",
+      "lib": "gleam_stdlib"
+    },
+    "list.zip": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#zip",
+      "lib": "gleam_stdlib"
+    },
+    "list.unzip": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#unzip",
+      "lib": "gleam_stdlib"
+    },
+    "list.split_while": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#split_while",
+      "lib": "gleam_stdlib"
+    },
+    "list.split": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#split",
+      "lib": "gleam_stdlib"
+    },
+    "int.sum": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/int.html#sum",
+      "lib": "gleam_stdlib"
+    },
+    "int.product": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/int.html#product",
+      "lib": "gleam_stdlib"
+    },
+    "list.max": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#max",
+      "lib": "gleam_stdlib"
+    },
+    "list.index_fold": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#index_fold",
+      "lib": "gleam_stdlib"
+    },
+    "list.window_by_2": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#window_by_2",
+      "lib": "gleam_stdlib"
+    },
+    "list.group": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#group",
+      "lib": "gleam_stdlib"
+    },
+    "list.contains": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#contains",
+      "lib": "gleam_stdlib"
+    },
+    "list.pop": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/list.html#pop",
+      "lib": "gleam_stdlib"
+    },
+    "string.join": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/string.html#join",
+      "lib": "gleam_stdlib"
+    },
+    "string.starts_with": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/string.html#starts_with",
+      "lib": "gleam_stdlib"
+    },
+    "string.ends_with": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/string.html#ends_with",
+      "lib": "gleam_stdlib"
+    },
+    "string.contains": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/string.html#contains",
+      "lib": "gleam_stdlib"
+    },
+    "string.split": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/string.html#split",
+      "lib": "gleam_stdlib"
+    },
+    "string.trim": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/string.html#trim",
+      "lib": "gleam_stdlib"
+    },
+    "string.replace": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/string.html#replace",
+      "lib": "gleam_stdlib"
+    },
+    "string.length": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/string.html#length",
+      "lib": "gleam_stdlib"
+    },
+    "string.trim_start": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/string.html#trim_start",
+      "lib": "gleam_stdlib"
+    },
+    "string.trim_end": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/string.html#trim_end",
+      "lib": "gleam_stdlib"
+    },
+    "string.pad_start": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/string.html#pad_start",
+      "lib": "gleam_stdlib"
+    },
+    "string.pad_end": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/string.html#pad_end",
+      "lib": "gleam_stdlib"
+    },
+    "string.slice": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/string.html#slice",
+      "lib": "gleam_stdlib"
+    },
+    "string.concat": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/string.html#concat",
+      "lib": "gleam_stdlib"
+    },
+    "string.to_graphemes": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/string.html#to_graphemes",
+      "lib": "gleam_stdlib"
+    },
+    "string.compare": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/string.html#compare",
+      "lib": "gleam_stdlib"
+    },
+    "string.repeat": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/string.html#repeat",
+      "lib": "gleam_stdlib"
+    },
+    "string.lowercase": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/string.html#lowercase",
+      "lib": "gleam_stdlib"
+    },
+    "string.uppercase": {
+      "doc": "https://hexdocs.pm/gleam_stdlib/gleam/string.html#uppercase",
+      "lib": "gleam_stdlib"
+    }
+  },
+  "cpp": {
+    "std::identity": {
+      "doc": "https://en.cppreference.com/w/cpp/algorithm/identity"
+    },
+    "std::gcd": {
+      "doc": "https://en.cppreference.com/w/cpp/numeric/gcd"
+    },
+    "std::lcm": {
+      "doc": "https://en.cppreference.com/w/cpp/numeric/lcm"
+    },
+    "std::clamp": {
+      "doc": "https://en.cppreference.com/w/cpp/algorithm/clamp"
+    },
+    "std::iota": {
+      "doc": "https://en.cppreference.com/w/cpp/numeric/iota"
+    },
+    "std::transform": {
+      "doc": "https://en.cppreference.com/w/cpp/algorithm/transform"
+    },
+    "std::copy_if": {
+      "doc": "https://en.cppreference.com/w/cpp/algorithm/copy_if"
+    },
+    "std::unique": {
+      "doc": "https://en.cppreference.com/w/cpp/algorithm/unique"
+    },
+    "std::find_if": {
+      "doc": "https://en.cppreference.com/w/cpp/algorithm/find_if"
+    },
+    "std::views::zip": {
+      "doc": "https://en.cppreference.com/w/cpp/ranges/views::zip"
+    },
+    "std::accumulate": {
+      "doc": "https://en.cppreference.com/w/cpp/numeric/accumulate"
+    },
+    "std::min_element": {
+      "doc": "https://en.cppreference.com/w/cpp/algorithm/min_element"
+    },
+    "std::max_element": {
+      "doc": "https://en.cppreference.com/w/cpp/algorithm/max_element"
+    },
+    "std::views::pairwise": {
+      "doc": "https://en.cppreference.com/w/cpp/ranges/views::pairwise"
+    },
+    "std::views::chunk_by": {
+      "doc": "https://en.cppreference.com/w/cpp/ranges/views::chunk_by"
+    },
+    "std::views::cartesian_product": {
+      "doc": "https://en.cppreference.com/w/cpp/ranges/views::cartesian_product"
+    },
+    "std::rotate": {
+      "doc": "https://en.cppreference.com/w/cpp/algorithm/rotate"
+    },
+    "std::ranges::contains": {
+      "doc": "https://en.cppreference.com/w/cpp/algorithm/ranges::contains"
+    }
+  },
+  "fsharp": {
+    "Map.empty": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-mapmodule.html#empty",
+      "lib": "FSharp.Core"
+    },
+    "Map.tryFind": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-mapmodule.html#tryFind",
+      "lib": "FSharp.Core"
+    },
+    "Map.isEmpty": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-mapmodule.html#isEmpty",
+      "lib": "FSharp.Core"
+    },
+    "Map.count": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-mapmodule.html#count",
+      "lib": "FSharp.Core"
+    },
+    "Map.keys": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-mapmodule.html#keys",
+      "lib": "FSharp.Core"
+    },
+    "Map.values": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-mapmodule.html#values",
+      "lib": "FSharp.Core"
+    },
+    "Map.map": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-mapmodule.html#map",
+      "lib": "FSharp.Core"
+    },
+    "Map.filter": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-mapmodule.html#filter",
+      "lib": "FSharp.Core"
+    },
+    "Map.fold": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-mapmodule.html#fold",
+      "lib": "FSharp.Core"
+    },
+    "Map.ofList": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-mapmodule.html#ofList",
+      "lib": "FSharp.Core"
+    },
+    "Map.toList": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-mapmodule.html#toList",
+      "lib": "FSharp.Core"
+    },
+    "Set.empty": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-setmodule.html#empty",
+      "lib": "FSharp.Core"
+    },
+    "Set.remove": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-setmodule.html#remove",
+      "lib": "FSharp.Core"
+    },
+    "Set.union": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-setmodule.html#union",
+      "lib": "FSharp.Core"
+    },
+    "Set.isEmpty": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-setmodule.html#isEmpty",
+      "lib": "FSharp.Core"
+    },
+    "Set.count": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-setmodule.html#count",
+      "lib": "FSharp.Core"
+    },
+    "Set.isSubset": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-setmodule.html#isSubset",
+      "lib": "FSharp.Core"
+    },
+    "Set.filter": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-setmodule.html#filter",
+      "lib": "FSharp.Core"
+    },
+    "Set.ofList": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-setmodule.html#ofList",
+      "lib": "FSharp.Core"
+    },
+    "Set.toList": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-setmodule.html#toList",
+      "lib": "FSharp.Core"
+    },
+    "Option.defaultValue": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-optionmodule.html#defaultValue",
+      "lib": "FSharp.Core"
+    },
+    "Option.bind": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-optionmodule.html#bind",
+      "lib": "FSharp.Core"
+    },
+    "Result.defaultValue": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-resultmodule.html#defaultValue",
+      "lib": "FSharp.Core"
+    },
+    "Option.map": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-optionmodule.html#map",
+      "lib": "FSharp.Core"
+    },
+    "Option.filter": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-optionmodule.html#filter",
+      "lib": "FSharp.Core"
+    },
+    "Option.iter": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-optionmodule.html#iter",
+      "lib": "FSharp.Core"
+    },
+    "Result.map": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-resultmodule.html#map",
+      "lib": "FSharp.Core"
+    },
+    "Result.mapError": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-resultmodule.html#mapError",
+      "lib": "FSharp.Core"
+    },
+    "Result.bind": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-resultmodule.html#bind",
+      "lib": "FSharp.Core"
+    },
+    "Option.isSome": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-optionmodule.html#isSome",
+      "lib": "FSharp.Core"
+    },
+    "Option.isNone": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-optionmodule.html#isNone",
+      "lib": "FSharp.Core"
+    },
+    "Option.map2": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-optionmodule.html#map2",
+      "lib": "FSharp.Core"
+    },
+    "Result.isOk": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-resultmodule.html#isOk",
+      "lib": "FSharp.Core"
+    },
+    "Result.isError": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-resultmodule.html#isError",
+      "lib": "FSharp.Core"
+    },
+    "Array.ofList": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-arraymodule.html#ofList",
+      "lib": "FSharp.Core"
+    },
+    "Array.toList": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-arraymodule.html#toList",
+      "lib": "FSharp.Core"
+    },
+    "List.map": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#map",
+      "lib": "FSharp.Core"
+    },
+    "List.filter": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#filter",
+      "lib": "FSharp.Core"
+    },
+    "List.choose": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#choose",
+      "lib": "FSharp.Core"
+    },
+    "List.collect": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#collect",
+      "lib": "FSharp.Core"
+    },
+    "List.fold": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#fold",
+      "lib": "FSharp.Core"
+    },
+    "List.foldBack": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#foldBack",
+      "lib": "FSharp.Core"
+    },
+    "List.iter": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#iter",
+      "lib": "FSharp.Core"
+    },
+    "List.isEmpty": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#isEmpty",
+      "lib": "FSharp.Core"
+    },
+    "List.head": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#head",
+      "lib": "FSharp.Core"
+    },
+    "List.tail": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#tail",
+      "lib": "FSharp.Core"
+    },
+    "List.tryFind": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#tryFind",
+      "lib": "FSharp.Core"
+    },
+    "List.tryPick": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#tryPick",
+      "lib": "FSharp.Core"
+    },
+    "List.tryLast": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#tryLast",
+      "lib": "FSharp.Core"
+    },
+    "List.append": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#append",
+      "lib": "FSharp.Core"
+    },
+    "List.init": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#init",
+      "lib": "FSharp.Core"
+    },
+    "List.zip": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#zip",
+      "lib": "FSharp.Core"
+    },
+    "List.unzip": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#unzip",
+      "lib": "FSharp.Core"
+    },
+    "List.splitAt": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#splitAt",
+      "lib": "FSharp.Core"
+    },
+    "List.sum": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#sum",
+      "lib": "FSharp.Core"
+    },
+    "List.minBy": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#minBy",
+      "lib": "FSharp.Core"
+    },
+    "List.maxBy": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#maxBy",
+      "lib": "FSharp.Core"
+    },
+    "List.mapi": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#mapi",
+      "lib": "FSharp.Core"
+    },
+    "List.unfold": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#unfold",
+      "lib": "FSharp.Core"
+    },
+    "List.pairwise": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#pairwise",
+      "lib": "FSharp.Core"
+    },
+    "List.groupBy": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#groupBy",
+      "lib": "FSharp.Core"
+    },
+    "List.contains": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-listmodule.html#contains",
+      "lib": "FSharp.Core"
+    },
+    "String.concat": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-stringmodule.html#concat",
+      "lib": "FSharp.Core"
+    },
+    "String.map": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-stringmodule.html#map",
+      "lib": "FSharp.Core"
+    },
+    "String.replicate": {
+      "doc": "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-stringmodule.html#replicate",
+      "lib": "FSharp.Core"
+    }
   }
 }

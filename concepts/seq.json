@@ -517,6 +517,376 @@
         "gleam": [{ "symbol": "list.repeat" }],
         "grain": [{ "symbol": "List.init" }]
       }
+    },
+    {
+      "id": "seq.find",
+      "summary": "Return the first element matching a predicate",
+      "category": "seq",
+      "signature": "(Seq<A>, A -> Bool) -> Option<A>",
+      "langs": {
+        "workman": [{ "symbol": "List.find" }, { "symbol": "Primitive.find" }, { "symbol": "Vector.find" }],
+        "sml": [{ "symbol": "List.find" }],
+        "ocaml": [{ "symbol": "List.find_opt" }],
+        "haskell": [{ "symbol": "find", "lib": "Data.List" }],
+        "rust": [{ "symbol": "Iterator::find" }],
+        "js": [{ "symbol": "Array.prototype.find" }],
+        "gleam": [{ "symbol": "list.find" }],
+        "grain": [{ "symbol": "List.find" }],
+        "fsharp": [{ "symbol": "List.tryFind" }],
+        "cpp": [{ "symbol": "std::find_if", "lib": "<algorithm>" }]
+      }
+    },
+    {
+      "id": "seq.find_map",
+      "summary": "Apply a function to elements and return the first Some result",
+      "category": "seq",
+      "signature": "(Seq<A>, A -> Option<B>) -> Option<B>",
+      "langs": {
+        "workman": [{ "symbol": "List.findMap" }, { "symbol": "Primitive.findMap" }],
+        "ocaml": [{ "symbol": "List.find_map" }],
+        "rust": [{ "symbol": "Iterator::find_map" }],
+        "gleam": [{ "symbol": "list.find_map" }],
+        "grain": [{ "symbol": "List.findMap" }],
+        "fsharp": [{ "symbol": "List.tryPick" }]
+      }
+    },
+    {
+      "id": "seq.last",
+      "summary": "Return the last element of a sequence",
+      "category": "seq",
+      "signature": "Seq<A> -> Option<A>",
+      "langs": {
+        "workman": [{ "symbol": "List.last" }],
+        "sml": [{ "symbol": "List.last" }],
+        "haskell": [{ "symbol": "last", "lib": "Data.List" }],
+        "rust": [{ "symbol": "Iterator::last" }],
+        "gleam": [{ "symbol": "list.last" }],
+        "grain": [{ "symbol": "List.last" }],
+        "fsharp": [{ "symbol": "List.tryLast" }],
+        "clojure": [{ "symbol": "last" }]
+      }
+    },
+    {
+      "id": "seq.init",
+      "summary": "Return all elements of a sequence except the last",
+      "category": "seq",
+      "signature": "Seq<A> -> Seq<A>",
+      "hoogleTranslateId": 33,
+      "langs": {
+        "haskell": [{ "symbol": "init", "lib": "Data.List" }],
+        "clojure": [{ "symbol": "butlast" }],
+        "scala": [{ "symbol": "Iterable.init" }],
+        "kotlin": [{ "symbol": "Iterable.dropLast" }],
+        "ramda": [{ "symbol": "R.init" }]
+      }
+    },
+    {
+      "id": "seq.append",
+      "summary": "Concatenate two sequences",
+      "category": "seq",
+      "signature": "(Seq<A>, Seq<A>) -> Seq<A>",
+      "hoogleTranslateId": 42,
+      "langs": {
+        "workman": [{ "symbol": "List.append" }],
+        "sml": [{ "symbol": "List.@" }],
+        "ocaml": [{ "symbol": "List.append" }],
+        "haskell": [{ "symbol": "++" }],
+        "rust": [{ "symbol": "Iterator::chain" }],
+        "js": [{ "symbol": "Array.prototype.concat" }],
+        "python": [{ "symbol": "itertools.chain", "lib": "itertools" }],
+        "gleam": [{ "symbol": "list.append" }],
+        "grain": [{ "symbol": "List.append" }],
+        "fsharp": [{ "symbol": "List.append" }]
+      }
+    },
+    {
+      "id": "seq.rev_append",
+      "summary": "Reverse the first sequence and prepend it to the second",
+      "category": "seq",
+      "signature": "(Seq<A>, Seq<A>) -> Seq<A>",
+      "langs": {
+        "workman": [{ "symbol": "List.reverseAppend" }],
+        "sml": [{ "symbol": "List.revAppend" }],
+        "ocaml": [{ "symbol": "List.rev_append" }],
+        "grain": [{ "symbol": "List.reverseAppend" }]
+      }
+    },
+    {
+      "id": "seq.tabulate",
+      "summary": "Build a sequence of length n by applying f to each index 0..n-1",
+      "category": "seq",
+      "signature": "(Int, Int -> A) -> Seq<A>",
+      "langs": {
+        "workman": [{ "symbol": "List.tabulate" }, { "symbol": "List.tabulate32" }, { "symbol": "Vector.tabulate" }],
+        "sml": [{ "symbol": "List.tabulate" }, { "symbol": "Vector.tabulate" }],
+        "ocaml": [{ "symbol": "List.init" }],
+        "grain": [{ "symbol": "List.init" }],
+        "fsharp": [{ "symbol": "List.init" }],
+        "scala": [{ "symbol": "List.tabulate" }],
+        "js": [{ "symbol": "Array.from" }]
+      }
+    },
+    {
+      "id": "seq.zip",
+      "summary": "Pair corresponding elements from two sequences into a sequence of tuples",
+      "category": "seq",
+      "signature": "(Seq<A>, Seq<B>) -> Seq<(A, B)>",
+      "hoogleTranslateId": 28,
+      "langs": {
+        "workman": [{ "symbol": "ListPair.zip" }],
+        "sml": [{ "symbol": "ListPair.zip" }],
+        "ocaml": [{ "symbol": "List.combine" }],
+        "haskell": [{ "symbol": "zip", "lib": "Data.List" }],
+        "rust": [{ "symbol": "Iterator::zip" }],
+        "python": [{ "symbol": "zip", "lib": "builtins" }],
+        "gleam": [{ "symbol": "list.zip" }],
+        "grain": [{ "symbol": "List.zip" }],
+        "fsharp": [{ "symbol": "List.zip" }],
+        "cpp": [{ "symbol": "std::views::zip", "lib": "<ranges>" }]
+      }
+    },
+    {
+      "id": "seq.unzip",
+      "summary": "Split a sequence of pairs into a pair of sequences",
+      "category": "seq",
+      "signature": "Seq<(A, B)> -> (Seq<A>, Seq<B>)",
+      "langs": {
+        "workman": [{ "symbol": "ListPair.unzip" }],
+        "sml": [{ "symbol": "ListPair.unzip" }],
+        "ocaml": [{ "symbol": "List.split" }],
+        "haskell": [{ "symbol": "unzip", "lib": "Data.List" }],
+        "rust": [{ "symbol": "Iterator::unzip" }],
+        "gleam": [{ "symbol": "list.unzip" }],
+        "grain": [{ "symbol": "List.unzip" }],
+        "fsharp": [{ "symbol": "List.unzip" }]
+      }
+    },
+    {
+      "id": "seq.span",
+      "summary": "Split a sequence into the longest leading prefix matching predicate and the remainder",
+      "category": "seq",
+      "signature": "(Seq<A>, A -> Bool) -> (Seq<A>, Seq<A>)",
+      "langs": {
+        "workman": [{ "symbol": "List.span" }],
+        "haskell": [{ "symbol": "span", "lib": "Data.List" }],
+        "gleam": [{ "symbol": "list.split_while" }],
+        "scala": [{ "symbol": "Iterable.span" }],
+        "elixir": [{ "symbol": "Enum.split_while" }]
+      }
+    },
+    {
+      "id": "seq.split_at",
+      "summary": "Split a sequence at index n into prefix and suffix",
+      "category": "seq",
+      "signature": "(Seq<A>, Int) -> (Seq<A>, Seq<A>)",
+      "langs": {
+        "workman": [{ "symbol": "List.splitAt" }, { "symbol": "List.splitAt32" }],
+        "haskell": [{ "symbol": "splitAt", "lib": "Data.List" }],
+        "rust": [{ "symbol": "slice::split_at" }],
+        "gleam": [{ "symbol": "list.split" }],
+        "fsharp": [{ "symbol": "List.splitAt" }],
+        "scala": [{ "symbol": "Iterable.splitAt" }],
+        "elixir": [{ "symbol": "Enum.split" }]
+      }
+    },
+    {
+      "id": "seq.sum",
+      "summary": "Sum all numeric elements of a sequence",
+      "category": "seq",
+      "signature": "Seq<Num> -> Num",
+      "langs": {
+        "workman": [{ "symbol": "List.sumWith" }],
+        "haskell": [{ "symbol": "sum", "lib": "Data.List" }],
+        "rust": [{ "symbol": "Iterator::sum" }],
+        "python": [{ "symbol": "sum", "lib": "builtins" }],
+        "gleam": [{ "symbol": "int.sum" }],
+        "fsharp": [{ "symbol": "List.sum" }],
+        "cpp": [{ "symbol": "std::accumulate", "lib": "<numeric>" }]
+      }
+    },
+    {
+      "id": "seq.product",
+      "summary": "Multiply all numeric elements of a sequence",
+      "category": "seq",
+      "signature": "Seq<Num> -> Num",
+      "langs": {
+        "workman": [{ "symbol": "List.productWith" }],
+        "haskell": [{ "symbol": "product", "lib": "Data.List" }],
+        "rust": [{ "symbol": "Iterator::product" }],
+        "python": [{ "symbol": "math.prod", "lib": "math" }],
+        "gleam": [{ "symbol": "int.product" }]
+      }
+    },
+    {
+      "id": "seq.min_by",
+      "summary": "Find the minimum element according to a comparator or key function",
+      "category": "seq",
+      "signature": "(Seq<A>, (A, A) -> Order) -> Option<A>",
+      "hoogleTranslateId": 38,
+      "langs": {
+        "workman": [{ "symbol": "List.minBy" }],
+        "haskell": [{ "symbol": "minimumBy", "lib": "Data.List" }],
+        "rust": [{ "symbol": "Iterator::min_by" }],
+        "python": [{ "symbol": "min", "lib": "builtins" }],
+        "gleam": [{ "symbol": "list.max" }],
+        "fsharp": [{ "symbol": "List.minBy" }],
+        "cpp": [{ "symbol": "std::min_element", "lib": "<algorithm>" }]
+      }
+    },
+    {
+      "id": "seq.max_by",
+      "summary": "Find the maximum element according to a comparator or key function",
+      "category": "seq",
+      "signature": "(Seq<A>, (A, A) -> Order) -> Option<A>",
+      "hoogleTranslateId": 37,
+      "langs": {
+        "workman": [{ "symbol": "List.maxBy" }],
+        "haskell": [{ "symbol": "maximumBy", "lib": "Data.List" }],
+        "rust": [{ "symbol": "Iterator::max_by" }],
+        "python": [{ "symbol": "max", "lib": "builtins" }],
+        "gleam": [{ "symbol": "list.max" }],
+        "fsharp": [{ "symbol": "List.maxBy" }],
+        "cpp": [{ "symbol": "std::max_element", "lib": "<algorithm>" }]
+      }
+    },
+    {
+      "id": "seq.mapi",
+      "summary": "Map a function receiving both index and element over a sequence",
+      "category": "seq",
+      "signature": "(Seq<A>, (Int, A) -> B) -> Seq<B>",
+      "langs": {
+        "workman": [{ "symbol": "List.mapi" }, { "symbol": "Vector.mapi" }],
+        "ocaml": [{ "symbol": "List.mapi" }],
+        "gleam": [{ "symbol": "list.index_map" }],
+        "grain": [{ "symbol": "List.mapi" }],
+        "fsharp": [{ "symbol": "List.mapi" }],
+        "js": [{ "symbol": "Array.prototype.map" }]
+      }
+    },
+    {
+      "id": "seq.fold_lefti",
+      "summary": "Left-fold a sequence with access to each element's index",
+      "category": "seq",
+      "signature": "(Seq<A>, B, (Int, A, B) -> B) -> B",
+      "langs": {
+        "workman": [{ "symbol": "List.foldLefti" }, { "symbol": "Vector.foldLefti" }],
+        "gleam": [{ "symbol": "list.index_fold" }],
+        "grain": [{ "symbol": "List.reducei" }],
+        "js": [{ "symbol": "Array.prototype.reduce" }]
+      }
+    },
+    {
+      "id": "seq.unfold",
+      "summary": "Build a sequence iteratively from a seed state until the step function stops",
+      "category": "seq",
+      "signature": "(S, S -> Option<(A, S)>) -> Seq<A>",
+      "langs": {
+        "workman": [{ "symbol": "List.unfold" }],
+        "haskell": [{ "symbol": "unfoldr", "lib": "Data.List" }],
+        "rust": [{ "symbol": "std::iter::from_fn" }],
+        "fsharp": [{ "symbol": "List.unfold" }],
+        "scala": [{ "symbol": "List.unfold" }],
+        "elixir": [{ "symbol": "Stream.unfold" }]
+      }
+    },
+    {
+      "id": "seq.pairwise",
+      "summary": "Iterate over consecutive overlapping pairs of elements",
+      "category": "seq",
+      "signature": "Seq<A> -> Seq<(A, A)>",
+      "hoogleTranslateId": 5,
+      "langs": {
+        "python": [{ "symbol": "itertools.pairwise", "lib": "itertools" }],
+        "gleam": [{ "symbol": "list.window_by_2" }],
+        "fsharp": [{ "symbol": "List.pairwise" }],
+        "cpp": [{ "symbol": "std::views::pairwise", "lib": "<ranges>" }],
+        "kotlin": [{ "symbol": "Iterable.zipWithNext" }]
+      }
+    },
+    {
+      "id": "seq.group_by",
+      "summary": "Group elements into buckets by a key function or equivalence predicate",
+      "category": "seq",
+      "signature": "(Seq<A>, A -> K) -> Map<K, Seq<A>>",
+      "hoogleTranslateId": 23,
+      "langs": {
+        "haskell": [{ "symbol": "groupBy", "lib": "Data.List" }],
+        "python": [{ "symbol": "itertools.groupby", "lib": "itertools" }],
+        "gleam": [{ "symbol": "list.group" }],
+        "fsharp": [{ "symbol": "List.groupBy" }],
+        "js": [{ "symbol": "Object.groupBy" }],
+        "scala": [{ "symbol": "Iterable.groupBy" }],
+        "kotlin": [{ "symbol": "Iterable.groupBy" }],
+        "elixir": [{ "symbol": "Enum.group_by" }],
+        "cpp": [{ "symbol": "std::views::chunk_by", "lib": "<ranges>" }]
+      }
+    },
+    {
+      "id": "seq.cartesian_product",
+      "summary": "Compute the Cartesian product of two sequences",
+      "category": "seq",
+      "signature": "(Seq<A>, Seq<B>) -> Seq<(A, B)>",
+      "hoogleTranslateId": 100,
+      "langs": {
+        "python": [{ "symbol": "itertools.product", "lib": "itertools" }],
+        "cpp": [{ "symbol": "std::views::cartesian_product", "lib": "<ranges>" }],
+        "ramda": [{ "symbol": "R.xprod" }]
+      }
+    },
+    {
+      "id": "seq.rotate",
+      "summary": "Cyclically rotate elements of a sequence left or right",
+      "category": "seq",
+      "signature": "(Seq<A>, Int) -> Seq<A>",
+      "hoogleTranslateId": 4104,
+      "langs": {
+        "rust": [{ "symbol": "slice::rotate_left" }],
+        "python": [{ "symbol": "collections.deque.rotate", "lib": "collections" }],
+        "cpp": [{ "symbol": "std::rotate", "lib": "<algorithm>" }],
+        "grain": [{ "symbol": "List.rotate" }],
+        "ruby": [{ "symbol": "Array#rotate" }]
+      }
+    },
+    {
+      "id": "seq.contains",
+      "summary": "Check whether a sequence contains a specific element",
+      "category": "seq",
+      "signature": "(Seq<A>, A) -> Bool",
+      "hoogleTranslateId": 17,
+      "langs": {
+        "ocaml": [{ "symbol": "List.mem" }],
+        "haskell": [{ "symbol": "elem", "lib": "Data.List" }],
+        "rust": [{ "symbol": "slice::contains" }],
+        "js": [{ "symbol": "Array.prototype.includes" }],
+        "gleam": [{ "symbol": "list.contains" }],
+        "grain": [{ "symbol": "List.contains" }],
+        "fsharp": [{ "symbol": "List.contains" }],
+        "cpp": [{ "symbol": "std::ranges::contains", "lib": "<algorithm>" }]
+      }
+    },
+    {
+      "id": "seq.intercalate",
+      "summary": "Insert a separator sequence between sub-sequences and concatenate",
+      "category": "seq",
+      "signature": "(Seq<Seq<A>>, Seq<A>) -> Seq<A>",
+      "langs": {
+        "haskell": [{ "symbol": "intercalate", "lib": "Data.List" }],
+        "rust": [{ "symbol": "slice::join" }],
+        "clojure": [{ "symbol": "interpose" }]
+      }
+    },
+    {
+      "id": "seq.get_item",
+      "summary": "Deconstruct a sequence into its first element and remaining tail",
+      "category": "seq",
+      "signature": "Seq<A> -> Option<(A, Seq<A>)>",
+      "langs": {
+        "workman": [{ "symbol": "List.getItem" }, { "symbol": "VectorSlice.getItem" }],
+        "sml": [{ "symbol": "List.getItem" }, { "symbol": "VectorSlice.getItem" }],
+        "haskell": [{ "symbol": "uncons", "lib": "Data.List" }],
+        "rust": [{ "symbol": "slice::split_first" }],
+        "gleam": [{ "symbol": "list.pop" }]
+      }
     }
   ]
 }

@@ -6,6 +6,8 @@
   "description": "Cross-language standard library & algorithm translation registry with CI verification",
   "scripts": {
     "build": "bun scripts/build.ts",
+    "enrich": "bun scripts/enrich.ts",
+    "inventories": "bun scripts/extract_inventories.ts",
     "verify": "bun scripts/verify.ts",
     "suggest": "bun scripts/suggest.ts",
     "discover": "bun scripts/discover.ts",

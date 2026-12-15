@@ -1,7 +1,7 @@
 {
   "target": "d",
-  "generatedAt": "2026-12-15T10:22:17.481Z",
-  "conceptCount": 13,
+  "generatedAt": "2026-12-15T10:47:24.924Z",
+  "conceptCount": 17,
   "bySymbol": {
     "iota": {
       "conceptId": "int.range",
@@ -860,6 +860,198 @@
         ],
         "scala": [
           "scan"
+        ]
+      }
+    },
+    "chunkBy": {
+      "conceptId": "seq.group_by",
+      "summary": "Group elements into buckets by a key function or equivalence predicate",
+      "aliases": [
+        "chunk_by",
+        "chunk_while",
+        "group",
+        "group_by",
+        "groupby",
+        "groupBy",
+        "partition-by",
+        "slice_when",
+        "splitWhen"
+      ],
+      "equivalents": {
+        "haskell": [
+          "groupBy"
+        ],
+        "python": [
+          "itertools.groupby"
+        ],
+        "gleam": [
+          "list.group"
+        ],
+        "fsharp": [
+          "List.groupBy"
+        ],
+        "js": [
+          "Object.groupBy",
+          "splitWhen"
+        ],
+        "scala": [
+          "Iterable.groupBy"
+        ],
+        "kotlin": [
+          "Iterable.groupBy"
+        ],
+        "elixir": [
+          "Enum.group_by",
+          "chunk_while"
+        ],
+        "cpp": [
+          "std::views::chunk_by"
+        ],
+        "clojure": [
+          "partition-by"
+        ],
+        "ruby": [
+          "chunk_while",
+          "slice_when"
+        ],
+        "rust": [
+          "chunk_by"
+        ]
+      }
+    },
+    "cartesianProduct": {
+      "conceptId": "seq.cartesian_product",
+      "summary": "Compute the Cartesian product of two sequences",
+      "aliases": [
+        "cartesian_product",
+        "cartesian-product",
+        "product",
+        "xprod"
+      ],
+      "equivalents": {
+        "python": [
+          "itertools.product"
+        ],
+        "cpp": [
+          "std::views::cartesian_product"
+        ],
+        "ramda": [
+          "R.xprod"
+        ],
+        "js": [
+          "xprod"
+        ],
+        "julia": [
+          "product"
+        ],
+        "racket": [
+          "cartesian-product"
+        ],
+        "ruby": [
+          "product"
+        ],
+        "rust": [
+          "cartesian_product"
+        ]
+      }
+    },
+    "bringToFront": {
+      "conceptId": "seq.rotate",
+      "summary": "Cyclically rotate elements of a sequence left or right",
+      "aliases": [
+        "Array#rotate",
+        "circshift",
+        "rotate",
+        "rotate_left"
+      ],
+      "equivalents": {
+        "rust": [
+          "slice::rotate_left"
+        ],
+        "python": [
+          "collections.deque.rotate"
+        ],
+        "cpp": [
+          "std::rotate"
+        ],
+        "grain": [
+          "List.rotate"
+        ],
+        "ruby": [
+          "Array#rotate",
+          "rotate"
+        ],
+        "java": [
+          "rotate"
+        ],
+        "julia": [
+          "circshift"
+        ]
+      }
+    },
+    "canFind": {
+      "conceptId": "seq.contains",
+      "summary": "Check whether a sequence contains a specific element",
+      "aliases": [
+        "contains",
+        "contains?",
+        "elem",
+        "in",
+        "include?",
+        "includes",
+        "mem",
+        "member",
+        "member?"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "List.mem"
+        ],
+        "haskell": [
+          "elem"
+        ],
+        "rust": [
+          "slice::contains"
+        ],
+        "js": [
+          "Array.prototype.includes"
+        ],
+        "gleam": [
+          "list.contains"
+        ],
+        "grain": [
+          "List.contains"
+        ],
+        "fsharp": [
+          "List.contains"
+        ],
+        "cpp": [
+          "std::ranges::contains"
+        ],
+        "clojure": [
+          "contains?"
+        ],
+        "elixir": [
+          "member?"
+        ],
+        "julia": [
+          "in",
+          "contains"
+        ],
+        "kotlin": [
+          "contains"
+        ],
+        "python": [
+          "in"
+        ],
+        "racket": [
+          "member"
+        ],
+        "ruby": [
+          "include?"
+        ],
+        "scala": [
+          "contains"
         ]
       }
     }

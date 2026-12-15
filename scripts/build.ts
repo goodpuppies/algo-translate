@@ -17,103 +17,14 @@ import {
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const conceptsDir = join(root, "concepts");
 const hooglePath = join(root, "data", "hoogle-translate.json");
-const wmCatalogPath = join(root, "..", "wm-mini", "docs", "api-catalog.json");
-const smlBasisDir = join(root, "..", "wm-mini", "research", "sml-basis-spec", "Basis");
+const enrichedPath = join(root, "data", "enriched-sigs.json");
 const distDir = join(root, "dist");
 const byLangDir = join(distDir, "by-lang");
 
-// Load optional Workman API catalog for live signatures, descriptions, and doc links
-const wmInfo = new Map<string, { sig: string; desc?: string; doc: string; lib: string }>();
-if (existsSync(wmCatalogPath)) {
-  const catalog = JSON.parse(readFileSync(wmCatalogPath, "utf8")) as {
-    modules: {
-      name: string;
-      slug: string;
-      scope: string;
-      values: { name: string; signature: string; doc?: { description?: string } }[];
-    }[];
-  };
-  for (const mod of catalog.modules) {
-    for (const v of mod.values) {
-      wmInfo.set(`${mod.name}.${v.name}`, {
-        sig: v.signature,
-        desc: v.doc?.description?.split("\n")[0],
-        doc: `https://workman.petplay.fi/#/api/${mod.slug}/${encodeURIComponent(v.name)}`,
-        lib: mod.scope,
-      });
-    }
-  }
-}
-
-// Load optional SML Basis spec HTML for exact SML signatures and official doc links
-const smlInfo = new Map<string, { sig: string; doc: string; lib: string }>();
-if (existsSync(smlBasisDir)) {
-  const smlFiles: Record<string, string> = {
-    "list.html": "List",
-    "list-pair.html": "ListPair",
-    "option.html": "Option",
-    "string.html": "String",
-    "char.html": "Char",
-    "vector.html": "Vector",
-    "vector-slice.html": "VectorSlice",
-    "integer.html": "Int",
-    "real.html": "Real",
-    "math.html": "Math",
-    "word.html": "Word",
-    "bool.html": "Bool",
-    "general.html": "General",
-    "byte.html": "Byte",
-    "string-cvt.html": "StringCvt",
-  };
-  const decodeHtml = (s: string) =>
-    s
-      .replace(/<[^>]+>/g, "")
-      .replace(/&nbsp;/g, " ")
-      .replace(/&gt;/g, ">")
-      .replace(/&lt;/g, "<")
-      .replace(/&amp;/g, "&")
-      .replace(/\s+/g, " ")
-      .trim();
-  const valRe = /<B>val<\/B>&nbsp;<A NAME="(SIG:[^"]+:VAL):SPEC"[^>]*>([^<]+)<\/A>&nbsp;<B>:<\/B>&nbsp;([^\n]+)<BR>/g;
-  for (const [file, structName] of Object.entries(smlFiles)) {
-    const full = join(smlBasisDir, file);
-    if (!existsSync(full)) continue;
-    const html = readFileSync(full, "utf8");
-    for (const m of html.matchAll(valRe)) {
-      const anchor = m[1];
-      const name = decodeHtml(m[2]);
-      const sig = decodeHtml(m[3]);
-      smlInfo.set(`${structName}.${name}`, {
-        sig,
-        doc: `https://smlfamily.github.io/Basis/${file}#${anchor}`,
-        lib: "Basis",
-      });
-    }
-  }
-}
-
-const enrichedFallbackPath = join(root, "data", "enriched-sigs.json");
-if (wmInfo.size > 0 || smlInfo.size > 0) {
-  mkdirSync(join(root, "data"), { recursive: true });
-  writeFileSync(
-    enrichedFallbackPath,
-    JSON.stringify(
-      {
-        workman: Object.fromEntries(wmInfo),
-        sml: Object.fromEntries(smlInfo),
-      },
-      null,
-      2,
-    ) + "\n",
-  );
-} else if (existsSync(enrichedFallbackPath)) {
-  const cached = JSON.parse(readFileSync(enrichedFallbackPath, "utf8")) as {
-    workman?: Record<string, { sig: string; desc?: string; doc: string; lib: string }>;
-    sml?: Record<string, { sig: string; doc: string; lib: string }>;
-  };
-  for (const [k, v] of Object.entries(cached.workman ?? {})) wmInfo.set(k, v);
-  for (const [k, v] of Object.entries(cached.sml ?? {})) smlInfo.set(k, v);
-}
+type EnrichedMeta = { sig?: string; desc?: string; doc?: string; lib?: string };
+const enrichedByLang: Record<string, Record<string, EnrichedMeta>> = existsSync(enrichedPath)
+  ? (JSON.parse(readFileSync(enrichedPath, "utf8")) as Record<string, Record<string, EnrichedMeta>>)
+  : {};
 
 const hoogleGroups: Record<string, Record<string, LangEntry[]>> = existsSync(hooglePath)
   ? (JSON.parse(readFileSync(hooglePath, "utf8")) as { groups: Record<string, Record<string, LangEntry[]>> }).groups
@@ -160,22 +71,17 @@ for (const file of conceptFiles) {
       }
     }
 
-    // Enrich Workman & SML entries with real signatures, descriptions, and doc links
-    for (const e of mergedLangs.workman ?? []) {
-      const info = wmInfo.get(e.symbol);
-      if (info) {
-        e.sig ??= info.sig;
-        e.lib ??= info.lib;
-        e.doc ??= info.doc;
+    // Enrich all languages from data/enriched-sigs.json
+    for (const [lang, entries] of Object.entries(mergedLangs)) {
+      const table = enrichedByLang[lang];
+      if (!table) continue;
+      for (const e of entries) {
+        const info = table[e.symbol];
+        if (!info) continue;
+        if (!e.sig && info.sig) e.sig = info.sig;
+        if (!e.lib && info.lib) e.lib = info.lib;
+        if (!e.doc && info.doc) e.doc = info.doc;
         if (!e.desc && info.desc) e.desc = info.desc;
-      }
-    }
-    for (const e of mergedLangs.sml ?? []) {
-      const info = smlInfo.get(e.symbol);
-      if (info) {
-        e.sig ??= info.sig;
-        e.lib ??= info.lib;
-        e.doc ??= info.doc;
       }
     }
 
@@ -204,7 +110,7 @@ for (const c of allConcepts) {
 
 let writtenLangs = 0;
 for (const target of [...allLangs].sort()) {
-  const bySymbol: TargetAliasIndex["bySymbol"] = {};
+  const bySymbol: TargetAliasIndex["bySymbol"] = Object.create(null);
   let conceptCount = 0;
 
   for (const c of allConcepts) {
@@ -264,7 +170,98 @@ for (const target of [...allLangs].sort()) {
   }
 }
 
-for (const asset of ["index.html", "workman.svg"]) {
+// Build coverage report from data/stdlib-inventories.json
+const invPath = join(root, "data", "stdlib-inventories.json");
+if (existsSync(invPath)) {
+  const invFile = JSON.parse(readFileSync(invPath, "utf8")) as {
+    generatedAt: string;
+    inventories: Record<
+      string,
+      {
+        lang: string;
+        label: string;
+        source: string;
+        modules: { name: string; scope?: string; docUrl?: string; symbols: string[] }[];
+      }
+    >;
+  };
+
+  // Map lang -> symbol -> conceptIds[]
+  const coveredByLang = new Map<string, Map<string, string[]>>();
+  const conceptCountsByLang: Record<string, number> = {};
+  for (const c of allConcepts) {
+    for (const [lang, entries] of Object.entries(c.langs)) {
+      if (!entries || entries.length === 0) continue;
+      conceptCountsByLang[lang] = (conceptCountsByLang[lang] ?? 0) + 1;
+      let map = coveredByLang.get(lang);
+      if (!map) {
+        map = new Map();
+        coveredByLang.set(lang, map);
+      }
+      for (const e of entries) {
+        const list = map.get(e.symbol) ?? [];
+        if (!list.includes(c.id)) list.push(c.id);
+        map.set(e.symbol, list);
+      }
+    }
+  }
+
+  const languages = Object.values(invFile.inventories).map((inv) => {
+    const symMap = coveredByLang.get(inv.lang) ?? new Map<string, string[]>();
+    let totalSymbols = 0;
+    let coveredSymbols = 0;
+    const modules = inv.modules.map((mod) => {
+      const covered: { symbol: string; concepts: string[] }[] = [];
+      const missing: string[] = [];
+      for (const sym of mod.symbols) {
+        const hits = symMap.get(sym);
+        if (hits && hits.length > 0) {
+          covered.push({ symbol: sym, concepts: hits });
+        } else {
+          missing.push(sym);
+        }
+      }
+      totalSymbols += mod.symbols.length;
+      coveredSymbols += covered.length;
+      return {
+        name: mod.name,
+        scope: mod.scope,
+        docUrl: mod.docUrl,
+        total: mod.symbols.length,
+        covered: covered.length,
+        percent: mod.symbols.length > 0 ? Math.round((covered.length / mod.symbols.length) * 1000) / 10 : 0,
+        coveredItems: covered,
+        missingItems: missing,
+      };
+    });
+    return {
+      lang: inv.lang,
+      label: inv.label,
+      source: inv.source,
+      totalSymbols,
+      coveredSymbols,
+      percent: totalSymbols > 0 ? Math.round((coveredSymbols / totalSymbols) * 1000) / 10 : 0,
+      modules,
+    };
+  });
+
+  writeFileSync(
+    join(distDir, "coverage.json"),
+    JSON.stringify(
+      {
+        generatedAt,
+        inventoryGeneratedAt: invFile.generatedAt,
+        totalConcepts: allConcepts.length,
+        conceptCountsByLang,
+        languages,
+      },
+      null,
+      2,
+    ) + "\n",
+  );
+}
+
+for (const asset of ["index.html", "workman.svg", "grain.svg"]) {
   const src = join(root, "web", asset);
   if (existsSync(src)) {
     copyFileSync(src, join(distDir, asset));
@@ -272,5 +269,5 @@ for (const asset of ["index.html", "workman.svg"]) {
 }
 
 console.log(
-  `built ${allConcepts.length} concepts -> dist/concepts.json + dist/index.html + ${writtenLangs} target indices in dist/by-lang/`,
+  `built ${allConcepts.length} concepts -> dist/concepts.json + dist/coverage.json + dist/index.html + ${writtenLangs} target indices in dist/by-lang/`,
 );

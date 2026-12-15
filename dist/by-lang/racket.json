@@ -1,7 +1,7 @@
 {
   "target": "racket",
-  "generatedAt": "2026-12-15T10:22:17.481Z",
-  "conceptCount": 11,
+  "generatedAt": "2026-12-15T10:47:24.924Z",
+  "conceptCount": 14,
   "bySymbol": {
     "range": {
       "conceptId": "int.range",
@@ -689,6 +689,171 @@
         ],
         "rust": [
           "intersperse"
+        ]
+      }
+    },
+    "append": {
+      "conceptId": "seq.append",
+      "summary": "Concatenate two sequences",
+      "aliases": [
+        "@",
+        "++",
+        "append!",
+        "appendedAll",
+        "chain",
+        "concat",
+        "vcat"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.append"
+        ],
+        "sml": [
+          "List.@"
+        ],
+        "ocaml": [
+          "List.append"
+        ],
+        "haskell": [
+          "++"
+        ],
+        "rust": [
+          "Iterator::chain",
+          "append"
+        ],
+        "js": [
+          "Array.prototype.concat"
+        ],
+        "python": [
+          "itertools.chain",
+          "append"
+        ],
+        "gleam": [
+          "list.append"
+        ],
+        "grain": [
+          "List.append"
+        ],
+        "fsharp": [
+          "List.append"
+        ],
+        "cpp": [
+          "concat"
+        ],
+        "clojure": [
+          "concat"
+        ],
+        "elixir": [
+          "concat"
+        ],
+        "julia": [
+          "vcat",
+          "append!"
+        ],
+        "scala": [
+          "appendedAll"
+        ]
+      }
+    },
+    "cartesian-product": {
+      "conceptId": "seq.cartesian_product",
+      "summary": "Compute the Cartesian product of two sequences",
+      "aliases": [
+        "cartesian_product",
+        "cartesianProduct",
+        "product",
+        "xprod"
+      ],
+      "equivalents": {
+        "python": [
+          "itertools.product"
+        ],
+        "cpp": [
+          "std::views::cartesian_product"
+        ],
+        "ramda": [
+          "R.xprod"
+        ],
+        "d": [
+          "cartesianProduct"
+        ],
+        "js": [
+          "xprod"
+        ],
+        "julia": [
+          "product"
+        ],
+        "ruby": [
+          "product"
+        ],
+        "rust": [
+          "cartesian_product"
+        ]
+      }
+    },
+    "member": {
+      "conceptId": "seq.contains",
+      "summary": "Check whether a sequence contains a specific element",
+      "aliases": [
+        "canFind",
+        "contains",
+        "contains?",
+        "elem",
+        "in",
+        "include?",
+        "includes",
+        "mem",
+        "member?"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "List.mem"
+        ],
+        "haskell": [
+          "elem"
+        ],
+        "rust": [
+          "slice::contains"
+        ],
+        "js": [
+          "Array.prototype.includes"
+        ],
+        "gleam": [
+          "list.contains"
+        ],
+        "grain": [
+          "List.contains"
+        ],
+        "fsharp": [
+          "List.contains"
+        ],
+        "cpp": [
+          "std::ranges::contains"
+        ],
+        "clojure": [
+          "contains?"
+        ],
+        "d": [
+          "canFind"
+        ],
+        "elixir": [
+          "member?"
+        ],
+        "julia": [
+          "in",
+          "contains"
+        ],
+        "kotlin": [
+          "contains"
+        ],
+        "python": [
+          "in"
+        ],
+        "ruby": [
+          "include?"
+        ],
+        "scala": [
+          "contains"
         ]
       }
     }

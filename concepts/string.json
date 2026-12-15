@@ -159,6 +159,255 @@
         "rust": [{ "symbol": "str::strip_suffix" }],
         "python": [{ "symbol": "str.removesuffix", "lib": "builtins" }]
       }
+    },
+    {
+      "id": "str.trim_start",
+      "summary": "Remove leading whitespace from a string",
+      "category": "string",
+      "signature": "String -> String",
+      "langs": {
+        "workman": [{ "symbol": "String.trimStart" }, { "symbol": "Text.trimStart" }],
+        "rust": [{ "symbol": "str::trim_start" }],
+        "js": [{ "symbol": "String.prototype.trimStart" }],
+        "python": [{ "symbol": "str.lstrip", "lib": "builtins" }],
+        "gleam": [{ "symbol": "string.trim_start" }],
+        "grain": [{ "symbol": "String.trimStart" }]
+      }
+    },
+    {
+      "id": "str.trim_end",
+      "summary": "Remove trailing whitespace from a string",
+      "category": "string",
+      "signature": "String -> String",
+      "langs": {
+        "workman": [{ "symbol": "String.trimEnd" }, { "symbol": "Text.trimEnd" }],
+        "rust": [{ "symbol": "str::trim_end" }],
+        "js": [{ "symbol": "String.prototype.trimEnd" }],
+        "python": [{ "symbol": "str.rstrip", "lib": "builtins" }],
+        "gleam": [{ "symbol": "string.trim_end" }],
+        "grain": [{ "symbol": "String.trimEnd" }]
+      }
+    },
+    {
+      "id": "str.pad_left",
+      "summary": "Pad a string on the left to a target width",
+      "category": "string",
+      "signature": "(String, Int, Char) -> String",
+      "langs": {
+        "workman": [{ "symbol": "StringCvt.padLeft" }, { "symbol": "StringCvt.padLeft32" }],
+        "sml": [{ "symbol": "StringCvt.padLeft" }],
+        "js": [{ "symbol": "String.prototype.padStart" }],
+        "python": [{ "symbol": "str.rjust", "lib": "builtins" }],
+        "gleam": [{ "symbol": "string.pad_start" }]
+      }
+    },
+    {
+      "id": "str.pad_right",
+      "summary": "Pad a string on the right to a target width",
+      "category": "string",
+      "signature": "(String, Int, Char) -> String",
+      "langs": {
+        "workman": [{ "symbol": "StringCvt.padRight" }, { "symbol": "StringCvt.padRight32" }],
+        "sml": [{ "symbol": "StringCvt.padRight" }],
+        "js": [{ "symbol": "String.prototype.padEnd" }],
+        "python": [{ "symbol": "str.ljust", "lib": "builtins" }],
+        "gleam": [{ "symbol": "string.pad_end" }]
+      }
+    },
+    {
+      "id": "str.substring",
+      "summary": "Extract a slice of a string by start index and length",
+      "category": "string",
+      "signature": "(String, Int, Int) -> String",
+      "langs": {
+        "workman": [{ "symbol": "String.substring" }, { "symbol": "String.substring32" }, { "symbol": "Text.substring" }],
+        "sml": [{ "symbol": "String.substring" }],
+        "ocaml": [{ "symbol": "String.sub" }],
+        "js": [{ "symbol": "String.prototype.slice" }],
+        "gleam": [{ "symbol": "string.slice" }],
+        "grain": [{ "symbol": "String.slice" }]
+      }
+    },
+    {
+      "id": "str.concat",
+      "summary": "Concatenate a list of strings with no separator",
+      "category": "string",
+      "signature": "Seq<String> -> String",
+      "langs": {
+        "workman": [{ "symbol": "String.concat" }],
+        "sml": [{ "symbol": "String.concat" }],
+        "ocaml": [{ "symbol": "String.concat" }],
+        "haskell": [{ "symbol": "concat", "lib": "Data.List" }],
+        "gleam": [{ "symbol": "string.concat" }],
+        "grain": [{ "symbol": "String.concat" }],
+        "fsharp": [{ "symbol": "String.concat" }]
+      }
+    },
+    {
+      "id": "str.from_char",
+      "summary": "Create a single-character string from a character",
+      "category": "string",
+      "signature": "Char -> String",
+      "langs": {
+        "workman": [{ "symbol": "String.str" }, { "symbol": "String.fromChar" }, { "symbol": "Text.str" }],
+        "sml": [{ "symbol": "String.str" }],
+        "ocaml": [{ "symbol": "String.make" }],
+        "rust": [{ "symbol": "char::to_string" }],
+        "grain": [{ "symbol": "Char.toString" }]
+      }
+    },
+    {
+      "id": "str.explode",
+      "summary": "Convert a string into a list of its characters",
+      "category": "string",
+      "signature": "String -> Seq<Char>",
+      "langs": {
+        "workman": [{ "symbol": "Text.explode" }, { "symbol": "String.toList" }],
+        "sml": [{ "symbol": "String.explode" }],
+        "rust": [{ "symbol": "str::chars" }],
+        "gleam": [{ "symbol": "string.to_graphemes" }],
+        "grain": [{ "symbol": "String.explode" }]
+      }
+    },
+    {
+      "id": "str.implode",
+      "summary": "Convert a list of characters into a string",
+      "category": "string",
+      "signature": "Seq<Char> -> String",
+      "langs": {
+        "workman": [{ "symbol": "Text.implode" }],
+        "sml": [{ "symbol": "String.implode" }],
+        "grain": [{ "symbol": "String.implode" }]
+      }
+    },
+    {
+      "id": "str.map",
+      "summary": "Transform every character of a string with a function",
+      "category": "string",
+      "signature": "(String, Char -> Char) -> String",
+      "langs": {
+        "workman": [{ "symbol": "String.map" }, { "symbol": "Text.map" }],
+        "sml": [{ "symbol": "String.map" }],
+        "ocaml": [{ "symbol": "String.map" }],
+        "fsharp": [{ "symbol": "String.map" }]
+      }
+    },
+    {
+      "id": "str.fields",
+      "summary": "Split a string on delimiter characters, preserving empty fields",
+      "category": "string",
+      "signature": "(String, Char -> Bool) -> Seq<String>",
+      "langs": {
+        "workman": [{ "symbol": "String.fields" }, { "symbol": "Text.fields" }],
+        "sml": [{ "symbol": "String.fields" }],
+        "rust": [{ "symbol": "str::split" }]
+      }
+    },
+    {
+      "id": "str.tokens",
+      "summary": "Split a string on delimiter characters, omitting empty tokens",
+      "category": "string",
+      "signature": "(String, Char -> Bool) -> Seq<String>",
+      "langs": {
+        "workman": [{ "symbol": "String.tokens" }, { "symbol": "Text.tokens" }],
+        "sml": [{ "symbol": "String.tokens" }],
+        "haskell": [{ "symbol": "words", "lib": "Data.List" }],
+        "rust": [{ "symbol": "str::split_whitespace" }]
+      }
+    },
+    {
+      "id": "str.compare",
+      "summary": "Compare two strings lexicographically",
+      "category": "string",
+      "signature": "(String, String) -> Order",
+      "langs": {
+        "workman": [{ "symbol": "String.compare" }, { "symbol": "Text.compare" }],
+        "sml": [{ "symbol": "String.compare" }],
+        "ocaml": [{ "symbol": "String.compare" }],
+        "gleam": [{ "symbol": "string.compare" }],
+        "js": [{ "symbol": "String.prototype.localeCompare" }]
+      }
+    },
+    {
+      "id": "str.to_bytes",
+      "summary": "Encode a string to a UTF-8 byte sequence",
+      "category": "string",
+      "signature": "String -> Bytes",
+      "langs": {
+        "workman": [{ "symbol": "Byte.stringToBytes" }, { "symbol": "Text.toUtf8" }],
+        "sml": [{ "symbol": "Byte.stringToBytes" }],
+        "rust": [{ "symbol": "str::as_bytes" }],
+        "python": [{ "symbol": "str.encode", "lib": "builtins" }],
+        "ocaml": [{ "symbol": "Bytes.of_string" }],
+        "grain": [{ "symbol": "Bytes.fromString" }]
+      }
+    },
+    {
+      "id": "str.from_bytes",
+      "summary": "Decode a UTF-8 byte sequence into a string",
+      "category": "string",
+      "signature": "Bytes -> Result<String, E>",
+      "langs": {
+        "workman": [{ "symbol": "Byte.bytesToString" }, { "symbol": "Text.fromUtf8" }],
+        "sml": [{ "symbol": "Byte.bytesToString" }],
+        "rust": [{ "symbol": "std::str::from_utf8" }],
+        "python": [{ "symbol": "bytes.decode", "lib": "builtins" }],
+        "ocaml": [{ "symbol": "Bytes.to_string" }],
+        "grain": [{ "symbol": "Bytes.toString" }]
+      }
+    },
+    {
+      "id": "str.repeat",
+      "summary": "Repeat a string n times",
+      "category": "string",
+      "signature": "(String, Int) -> String",
+      "langs": {
+        "workman": [{ "symbol": "StringCvt.repeat32" }],
+        "rust": [{ "symbol": "str::repeat" }],
+        "js": [{ "symbol": "String.prototype.repeat" }],
+        "gleam": [{ "symbol": "string.repeat" }],
+        "fsharp": [{ "symbol": "String.replicate" }]
+      }
+    },
+    {
+      "id": "str.index_of",
+      "summary": "Find the first index of a substring within a string",
+      "category": "string",
+      "signature": "(String, String) -> Option<Int>",
+      "langs": {
+        "rust": [{ "symbol": "str::find" }],
+        "js": [{ "symbol": "String.prototype.indexOf" }],
+        "python": [{ "symbol": "str.find", "lib": "builtins" }],
+        "grain": [{ "symbol": "String.indexOf" }]
+      }
+    },
+    {
+      "id": "str.to_lower",
+      "summary": "Convert all characters in a string to lowercase",
+      "category": "string",
+      "signature": "String -> String",
+      "langs": {
+        "rust": [{ "symbol": "str::to_lowercase" }],
+        "js": [{ "symbol": "String.prototype.toLowerCase" }],
+        "python": [{ "symbol": "str.lower", "lib": "builtins" }],
+        "ocaml": [{ "symbol": "String.lowercase_ascii" }],
+        "gleam": [{ "symbol": "string.lowercase" }],
+        "grain": [{ "symbol": "String.toAsciiLowercase" }]
+      }
+    },
+    {
+      "id": "str.to_upper",
+      "summary": "Convert all characters in a string to uppercase",
+      "category": "string",
+      "signature": "String -> String",
+      "langs": {
+        "rust": [{ "symbol": "str::to_uppercase" }],
+        "js": [{ "symbol": "String.prototype.toUpperCase" }],
+        "python": [{ "symbol": "str.upper", "lib": "builtins" }],
+        "ocaml": [{ "symbol": "String.uppercase_ascii" }],
+        "gleam": [{ "symbol": "string.uppercase" }],
+        "grain": [{ "symbol": "String.toAsciiUppercase" }]
+      }
     }
   ]
 }

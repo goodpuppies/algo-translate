@@ -1,8 +1,275 @@
 {
   "target": "elixir",
-  "generatedAt": "2026-12-15T10:22:17.481Z",
-  "conceptCount": 10,
+  "generatedAt": "2026-12-15T10:47:24.924Z",
+  "conceptCount": 24,
   "bySymbol": {
+    "Function.identity": {
+      "conceptId": "fn.identity",
+      "summary": "Return the input value unchanged",
+      "aliases": [
+        "id"
+      ],
+      "equivalents": {
+        "haskell": [
+          "id"
+        ],
+        "ocaml": [
+          "Fun.id"
+        ],
+        "rust": [
+          "std::convert::identity"
+        ],
+        "gleam": [
+          "function.identity"
+        ],
+        "grain": [
+          "Function.identity"
+        ],
+        "fsharp": [
+          "id"
+        ],
+        "cpp": [
+          "std::identity"
+        ],
+        "scala": [
+          "Predef.identity"
+        ],
+        "clojure": [
+          "identity"
+        ]
+      }
+    },
+    "Kernel.tap": {
+      "conceptId": "fn.before",
+      "summary": "Evaluate first expression, then second for side effects, returning the first value",
+      "aliases": [
+        "before",
+        "Object#tap"
+      ],
+      "equivalents": {
+        "workman": [
+          "General.before"
+        ],
+        "sml": [
+          "General.before"
+        ],
+        "gleam": [
+          "function.tap"
+        ],
+        "ruby": [
+          "Object#tap"
+        ]
+      }
+    },
+    "elem": {
+      "conceptId": "pair.fst",
+      "summary": "Extract the first element of a 2-tuple",
+      "aliases": [
+        "first",
+        "fst"
+      ],
+      "equivalents": {
+        "haskell": [
+          "fst"
+        ],
+        "ocaml": [
+          "fst"
+        ],
+        "fsharp": [
+          "fst"
+        ],
+        "gleam": [
+          "pair.first"
+        ],
+        "clojure": [
+          "first"
+        ]
+      }
+    },
+    "min": {
+      "conceptId": "int.min",
+      "summary": "Return the smaller of two numbers",
+      "aliases": [
+        "max",
+        "min_by",
+        "min_element",
+        "minBy",
+        "minimum",
+        "minimumBy"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.min",
+          "Int64.min",
+          "Real64.min"
+        ],
+        "sml": [
+          "Int.min",
+          "Real.min"
+        ],
+        "ocaml": [
+          "Int.min"
+        ],
+        "haskell": [
+          "min",
+          "minimum"
+        ],
+        "js": [
+          "Math.min"
+        ],
+        "python": [
+          "min"
+        ],
+        "gleam": [
+          "int.min"
+        ],
+        "csharp": [
+          "Min"
+        ],
+        "cpp": [
+          "min_element"
+        ],
+        "common_lisp": [
+          "min"
+        ],
+        "java": [
+          "min"
+        ],
+        "julia": [
+          "minimum"
+        ],
+        "kotlin": [
+          "min"
+        ],
+        "ruby": [
+          "min"
+        ],
+        "rust": [
+          "min"
+        ],
+        "scala": [
+          "min"
+        ]
+      }
+    },
+    "max": {
+      "conceptId": "int.max",
+      "summary": "Return the larger of two numbers",
+      "aliases": [
+        "max_by",
+        "max_element",
+        "maxBy",
+        "maximum",
+        "maximumBy"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.max",
+          "Int64.max",
+          "Real64.max"
+        ],
+        "sml": [
+          "Int.max",
+          "Real.max"
+        ],
+        "ocaml": [
+          "Int.max"
+        ],
+        "haskell": [
+          "max",
+          "maximum"
+        ],
+        "js": [
+          "Math.max"
+        ],
+        "python": [
+          "max"
+        ],
+        "gleam": [
+          "int.max"
+        ],
+        "csharp": [
+          "Max"
+        ],
+        "cpp": [
+          "max_element"
+        ],
+        "common_lisp": [
+          "max"
+        ],
+        "java": [
+          "max"
+        ],
+        "julia": [
+          "maximum"
+        ],
+        "kotlin": [
+          "max"
+        ],
+        "ruby": [
+          "max"
+        ],
+        "rust": [
+          "max"
+        ],
+        "scala": [
+          "max"
+        ]
+      }
+    },
+    "to_string": {
+      "conceptId": "int.to_string",
+      "summary": "Format an integer as a decimal string",
+      "aliases": [
+        "show",
+        "str",
+        "string",
+        "to_s",
+        "toString"
+      ],
+      "equivalents": {
+        "workman": [
+          "Int32.toString",
+          "Int64.toString"
+        ],
+        "sml": [
+          "Int.toString"
+        ],
+        "ocaml": [
+          "Int.to_string"
+        ],
+        "haskell": [
+          "show"
+        ],
+        "python": [
+          "str"
+        ],
+        "gleam": [
+          "int.to_string"
+        ],
+        "cpp": [
+          "to_string"
+        ],
+        "clojure": [
+          "str"
+        ],
+        "js": [
+          "toString"
+        ],
+        "julia": [
+          "string"
+        ],
+        "ruby": [
+          "to_s"
+        ],
+        "rust": [
+          "to_string"
+        ],
+        "scala": [
+          "toString"
+        ]
+      }
+    },
     "map": {
       "conceptId": "seq.map",
       "summary": "Transform every element of a sequence with a function",
@@ -629,6 +896,320 @@
         ],
         "rust": [
           "intersperse"
+        ]
+      }
+    },
+    "concat": {
+      "conceptId": "seq.append",
+      "summary": "Concatenate two sequences",
+      "aliases": [
+        "@",
+        "++",
+        "append",
+        "append!",
+        "appendedAll",
+        "chain",
+        "vcat"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.append"
+        ],
+        "sml": [
+          "List.@"
+        ],
+        "ocaml": [
+          "List.append"
+        ],
+        "haskell": [
+          "++"
+        ],
+        "rust": [
+          "Iterator::chain",
+          "append"
+        ],
+        "js": [
+          "Array.prototype.concat"
+        ],
+        "python": [
+          "itertools.chain",
+          "append"
+        ],
+        "gleam": [
+          "list.append"
+        ],
+        "grain": [
+          "List.append"
+        ],
+        "fsharp": [
+          "List.append"
+        ],
+        "cpp": [
+          "concat"
+        ],
+        "clojure": [
+          "concat"
+        ],
+        "julia": [
+          "vcat",
+          "append!"
+        ],
+        "racket": [
+          "append"
+        ],
+        "scala": [
+          "appendedAll"
+        ]
+      }
+    },
+    "Enum.split_while": {
+      "conceptId": "seq.span",
+      "summary": "Split a sequence into the longest leading prefix matching predicate and the remainder",
+      "aliases": [
+        "span"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.span"
+        ],
+        "haskell": [
+          "span"
+        ],
+        "gleam": [
+          "list.split_while"
+        ],
+        "scala": [
+          "Iterable.span"
+        ]
+      }
+    },
+    "Enum.split": {
+      "conceptId": "seq.split_at",
+      "summary": "Split a sequence at index n into prefix and suffix",
+      "aliases": [
+        "split_at",
+        "splitAt",
+        "splitAt32"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.splitAt",
+          "List.splitAt32"
+        ],
+        "haskell": [
+          "splitAt"
+        ],
+        "rust": [
+          "slice::split_at"
+        ],
+        "gleam": [
+          "list.split"
+        ],
+        "fsharp": [
+          "List.splitAt"
+        ],
+        "scala": [
+          "Iterable.splitAt"
+        ]
+      }
+    },
+    "Stream.unfold": {
+      "conceptId": "seq.unfold",
+      "summary": "Build a sequence iteratively from a seed state until the step function stops",
+      "aliases": [
+        "from_fn",
+        "unfoldr"
+      ],
+      "equivalents": {
+        "workman": [
+          "List.unfold"
+        ],
+        "haskell": [
+          "unfoldr"
+        ],
+        "rust": [
+          "std::iter::from_fn"
+        ],
+        "fsharp": [
+          "List.unfold"
+        ],
+        "scala": [
+          "List.unfold"
+        ]
+      }
+    },
+    "Enum.group_by": {
+      "conceptId": "seq.group_by",
+      "summary": "Group elements into buckets by a key function or equivalence predicate",
+      "aliases": [
+        "chunk_by",
+        "chunk_while",
+        "chunkBy",
+        "group",
+        "groupby",
+        "groupBy",
+        "partition-by",
+        "slice_when",
+        "splitWhen"
+      ],
+      "equivalents": {
+        "haskell": [
+          "groupBy"
+        ],
+        "python": [
+          "itertools.groupby"
+        ],
+        "gleam": [
+          "list.group"
+        ],
+        "fsharp": [
+          "List.groupBy"
+        ],
+        "js": [
+          "Object.groupBy",
+          "splitWhen"
+        ],
+        "scala": [
+          "Iterable.groupBy"
+        ],
+        "kotlin": [
+          "Iterable.groupBy"
+        ],
+        "cpp": [
+          "std::views::chunk_by"
+        ],
+        "clojure": [
+          "partition-by"
+        ],
+        "d": [
+          "chunkBy"
+        ],
+        "ruby": [
+          "chunk_while",
+          "slice_when"
+        ],
+        "rust": [
+          "chunk_by"
+        ]
+      }
+    },
+    "chunk_while": {
+      "conceptId": "seq.group_by",
+      "summary": "Group elements into buckets by a key function or equivalence predicate",
+      "aliases": [
+        "chunk_by",
+        "chunkBy",
+        "group",
+        "groupby",
+        "groupBy",
+        "partition-by",
+        "slice_when",
+        "splitWhen"
+      ],
+      "equivalents": {
+        "haskell": [
+          "groupBy"
+        ],
+        "python": [
+          "itertools.groupby"
+        ],
+        "gleam": [
+          "list.group"
+        ],
+        "fsharp": [
+          "List.groupBy"
+        ],
+        "js": [
+          "Object.groupBy",
+          "splitWhen"
+        ],
+        "scala": [
+          "Iterable.groupBy"
+        ],
+        "kotlin": [
+          "Iterable.groupBy"
+        ],
+        "cpp": [
+          "std::views::chunk_by"
+        ],
+        "clojure": [
+          "partition-by"
+        ],
+        "d": [
+          "chunkBy"
+        ],
+        "ruby": [
+          "chunk_while",
+          "slice_when"
+        ],
+        "rust": [
+          "chunk_by"
+        ]
+      }
+    },
+    "member?": {
+      "conceptId": "seq.contains",
+      "summary": "Check whether a sequence contains a specific element",
+      "aliases": [
+        "canFind",
+        "contains",
+        "contains?",
+        "elem",
+        "in",
+        "include?",
+        "includes",
+        "mem",
+        "member"
+      ],
+      "equivalents": {
+        "ocaml": [
+          "List.mem"
+        ],
+        "haskell": [
+          "elem"
+        ],
+        "rust": [
+          "slice::contains"
+        ],
+        "js": [
+          "Array.prototype.includes"
+        ],
+        "gleam": [
+          "list.contains"
+        ],
+        "grain": [
+          "List.contains"
+        ],
+        "fsharp": [
+          "List.contains"
+        ],
+        "cpp": [
+          "std::ranges::contains"
+        ],
+        "clojure": [
+          "contains?"
+        ],
+        "d": [
+          "canFind"
+        ],
+        "julia": [
+          "in",
+          "contains"
+        ],
+        "kotlin": [
+          "contains"
+        ],
+        "python": [
+          "in"
+        ],
+        "racket": [
+          "member"
+        ],
+        "ruby": [
+          "include?"
+        ],
+        "scala": [
+          "contains"
         ]
       }
     }

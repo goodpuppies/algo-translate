@@ -53,6 +53,80 @@
       }
     },
     {
+      "id": "int.abs",
+      "summary": "Return the absolute value (magnitude) of a number",
+      "category": "math",
+      "signature": "Int -> Int",
+      "langs": {
+        "workman": [{ "symbol": "Int32.abs" }, { "symbol": "Int64.abs" }, { "symbol": "Real64.abs" }],
+        "sml": [{ "symbol": "Int.abs" }, { "symbol": "Real.abs" }],
+        "ocaml": [{ "symbol": "Int.abs" }],
+        "haskell": [{ "symbol": "abs", "lib": "Prelude" }],
+        "js": [{ "symbol": "Math.abs" }],
+        "python": [{ "symbol": "abs", "lib": "builtins" }],
+        "gleam": [{ "symbol": "int.absolute_value" }]
+      }
+    },
+    {
+      "id": "int.min",
+      "summary": "Return the smaller of two numbers",
+      "category": "math",
+      "signature": "(Int, Int) -> Int",
+      "hoogleTranslateId": 38,
+      "langs": {
+        "workman": [{ "symbol": "Int32.min" }, { "symbol": "Int64.min" }, { "symbol": "Real64.min" }],
+        "sml": [{ "symbol": "Int.min" }, { "symbol": "Real.min" }],
+        "ocaml": [{ "symbol": "Int.min" }],
+        "haskell": [{ "symbol": "min", "lib": "Prelude" }],
+        "js": [{ "symbol": "Math.min" }],
+        "python": [{ "symbol": "min", "lib": "builtins" }],
+        "gleam": [{ "symbol": "int.min" }]
+      }
+    },
+    {
+      "id": "int.max",
+      "summary": "Return the larger of two numbers",
+      "category": "math",
+      "signature": "(Int, Int) -> Int",
+      "hoogleTranslateId": 37,
+      "langs": {
+        "workman": [{ "symbol": "Int32.max" }, { "symbol": "Int64.max" }, { "symbol": "Real64.max" }],
+        "sml": [{ "symbol": "Int.max" }, { "symbol": "Real.max" }],
+        "ocaml": [{ "symbol": "Int.max" }],
+        "haskell": [{ "symbol": "max", "lib": "Prelude" }],
+        "js": [{ "symbol": "Math.max" }],
+        "python": [{ "symbol": "max", "lib": "builtins" }],
+        "gleam": [{ "symbol": "int.max" }]
+      }
+    },
+    {
+      "id": "int.pow",
+      "summary": "Raise a base to an integer exponent",
+      "category": "math",
+      "signature": "(Int, Int) -> Int",
+      "langs": {
+        "workman": [{ "symbol": "Int32.pow" }, { "symbol": "Int64.pow" }, { "symbol": "Math.pow" }],
+        "sml": [{ "symbol": "Math.pow" }],
+        "js": [{ "symbol": "Math.pow" }],
+        "python": [{ "symbol": "pow", "lib": "builtins" }]
+      }
+    },
+    {
+      "id": "int.to_string",
+      "summary": "Format an integer as a decimal string",
+      "category": "math",
+      "signature": "Int -> String",
+      "hoogleTranslateId": 16,
+      "langs": {
+        "workman": [{ "symbol": "Int32.toString" }, { "symbol": "Int64.toString" }],
+        "sml": [{ "symbol": "Int.toString" }],
+        "ocaml": [{ "symbol": "Int.to_string" }],
+        "haskell": [{ "symbol": "show", "lib": "Prelude" }],
+        "python": [{ "symbol": "str", "lib": "builtins" }],
+        "gleam": [{ "symbol": "int.to_string" }]
+      }
+    },
+    {
       "id": "int.range",
       "summary": "Generate an ascending range of integers",
       "category": "math",
@@ -63,6 +137,344 @@
         "python": [{ "symbol": "range", "lib": "builtins" }],
         "gleam": [{ "symbol": "list.range" }],
         "cpp": [{ "symbol": "std::iota", "lib": "<numeric>" }]
+      }
+    },
+    {
+      "id": "int.rem",
+      "summary": "Integer remainder after truncating division",
+      "category": "math",
+      "signature": "(Int, Int) -> Int",
+      "langs": {
+        "workman": [{ "symbol": "Int32.rem" }, { "symbol": "Int64.rem" }],
+        "sml": [{ "symbol": "Int.rem" }],
+        "ocaml": [{ "symbol": "Int.rem" }],
+        "haskell": [{ "symbol": "rem", "lib": "Prelude" }],
+        "gleam": [{ "symbol": "int.remainder" }],
+        "rust": [{ "symbol": "i64::rem_euclid" }]
+      }
+    },
+    {
+      "id": "int.sign",
+      "summary": "Return the sign of an integer (-1, 0, or 1)",
+      "category": "math",
+      "signature": "Int -> Int",
+      "langs": {
+        "workman": [{ "symbol": "Int32.sign" }, { "symbol": "Int64.sign" }],
+        "sml": [{ "symbol": "Int.sign" }],
+        "haskell": [{ "symbol": "signum", "lib": "Prelude" }],
+        "rust": [{ "symbol": "i64::signum" }],
+        "js": [{ "symbol": "Math.sign" }]
+      }
+    },
+    {
+      "id": "int.compare",
+      "summary": "Compare two integers returning an ordering",
+      "category": "math",
+      "signature": "(Int, Int) -> Order",
+      "langs": {
+        "workman": [{ "symbol": "Int32.compare" }, { "symbol": "Int64.compare" }, { "symbol": "Order.compareInt" }],
+        "sml": [{ "symbol": "Int.compare" }],
+        "ocaml": [{ "symbol": "Int.compare" }],
+        "haskell": [{ "symbol": "compare", "lib": "Prelude" }],
+        "gleam": [{ "symbol": "int.compare" }]
+      }
+    },
+    {
+      "id": "float.abs",
+      "summary": "Absolute value of a floating-point number",
+      "category": "math",
+      "signature": "Float -> Float",
+      "langs": {
+        "workman": [{ "symbol": "Real64.abs" }],
+        "sml": [{ "symbol": "Real.abs" }],
+        "ocaml": [{ "symbol": "Float.abs" }],
+        "haskell": [{ "symbol": "abs", "lib": "Prelude" }],
+        "rust": [{ "symbol": "f64::abs" }],
+        "js": [{ "symbol": "Math.abs" }],
+        "python": [{ "symbol": "math.fabs", "lib": "math" }],
+        "gleam": [{ "symbol": "float.absolute_value" }]
+      }
+    },
+    {
+      "id": "float.floor",
+      "summary": "Round a floating-point number down toward negative infinity",
+      "category": "math",
+      "signature": "Float -> Int",
+      "langs": {
+        "workman": [{ "symbol": "Real64.floor" }, { "symbol": "Real64.realFloor" }],
+        "sml": [{ "symbol": "Real.floor" }],
+        "ocaml": [{ "symbol": "Float.floor" }],
+        "haskell": [{ "symbol": "floor", "lib": "Prelude" }],
+        "rust": [{ "symbol": "f64::floor" }],
+        "js": [{ "symbol": "Math.floor" }],
+        "python": [{ "symbol": "math.floor", "lib": "math" }],
+        "gleam": [{ "symbol": "float.floor" }]
+      }
+    },
+    {
+      "id": "float.ceil",
+      "summary": "Round a floating-point number up toward positive infinity",
+      "category": "math",
+      "signature": "Float -> Int",
+      "langs": {
+        "workman": [{ "symbol": "Real64.ceil" }, { "symbol": "Real64.realCeil" }],
+        "sml": [{ "symbol": "Real.ceil" }],
+        "ocaml": [{ "symbol": "Float.ceil" }],
+        "haskell": [{ "symbol": "ceiling", "lib": "Prelude" }],
+        "rust": [{ "symbol": "f64::ceil" }],
+        "js": [{ "symbol": "Math.ceil" }],
+        "python": [{ "symbol": "math.ceil", "lib": "math" }],
+        "gleam": [{ "symbol": "float.ceiling" }]
+      }
+    },
+    {
+      "id": "float.round",
+      "summary": "Round a floating-point number to the nearest integer",
+      "category": "math",
+      "signature": "Float -> Int",
+      "langs": {
+        "workman": [{ "symbol": "Real64.round" }, { "symbol": "Real64.realRound" }],
+        "sml": [{ "symbol": "Real.round" }],
+        "ocaml": [{ "symbol": "Float.round" }],
+        "haskell": [{ "symbol": "round", "lib": "Prelude" }],
+        "rust": [{ "symbol": "f64::round" }],
+        "js": [{ "symbol": "Math.round" }],
+        "python": [{ "symbol": "round", "lib": "builtins" }],
+        "gleam": [{ "symbol": "float.round" }]
+      }
+    },
+    {
+      "id": "float.trunc",
+      "summary": "Truncate a floating-point number toward zero",
+      "category": "math",
+      "signature": "Float -> Int",
+      "langs": {
+        "workman": [{ "symbol": "Real64.trunc" }, { "symbol": "Real64.realTrunc" }],
+        "sml": [{ "symbol": "Real.trunc" }],
+        "ocaml": [{ "symbol": "Float.trunc" }],
+        "haskell": [{ "symbol": "truncate", "lib": "Prelude" }],
+        "rust": [{ "symbol": "f64::trunc" }],
+        "js": [{ "symbol": "Math.trunc" }],
+        "python": [{ "symbol": "math.trunc", "lib": "math" }],
+        "gleam": [{ "symbol": "float.truncate" }]
+      }
+    },
+    {
+      "id": "float.sqrt",
+      "summary": "Square root of a floating-point number",
+      "category": "math",
+      "signature": "Float -> Float",
+      "langs": {
+        "workman": [{ "symbol": "Math.sqrt" }],
+        "sml": [{ "symbol": "Math.sqrt" }],
+        "ocaml": [{ "symbol": "Float.sqrt" }],
+        "haskell": [{ "symbol": "sqrt", "lib": "Prelude" }],
+        "rust": [{ "symbol": "f64::sqrt" }],
+        "js": [{ "symbol": "Math.sqrt" }],
+        "python": [{ "symbol": "math.sqrt", "lib": "math" }],
+        "gleam": [{ "symbol": "float.square_root" }]
+      }
+    },
+    {
+      "id": "float.exp",
+      "summary": "Compute e raised to the given floating-point power",
+      "category": "math",
+      "signature": "Float -> Float",
+      "langs": {
+        "workman": [{ "symbol": "Math.exp" }],
+        "sml": [{ "symbol": "Math.exp" }],
+        "ocaml": [{ "symbol": "Float.exp" }],
+        "haskell": [{ "symbol": "exp", "lib": "Prelude" }],
+        "rust": [{ "symbol": "f64::exp" }],
+        "js": [{ "symbol": "Math.exp" }],
+        "python": [{ "symbol": "math.exp", "lib": "math" }]
+      }
+    },
+    {
+      "id": "float.ln",
+      "summary": "Natural logarithm (base e) of a floating-point number",
+      "category": "math",
+      "signature": "Float -> Float",
+      "langs": {
+        "workman": [{ "symbol": "Math.ln" }],
+        "sml": [{ "symbol": "Math.ln" }],
+        "ocaml": [{ "symbol": "Float.log" }],
+        "haskell": [{ "symbol": "log", "lib": "Prelude" }],
+        "rust": [{ "symbol": "f64::ln" }],
+        "js": [{ "symbol": "Math.log" }],
+        "python": [{ "symbol": "math.log", "lib": "math" }]
+      }
+    },
+    {
+      "id": "float.log10",
+      "summary": "Base-10 logarithm of a floating-point number",
+      "category": "math",
+      "signature": "Float -> Float",
+      "langs": {
+        "workman": [{ "symbol": "Math.log10" }],
+        "sml": [{ "symbol": "Math.log10" }],
+        "ocaml": [{ "symbol": "Float.log10" }],
+        "rust": [{ "symbol": "f64::log10" }],
+        "js": [{ "symbol": "Math.log10" }],
+        "python": [{ "symbol": "math.log10", "lib": "math" }]
+      }
+    },
+    {
+      "id": "float.sin",
+      "summary": "Sine of an angle in radians",
+      "category": "math",
+      "signature": "Float -> Float",
+      "langs": {
+        "workman": [{ "symbol": "Math.sin" }],
+        "sml": [{ "symbol": "Math.sin" }],
+        "ocaml": [{ "symbol": "Float.sin" }],
+        "haskell": [{ "symbol": "sin", "lib": "Prelude" }],
+        "rust": [{ "symbol": "f64::sin" }],
+        "js": [{ "symbol": "Math.sin" }],
+        "python": [{ "symbol": "math.sin", "lib": "math" }]
+      }
+    },
+    {
+      "id": "float.cos",
+      "summary": "Cosine of an angle in radians",
+      "category": "math",
+      "signature": "Float -> Float",
+      "langs": {
+        "workman": [{ "symbol": "Math.cos" }],
+        "sml": [{ "symbol": "Math.cos" }],
+        "ocaml": [{ "symbol": "Float.cos" }],
+        "haskell": [{ "symbol": "cos", "lib": "Prelude" }],
+        "rust": [{ "symbol": "f64::cos" }],
+        "js": [{ "symbol": "Math.cos" }],
+        "python": [{ "symbol": "math.cos", "lib": "math" }]
+      }
+    },
+    {
+      "id": "float.tan",
+      "summary": "Tangent of an angle in radians",
+      "category": "math",
+      "signature": "Float -> Float",
+      "langs": {
+        "workman": [{ "symbol": "Math.tan" }],
+        "sml": [{ "symbol": "Math.tan" }],
+        "ocaml": [{ "symbol": "Float.tan" }],
+        "haskell": [{ "symbol": "tan", "lib": "Prelude" }],
+        "rust": [{ "symbol": "f64::tan" }],
+        "js": [{ "symbol": "Math.tan" }],
+        "python": [{ "symbol": "math.tan", "lib": "math" }]
+      }
+    },
+    {
+      "id": "float.is_nan",
+      "summary": "Check whether a floating-point value is NaN",
+      "category": "math",
+      "signature": "Float -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Real64.isNan" }],
+        "sml": [{ "symbol": "Real.isNan" }],
+        "ocaml": [{ "symbol": "Float.is_nan" }],
+        "haskell": [{ "symbol": "isNaN", "lib": "Prelude" }],
+        "rust": [{ "symbol": "f64::is_nan" }],
+        "js": [{ "symbol": "Number.isNaN" }],
+        "python": [{ "symbol": "math.isnan", "lib": "math" }]
+      }
+    },
+    {
+      "id": "float.is_finite",
+      "summary": "Check whether a floating-point value is neither infinite nor NaN",
+      "category": "math",
+      "signature": "Float -> Bool",
+      "langs": {
+        "workman": [{ "symbol": "Real64.isFinite" }],
+        "sml": [{ "symbol": "Real.isFinite" }],
+        "ocaml": [{ "symbol": "Float.is_finite" }],
+        "rust": [{ "symbol": "f64::is_finite" }],
+        "js": [{ "symbol": "Number.isFinite" }],
+        "python": [{ "symbol": "math.isfinite", "lib": "math" }]
+      }
+    },
+    {
+      "id": "bit.and",
+      "summary": "Bitwise AND of two unsigned words or integers",
+      "category": "math",
+      "signature": "(Word, Word) -> Word",
+      "langs": {
+        "workman": [{ "symbol": "Word32.andb" }, { "symbol": "Word64.andb" }],
+        "sml": [{ "symbol": "Word.andb" }],
+        "ocaml": [{ "symbol": "Int.logand" }],
+        "haskell": [{ "symbol": "Data.Bits..&." }],
+        "gleam": [{ "symbol": "int.bitwise_and" }],
+        "python": [{ "symbol": "operator.and_", "lib": "operator" }]
+      }
+    },
+    {
+      "id": "bit.or",
+      "summary": "Bitwise OR of two unsigned words or integers",
+      "category": "math",
+      "signature": "(Word, Word) -> Word",
+      "langs": {
+        "workman": [{ "symbol": "Word32.orb" }, { "symbol": "Word64.orb" }],
+        "sml": [{ "symbol": "Word.orb" }],
+        "ocaml": [{ "symbol": "Int.logor" }],
+        "haskell": [{ "symbol": "Data.Bits..|." }],
+        "gleam": [{ "symbol": "int.bitwise_or" }],
+        "python": [{ "symbol": "operator.or_", "lib": "operator" }]
+      }
+    },
+    {
+      "id": "bit.xor",
+      "summary": "Bitwise exclusive OR (XOR) of two unsigned words or integers",
+      "category": "math",
+      "signature": "(Word, Word) -> Word",
+      "langs": {
+        "workman": [{ "symbol": "Word32.xorb" }, { "symbol": "Word64.xorb" }],
+        "sml": [{ "symbol": "Word.xorb" }],
+        "ocaml": [{ "symbol": "Int.logxor" }],
+        "haskell": [{ "symbol": "xor", "lib": "Data.Bits" }],
+        "gleam": [{ "symbol": "int.bitwise_exclusive_or" }],
+        "python": [{ "symbol": "operator.xor", "lib": "operator" }]
+      }
+    },
+    {
+      "id": "bit.not",
+      "summary": "Bitwise NOT (ones' complement) of an unsigned word or integer",
+      "category": "math",
+      "signature": "Word -> Word",
+      "langs": {
+        "workman": [{ "symbol": "Word32.notb" }, { "symbol": "Word64.notb" }],
+        "sml": [{ "symbol": "Word.notb" }],
+        "ocaml": [{ "symbol": "Int.lognot" }],
+        "haskell": [{ "symbol": "complement", "lib": "Data.Bits" }],
+        "gleam": [{ "symbol": "int.bitwise_not" }],
+        "python": [{ "symbol": "operator.invert", "lib": "operator" }]
+      }
+    },
+    {
+      "id": "bit.shl",
+      "summary": "Bitwise shift left by n bits",
+      "category": "math",
+      "signature": "(Word, Int) -> Word",
+      "langs": {
+        "workman": [{ "symbol": "Word32.shiftLeft" }, { "symbol": "Word64.shiftLeft" }],
+        "sml": [{ "symbol": "Word.<<" }],
+        "ocaml": [{ "symbol": "Int.shift_left" }],
+        "haskell": [{ "symbol": "shiftL", "lib": "Data.Bits" }],
+        "gleam": [{ "symbol": "int.bitwise_shift_left" }],
+        "python": [{ "symbol": "operator.lshift", "lib": "operator" }]
+      }
+    },
+    {
+      "id": "bit.shr",
+      "summary": "Logical bitwise shift right by n bits",
+      "category": "math",
+      "signature": "(Word, Int) -> Word",
+      "langs": {
+        "workman": [{ "symbol": "Word32.shiftRight" }, { "symbol": "Word64.shiftRight" }],
+        "sml": [{ "symbol": "Word.>>" }],
+        "ocaml": [{ "symbol": "Int.shift_right_logical" }],
+        "haskell": [{ "symbol": "shiftR", "lib": "Data.Bits" }],
+        "gleam": [{ "symbol": "int.bitwise_shift_right" }],
+        "python": [{ "symbol": "operator.rshift", "lib": "operator" }]
       }
     }
   ]
